@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embodied AI Weekly · 2026-W49 · 11-30 ~ 12-06</title>
+<link rel="stylesheet" href="../../assets/feeds.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="/"><svg class="home-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>Home</a> / <a href="../../index.html">Feeds</a> / <a href="../index.html">Embodied AI Weekly</a> / 2026-W49</div>
+  <header class="site">
+    <h1>Embodied AI Weekly · 2026-W49 · 11-30 ~ 12-06</h1>
+    <div class="sub">Embodied AI Weekly weekly digest</div>
+  </header>
+  <div class="meta-bar">
+    <span>Window: <b>2026-11-28 ~ 2026-12-05</b></span>
+    <span>Sources: <b>HN / arXiv / industry media / official / funding / markets</b></span>
+    <span>Issue: <b>2026-W49</b></span>
+  </div>
+  <div class="highlights">
+    <h2>🌟 本周亮点</h2>
+    <ol>
+      <li>EmbodiVerse 把物理智能评测从少数机器人平台扩到开放世界本体：论文给出 1000 个任务、143 种本体，场景来自真实世界，并公开了代码。[规划层]</li>
+      <li>EponaX 讨论如何把世界-动作模型部署到真实车辆上。车端要在算力预算内处理多相机和长时程动态，规划器还要随着轨迹假设的变化取回对应证据；代码已公开。[控制层·世界模型]</li>
+      <li>Neso 发布开源的 4B 与 27B 机器人使用模型，直接根据任务指令、视觉观测和机器人状态给出末端执行器指令；27B 只靠仿真交互训练，不用专家示范，也不接外部动作策略。[端到端VLA]</li>
+      <li>Toccata 面对灵巧跟踪里的两难：强化学习的算力随数据上涨，接触时精确仿真梯度又会消失或爆炸，因此改用世界模型梯度学习通用的手-物体跟踪策略。[控制层·世界模型]</li>
+      <li>SuGA 分析接触丰富操作的多任务后训练，指出简单混合任务数据会冲掉精细技能，而且跨任务迁移的正负会随着动作去噪的噪声水平翻转。[控制层·扩散]</li>
+    </ol>
+  </div>
+  <section class="domain" id="vla">
+    <h2>1️⃣ VLA（视觉-语言-动作模型）</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.02557" target="_blank" rel="noopener">Neso：开源的闭环机器人使用模型</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">Neso 有 4B 和 27B 两个开源权重，根据任务指令、视觉观测和机器人状态直接输出末端执行器指令，做闭环操作。27B 在 LIBERO-Spatial 上靠仿真交互训练，不使用专家示范，也不依赖外部动作策略；代码已公开。[端到端VLA]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2611.37854" target="_blank" rel="noopener">ALV：从动作到语言再到视觉的人形全身智能</a></div>
+      <div class="it-sum">GalaxyGeneralRobotics 公开的 ALV 按动作、语言、视觉的顺序学习，用跟踪核验过的运动、语言条件的流策略和视觉后训练，做人形全身控制，并改进视觉语言动作模型的训练。[端到端VLA]</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.06308v1" target="_blank" rel="noopener">用内部信号预测视觉语言动作模型何时会失败</a></div>
+      <div class="it-sum">现有失败预测多看策略的输入、输出和隐表示。该工作指出，注意力权重、价值向量和隐藏状态之间的关系，以及这些信号在执行过程中如何变化，其预测价值仍未被充分利用。[感知层]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="dexterous">
+    <h2>2️⃣ 灵巧手 / 灵巧操作</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://bair.berkeley.edu/blog/2026/12/02/peel/" target="_blank" rel="noopener">用真刀削皮：把细粒度操作对齐到人类偏好</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">伯克利 BAIR 介绍一篇 CoRL 2026 海报论文，用真刀削皮代表接触丰富、成败并不二元的细粒度操作。方法分两段，先做带力觉的模仿学习，再按人类偏好微调；文中称在多种果蔬上成功率超过 90%，并能零样本泛化。[控制层·BC]</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.06199v1" target="_blank" rel="noopener">Toccata：用仿真梯度扩展灵巧手-物体跟踪</a></div>
+      <div class="it-sum">把人类手-物体示范变成可执行跟踪，多数方法靠强化学习，算力随数据增长，而接触处的精确仿真梯度会消失或爆炸。Toccata 学习一个通用跟踪策略，梯度来自世界模型；标题同时强调物理仿真梯度。[控制层·世界模型]</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.06306v1" target="_blank" rel="noopener">DexNDF：感知物体的跨本体灵巧手几何先验</a></div>
+      <div class="it-sum">灵巧先验要在稀疏示范下建模随物体变化的手部构型。DexNDF 用几何神经距离场表示这一空间，并以 TorusHand 把旋转关节放在圆环的乘积上，再结合本体特定嵌入、物体感知的抓取池化和负采样进行学习。[感知层]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="sim2real">
+    <h2>3️⃣ sim2real / 仿真到真实</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2611.31098" target="_blank" rel="noopener">Real2Worlds2Real：自我改进的真实-仿真-真实操作</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">该框架用智能体循环搭建可扩展的仿真世界，并在其中训练机器人策略，以改善操作技能向真实世界的迁移；代码已公开。[规划层]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.03411" target="_blank" rel="noopener">USDCraft v2：为仿真给日用物体标上分部件物理类型</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">仿真里的机器人学习需要能稳定仿真的日用物体，而同一物体的不同部分往往物理属性不同。现有生成器难以给每个部件各自的物理模型，资产也常仿真不稳定；USDCraft v2 用可编程建模处理分部件物理类型，并让修复可以自我改进。代码已公开。[感知层]</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.06259v1" target="_blank" rel="noopener">L2D：用语言描述协同设计机器人</a></div>
+      <div class="it-sum">机器人设计通常要在机械和控制两边反复猜测、打样和测试。L2D 是一个免训练的协同设计框架，试图把「说出想让机器人做什么」直接变成设计问题。[规划层]</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.06252v1" target="_blank" rel="noopener">编程智能体能把模仿策略训到特权代码的成功率</a></div>
+      <div class="it-sum">仿真里的模仿学习常用特权代码当教师，教师能读到物体的真实状态和接触，但学出来的策略往往明显更差。该工作把两者的成功率差距当作要补上的目标，并研究编程智能体能否把策略训到与特权代码相当。[控制层·BC]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="embodied-model">
+    <h2>4️⃣ 具身模型（感知/规划/控制）</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.04362" target="_blank" rel="noopener">EmbodiVerse：开放世界本体的物理智能基准</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">现有物理智能基准集中在少数机器人平台和活动上，很难评估不熟悉的本体在意外条件下怎么用。EmbodiVerse 给出 1000 个任务、143 种本体，任务来自真实场景；代码已公开。[规划层]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2611.35081" target="_blank" rel="noopener">EponaX：在真实车辆上训练和部署世界-动作模型</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">世界-动作模型要把对场景的预测直接变成驾驶决策。上车需要在车端算力内处理多相机和长时程动态，并在轨迹假设变化时取回对应证据。EponaX 给出扩展这一建模方式的方案；代码已公开。[控制层·世界模型]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.02077" target="_blank" rel="noopener">LeanWAM：减轻世界动作模型里的未来画面预测</a></div>
+      <div class="it-sum">世界动作模型通常借用预训练的视频生成骨干，把机器人动作预测和未来画面动力学绑在一起。无论推理时用不用这些未来画面，训练仍普遍要预测未来视觉。LeanWAM 研究如何把这部分想象做得更省；代码已公开。[控制层·世界模型]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.05396" target="_blank" rel="noopener">WBench-Long：从分钟到小时检验交互式世界模型</a></div>
+      <div class="it-sum">这一长时程基准考察交互式世界模型的第一人称导航。结果显示，持续控制和空间记忆会随时间变差，许多模型在间隔拉长后会丢失转向，回访也不再成功；代码已公开。[控制层·世界模型]</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.06289v1" target="_blank" rel="noopener">SuGA：按去噪噪声水平对齐多任务机器人梯度</a></div>
+      <div class="it-sum">机器人基础模型做接触丰富的操作时，希望一个多任务策略就能覆盖，而不是每个任务一个专家。简单混合数据往往会毁掉精细技能。该工作发现，跨任务迁移的正负会随动作去噪的噪声水平翻转。[控制层·扩散]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2611.32016" target="_blank" rel="noopener">RoboHarness-RL：用智能体强化学习提升操作</a></div>
+      <div class="it-sum">该工作用带工具调用和分层记忆的智能体强化学习，改进较小的开源视觉语言模型，使之做机器人操作，并称操作基准上的成功率有所提高；代码已公开。摘要未给出具体百分点。[控制层·RL]</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.06297v1" target="_blank" rel="noopener">RoboLINE：从第一人称人类视频学互动式导航</a></div>
+      <div class="it-sum">通用机器人和人形机器人要在有多人的动态环境里安全行走，并在任务进行中与人互动。已有工作多把社交导航和对话式互动分开。RoboLINE 把两者放在一起，并从人类第一人称视频学习这种互动感知的导航。[控制层·BC]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="embodied-chip">
+    <h2>5️⃣ 具身智能芯片</h2>
+    <div class="empty">本周该方向公开源未见重大动态。</div>
+  </section>
+  <section class="domain" id="manufacturing">
+    <h2>6️⃣ 制造 / 产线</h2>
+    <div class="empty">本周该方向公开源未见重大动态。</div>
+  </section>
+  <section class="domain" id="market">
+    <h2>7️⃣ 市场 / 产业</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://roboticsandautomationnews.com/2026/12/04/bd-and-diligent-robotics-explore-robotic-automation-of-hospital-pharmacy-operations/108075/" target="_blank" rel="noopener">BD 与 Diligent 探讨用机器人自动化医院药房</a></div>
+      <div class="it-sum">Robotics &amp; Automation News 报道，医疗技术公司 BD 与 Serve Robotics 旗下的 Diligent Robotics 正在探讨把机器人与用药管理技术结合起来，用于医院药房操作，并准备展示一系列概念方案。合作是否落地、有无采购金额，报道未给出。[市场/产业]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://www.qbitai.com/2026/12/515122.html" target="_blank" rel="noopener">逐际动力谈机器人时薪与技能工厂</a></div>
+      <div class="it-sum">量子位报道逐际动力的一则非共识观点，标题涉及给机器人算时薪、给 skill 建工厂。报道中的说法是，机器的身体可以被替换，本事得留下来。具体商业口径以原文为准。[市场/产业]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://www.cnbeta.com.tw/articles/tech/1589462.htm" target="_blank" rel="noopener">机器人静音鞋垫做成了一门生意</a></div>
+      <div class="it-sum">cnBeta 介绍面向机器人的静音鞋垫：用 3D 打印的晶格弹性体降低行走噪声、减轻跑跳冲击，并延伸到仿生肌肉和关节缓震等软组织。这是供应链侧的产品报道，未见出货或融资数字。[市场/产业]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain industry" id="industry">
+    <h2>📈 产业动态</h2>
+    <details class="stocks-fold">
+      <summary>上市公司风向（6 只，点击展开 · 截至最近收盘）</summary>
+      <div class="stock-region">🌍 海外</div>
+      <table class="stocks"><thead><tr><th>公司</th><th>最新价</th><th>周涨跌</th><th>关键事件</th></tr></thead><tbody>
+        <tr><td>特斯拉(Optimus) <span class="tk">TSLA</span></td><td>410.65 USD</td><td class="down">-0.74%</td><td></td></tr>
+        <tr><td>直觉外科(手术机器人) <span class="tk">ISRG</span></td><td>421.63 USD</td><td class="down">-1.68%</td><td></td></tr>
+        <tr><td>Symbotic(仓储机器人) <span class="tk">SYM</span></td><td>39.3 USD</td><td class="down">-1.73%</td><td></td></tr>
+        <tr><td>Serve Robotics(配送) <span class="tk">SERV</span></td><td>2.45 USD</td><td class="down">-3.54%</td><td></td></tr>
+        <tr><td>英伟达(机器人算力) <span class="tk">NVDA</span></td><td>138.81 USD</td><td class="down">-9.01%</td><td></td></tr>
+        <tr><td>京东(物流机器人) <span class="tk">9618.HK</span></td><td>99.1 HKD</td><td class="down">-6.6%</td><td></td></tr>
+      </tbody></table>
+    </details>
+    <h3 class="sub-h">融资与独角兽</h3>
+    <ul class="items">
+      <li><div class="it-title"><span class="badge amt">€2.4M</span><span class="badge region">德国</span><a href="https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/" target="_blank" rel="noopener">Flexoo 获得约 240 万欧元，开发触觉平台 Reflex</a></div><div class="it-sum">Robotics &amp; Automation News 报道，德国传感公司 Flexoo 入选 Sprind 的 Next Frontier Robotics Challenge 第一阶段后，获得约 240 万欧元非稀释资金，用于开发触觉优先的物理智能平台 Reflex。</div></li>
+    </ul>
+  </section>
+  <div class="wk-nav">
+    <span><a href="../index.html">← All issues</a></span>
+    <span><a href="../../index.html">Feeds home →</a></span>
+  </div>
+  <footer class="site">Auto-generated · HN / arXiv / industry media / markets · GitHub Pages</footer>
+</div>
+</body>
+</html>

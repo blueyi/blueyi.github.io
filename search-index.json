@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T00:11:57.063047+00:00",
+ "generated_at": "2026-12-05T12:10:10.397721+00:00",
  "entries": [
   {
    "type": "daily",
@@ -54527,6 +54527,237 @@
    "summary": "Robotics & Automation News 报道，意大利公司 Prensilia 在 2026 年纽伦堡 SPS 展发布机械手 NH1 Era，面向人形机器人和协作机器人，强调多种抓取以及工业场景需要的握力和耐用性。规格以官方渠道核验。[市场/产业]",
    "url": "https://roboticsandautomationnews.com/2026/11/27/prensilia-launches-new-robotic-hand-for-industrial-humanoids-and-cobots/107822/",
    "page": "/feeds/embodied-ai/weeks/2026-W48.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "1️⃣ VLA（视觉-语言-动作模型）",
+   "title": "Neso：开源的闭环机器人使用模型",
+   "summary": "Neso 有 4B 和 27B 两个开源权重，根据任务指令、视觉观测和机器人状态直接输出末端执行器指令，做闭环操作。27B 在 LIBERO-Spatial 上靠仿真交互训练，不使用专家示范，也不依赖外部动作策略；代码已公开。[端到端VLA]",
+   "url": "https://arxiv.org/abs/2612.02557",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "1️⃣ VLA（视觉-语言-动作模型）",
+   "title": "ALV：从动作到语言再到视觉的人形全身智能",
+   "summary": "GalaxyGeneralRobotics 公开的 ALV 按动作、语言、视觉的顺序学习，用跟踪核验过的运动、语言条件的流策略和视觉后训练，做人形全身控制，并改进视觉语言动作模型的训练。[端到端VLA]",
+   "url": "https://arxiv.org/abs/2611.37854",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "1️⃣ VLA（视觉-语言-动作模型）",
+   "title": "用内部信号预测视觉语言动作模型何时会失败",
+   "summary": "现有失败预测多看策略的输入、输出和隐表示。该工作指出，注意力权重、价值向量和隐藏状态之间的关系，以及这些信号在执行过程中如何变化，其预测价值仍未被充分利用。[感知层]",
+   "url": "http://arxiv.org/abs/2612.06308v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "用真刀削皮：把细粒度操作对齐到人类偏好",
+   "summary": "伯克利 BAIR 介绍一篇 CoRL 2026 海报论文，用真刀削皮代表接触丰富、成败并不二元的细粒度操作。方法分两段，先做带力觉的模仿学习，再按人类偏好微调；文中称在多种果蔬上成功率超过 90%，并能零样本泛化。[控制层·BC]",
+   "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "Toccata：用仿真梯度扩展灵巧手-物体跟踪",
+   "summary": "把人类手-物体示范变成可执行跟踪，多数方法靠强化学习，算力随数据增长，而接触处的精确仿真梯度会消失或爆炸。Toccata 学习一个通用跟踪策略，梯度来自世界模型；标题同时强调物理仿真梯度。[控制层·世界模型]",
+   "url": "http://arxiv.org/abs/2612.06199v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "DexNDF：感知物体的跨本体灵巧手几何先验",
+   "summary": "灵巧先验要在稀疏示范下建模随物体变化的手部构型。DexNDF 用几何神经距离场表示这一空间，并以 TorusHand 把旋转关节放在圆环的乘积上，再结合本体特定嵌入、物体感知的抓取池化和负采样进行学习。[感知层]",
+   "url": "http://arxiv.org/abs/2612.06306v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "Real2Worlds2Real：自我改进的真实-仿真-真实操作",
+   "summary": "该框架用智能体循环搭建可扩展的仿真世界，并在其中训练机器人策略，以改善操作技能向真实世界的迁移；代码已公开。[规划层]",
+   "url": "https://arxiv.org/abs/2611.31098",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "USDCraft v2：为仿真给日用物体标上分部件物理类型",
+   "summary": "仿真里的机器人学习需要能稳定仿真的日用物体，而同一物体的不同部分往往物理属性不同。现有生成器难以给每个部件各自的物理模型，资产也常仿真不稳定；USDCraft v2 用可编程建模处理分部件物理类型，并让修复可以自我改进。代码已公开。[感知层]",
+   "url": "https://arxiv.org/abs/2612.03411",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "L2D：用语言描述协同设计机器人",
+   "summary": "机器人设计通常要在机械和控制两边反复猜测、打样和测试。L2D 是一个免训练的协同设计框架，试图把「说出想让机器人做什么」直接变成设计问题。[规划层]",
+   "url": "http://arxiv.org/abs/2612.06259v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "编程智能体能把模仿策略训到特权代码的成功率",
+   "summary": "仿真里的模仿学习常用特权代码当教师，教师能读到物体的真实状态和接触，但学出来的策略往往明显更差。该工作把两者的成功率差距当作要补上的目标，并研究编程智能体能否把策略训到与特权代码相当。[控制层·BC]",
+   "url": "http://arxiv.org/abs/2612.06252v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "EmbodiVerse：开放世界本体的物理智能基准",
+   "summary": "现有物理智能基准集中在少数机器人平台和活动上，很难评估不熟悉的本体在意外条件下怎么用。EmbodiVerse 给出 1000 个任务、143 种本体，任务来自真实场景；代码已公开。[规划层]",
+   "url": "https://arxiv.org/abs/2612.04362",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "EponaX：在真实车辆上训练和部署世界-动作模型",
+   "summary": "世界-动作模型要把对场景的预测直接变成驾驶决策。上车需要在车端算力内处理多相机和长时程动态，并在轨迹假设变化时取回对应证据。EponaX 给出扩展这一建模方式的方案；代码已公开。[控制层·世界模型]",
+   "url": "https://arxiv.org/abs/2611.35081",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "LeanWAM：减轻世界动作模型里的未来画面预测",
+   "summary": "世界动作模型通常借用预训练的视频生成骨干，把机器人动作预测和未来画面动力学绑在一起。无论推理时用不用这些未来画面，训练仍普遍要预测未来视觉。LeanWAM 研究如何把这部分想象做得更省；代码已公开。[控制层·世界模型]",
+   "url": "https://arxiv.org/abs/2612.02077",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "WBench-Long：从分钟到小时检验交互式世界模型",
+   "summary": "这一长时程基准考察交互式世界模型的第一人称导航。结果显示，持续控制和空间记忆会随时间变差，许多模型在间隔拉长后会丢失转向，回访也不再成功；代码已公开。[控制层·世界模型]",
+   "url": "https://arxiv.org/abs/2612.05396",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "SuGA：按去噪噪声水平对齐多任务机器人梯度",
+   "summary": "机器人基础模型做接触丰富的操作时，希望一个多任务策略就能覆盖，而不是每个任务一个专家。简单混合数据往往会毁掉精细技能。该工作发现，跨任务迁移的正负会随动作去噪的噪声水平翻转。[控制层·扩散]",
+   "url": "http://arxiv.org/abs/2612.06289v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "RoboHarness-RL：用智能体强化学习提升操作",
+   "summary": "该工作用带工具调用和分层记忆的智能体强化学习，改进较小的开源视觉语言模型，使之做机器人操作，并称操作基准上的成功率有所提高；代码已公开。摘要未给出具体百分点。[控制层·RL]",
+   "url": "https://arxiv.org/abs/2611.32016",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "RoboLINE：从第一人称人类视频学互动式导航",
+   "summary": "通用机器人和人形机器人要在有多人的动态环境里安全行走，并在任务进行中与人互动。已有工作多把社交导航和对话式互动分开。RoboLINE 把两者放在一起，并从人类第一人称视频学习这种互动感知的导航。[控制层·BC]",
+   "url": "http://arxiv.org/abs/2612.06297v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "7️⃣ 市场 / 产业",
+   "title": "BD 与 Diligent 探讨用机器人自动化医院药房",
+   "summary": "Robotics & Automation News 报道，医疗技术公司 BD 与 Serve Robotics 旗下的 Diligent Robotics 正在探讨把机器人与用药管理技术结合起来，用于医院药房操作，并准备展示一系列概念方案。合作是否落地、有无采购金额，报道未给出。[市场/产业]",
+   "url": "https://roboticsandautomationnews.com/2026/12/04/bd-and-diligent-robotics-explore-robotic-automation-of-hospital-pharmacy-operations/108075/",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "7️⃣ 市场 / 产业",
+   "title": "逐际动力谈机器人时薪与技能工厂",
+   "summary": "量子位报道逐际动力的一则非共识观点，标题涉及给机器人算时薪、给 skill 建工厂。报道中的说法是，机器的身体可以被替换，本事得留下来。具体商业口径以原文为准。[市场/产业]",
+   "url": "https://www.qbitai.com/2026/12/515122.html",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "7️⃣ 市场 / 产业",
+   "title": "机器人静音鞋垫做成了一门生意",
+   "summary": "cnBeta 介绍面向机器人的静音鞋垫：用 3D 打印的晶格弹性体降低行走噪声、减轻跑跳冲击，并延伸到仿生肌肉和关节缓震等软组织。这是供应链侧的产品报道，未见出货或融资数字。[市场/产业]",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1589462.htm",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W49",
+   "category": "📈 产业动态 · 融资",
+   "title": "Flexoo 获得约 240 万欧元，开发触觉平台 Reflex",
+   "summary": "Robotics & Automation News 报道，德国传感公司 Flexoo 入选 Sprind 的 Next Frontier Robotics Challenge 第一阶段后，获得约 240 万欧元非稀释资金，用于开发触觉优先的物理智能平台 Reflex。",
+   "url": "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/",
+   "page": "/feeds/embodied-ai/weeks/2026-W49.html"
   }
  ]
 }
