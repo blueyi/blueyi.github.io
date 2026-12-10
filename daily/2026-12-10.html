@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Infra Daily · 2026-12-10</title>
+<link rel="stylesheet" href="assets/daily.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="/"><svg class="home-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>Home</a> / <a href="index.html">Daily</a> / 2026-12-10</div>
+  <header class="site">
+    <h1>AI Infra Daily · 2026-12-10 · 周四</h1>
+    <div class="sub">AI Infra daily news digest — chips / compilers / inference / datacenters / safety / embodied / autokernels / edge</div>
+  </header>
+  <div class="meta-bar">
+    <span>Window: <b>2026-12-09 ~ 2026-12-10</b></span>
+    <span>Sources: <b>HN / arXiv / tech blogs / Chinese media / embodied RSS</b></span>
+    <span>Date: <b>2026-12-10</b></span>
+  </div>
+  <div class="highlights">
+    <h2>🌟 今日亮点</h2>
+    <ol>
+      <li><b>博通在财报电话会议上披露，正与 5 家前沿大模型开发商制定自研 XPU 路线，产品放在 2029 年及以后，目的是降低对英伟达的依赖。</b>：五家没有点名，句子停在「大模型」。同一天的早报提示里，台积电和三星暂停部分中国客户的先进制程车规项目，RTX PRO 5500 或无法对华供货，正文还停在奥迪裁员。512Gb TLC 晶圆现货过去一周跌超 20%。来源</li>
+      <li><b>早报第一条把黄仁勋的年薪写成 1 美元，并写 2028 财年结束前没有任何奖金；正文补上他失去未来的现金和股权激励，克雷斯拿到现金和股票。</b>：摘录停在详情链接。8-K 和本财年是另一篇。司法部今天启封的修订起诉书，写一名中国科技高管代表 Megaspeed 转移英伟达 AI 芯片，其他人的名字在 “in” 断开。来源</li>
+      <li><b>Anthropic 更新使用政策，要阻止 Claude 发展出新的或更强的破解密码学的办法，下一句在 “The safeguar” 断开。</b>：一次典型 AI 请求被写成 0.33 瓦时、数据中心直接耗水 0.002 毫升，碳排放没有数字。霍利的数据中心暂停法案被写成共和党第一份，摘要只谈到选民压力。托管收入单季超过 200 亿美元，超大规模厂商占 42%。来源</li>
+      <li><b>Spirit v1.8 在正文里被认成千寻智能，全部权重推上 GitHub，500 小时对 5000 小时只在标题里。</b>：16 个智能体在仿真中把马自达 CX-5 的整车风阻降低 9.3%。编程智能体那项随机对照的导语是 960 名研究者、项目启动增加 14%、论文交付没有显著变化，实验细节在「洽」断开。来源</li>
+      <li><b>THiS 把长上下文的稀疏分组查询注意力改成按瓦片执行，以便每个头独立剪枝并复用别的头的 K，机制在 “in-t” 断开。</b>：Ergo 今天能核对的只有 1.1 万亿参数的 MoE 开放权重，以及在 8 路 GB10 上的一个真实例子。Qwen 4 的端侧标题没有摘要。GB10 小工作站仍然写成 128GB 内存和 200G 网络。来源</li>
+    </ol>
+  </div>
+  <section class="domain">
+    <h2>1️⃣ AI 芯片</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">ithome.com</span><a href="https://www.ithome.com/1/039/586.htm" target="_blank" rel="noopener">博通在财报电话会议上说，正与 5 家前沿大模型开发商共定自研 XPU 路线，2029 年及以后部署</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">IT之家 12 月 10 日写道，博通披露这项合作，是为了帮助这些开发商进一步降低对英伟达芯片的依赖。XPU 被写成面向云厂商和 AI 企业的定制加速芯片，按客户的模型架构和算力需求专门设计。与通用 GPU 相比，能效比和单位成本更有优势。句子停在「近年来成为大模型」。五家的名字没有出现。标题写的是秘密研发、顶尖 AI 巨头、不再只靠英伟达；正文能核对的动作是电话会议上的披露，时间是 2029 年及以后陆续部署。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">leiphone.com</span><a href="https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html" target="_blank" rel="noopener">雷锋早报的要闻提示里有两条芯片标题，正文还停在奥迪裁员</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">一条是台积电、三星暂停部分中国客户的先进制程车规芯片项目。另一条是英伟达 RTX PRO 5500 或无法对华供货。提示名单里还有别的头条，正文只展开了第一条奥迪裁员，写到 2030 年代初再裁 1.25 万人，在「1.25万个」断开。两条芯片标题没有客户名单、制程节点，也没有供货限制的生效日期。能确认的只有提示行里的这两句。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">tomshardware.com</span><a href="https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china" target="_blank" rel="noopener">ASML 担心 MATCH 法案会让它失去对已部署在中国的设备的控制</a></div>
+      <div class="it-sum">Tom&#x27;s Hardware 的标题写，如果美国通过更紧的出口管制，会产生意想不到的后果。摘要只有这一句担心。链接后半段的收入占比没有进入标题和摘要，不用。设备型号、管控条款和生效时间都没有写。已经写出的对象是已经部署在中国的设备，担心的是失去控制。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">tomshardware.com</span><a href="https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent" target="_blank" rel="noopener">TrendForce：512Gb TLC 晶圆现货价过去一周下跌超过 20%</a></div>
+      <div class="it-sum">Tom&#x27;s Hardware 的标题把这波下跌写成需求走弱，并问固态硬盘价格是否会松动。摘要写道，NAND 闪存现货的持续下跌本周到了一个头。超过 20% 对应的是 512Gb TLC 晶圆，时间是过去一周。链接后半段的另一类内存跌幅没有进入标题和摘要，不用。颗粒合约价和整机报价都不在这段文字里。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">essenceia.github.io</span><a href="https://essenceia.github.io/projects/expresso/" target="_blank" rel="noopener">Hacker News 227 分：有人在做一颗网络交换 ASIC</a></div>
+      <div class="it-sum">标题是 “Building a networking switch ASIC chip”。条目没有摘要。端口数、制程和是否流片都没有写。227 分是这条讨论的热度。能确认的停在标题：对象是一颗交换芯片。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>2️⃣ AI 编译器与框架</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">infoq.cn</span><a href="https://www.infoq.cn/article/9difPfS5lKqh2oeP6yJP?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener">InfoQ 标题：英伟达、微软、OpenAI 结盟打通 Agent 上下文，Anthropic 缺席</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">摘要只有「点击查看原文」。协议文本、接口和上线日期都没有写。三家名字和 Anthropic 缺席都在标题里。共享的对象被写成 Agent 上下文。别的稿件里出现过的另外两家公司不在这条标题里，不并进来。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">news.ycombinator.com</span><a href="https://news.ycombinator.com/item?id=50782864" target="_blank" rel="noopener">Hacker News 99 分：Clx 0.6 作为 Lua 原生编译器，通过了 Lua 5.5.1 测试套件</a></div>
+      <div class="it-sum">标题是 “Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite”。条目没有外链，也没有摘要。目标架构、加速比和未通过的用例都没有写。99 分是这条讨论今天的热度。能确认的停在标题：0.6 版被写成原生编译器，并且通过了这一版 Lua 的测试套件。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">arxiv.org</span><a href="https://arxiv.org/abs/2612.13627" target="_blank" rel="noopener">Blaze 想让人和智能体都从普通循环编译出可移植的机器学习算子，摘要停在 backw</a></div>
+      <div class="it-sum">论文写道，算子本身是简单的数学循环，跑得快却取决于存储层次、矩阵指令和线程同步。现有内核语言把这些硬件细节直接写进源码。改一个 tile 尺寸，就要同时改指针运算、共享内存的 swizzle 和屏障，内存安全在 “backw” 断开。人和智能体都是标题里的使用者。可移植是标题里的目标。断开之前没有给出加速比。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">arxiv.org</span><a href="https://arxiv.org/abs/2612.12035" target="_blank" rel="noopener">NCCL 的并发语义仍缺少文档，很小的程序也会在 diffi 断开</a></div>
+      <div class="it-sum">论文写道，英伟达集合通信库负责 GPU 之间的通信，在有英伟达硬件时，是机器学习框架做分布式训练优先选用的后端。尽管用得很广，并发语义仍然记录不足。通信调用、CUDA 流和 NCCL 命令组之间的交互，可以让很小的程序变得困难，句子停在 “diffi”。没有给出未定义的调用顺序。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">arxiv.org</span><a href="https://arxiv.org/abs/2612.12042" target="_blank" rel="noopener">三百万个模型被写成并不是三百万个编译问题，摘要停在 but</a></div>
+      <div class="it-sum">论文写道，公开模型仓库现在托管着数百万个模型，参数从十亿以下到万亿。只看其中的 decoder-only 大模型，编译问题会收成少数几个等价类，由大约十来个内核家族来服务。因此编译问题是有界的，句子在 “but” 断开。三百万是标题里的数量。等价类名单没有写完。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>3️⃣ AI 推理优化（数据中心）</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">arxiv.org</span><a href="https://arxiv.org/abs/2612.12722" target="_blank" rel="noopener">THiS 用瓦片而不是按头来做长上下文的稀疏分组查询注意力，句子停在 in-t</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">论文写道，分组查询注意力靠共享 KV 头来降低缓存开销，但常规的按头稀疏加速器没有用好跨头的数据复用。THiS 是一套瓦片化的分层稀疏算法，也是一块加速器。按瓦片执行可以让每个头独立剪枝，并按需复用别的头的 K。在线更新的注意力分数最大值使某种机制成为可能，停在 “in-t”。长上下文在标题里。加速比和芯片工艺没有出现。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">arxiv.org</span><a href="https://arxiv.org/abs/2612.12960" target="_blank" rel="noopener">把 GPU 上的 Kimi Delta Attention 内核直接搬到带 AMX 的 CPU，延迟开销在 across 断开</a></div>
+      <div class="it-sum">论文写道，带英特尔高级矩阵扩展的 CPU 已经能为大模型推理提供可观的矩阵算力。Kimi Delta Attention 是一种 delta-rule 线性注意力，正在被生产模型采用。现有推理内核只面向 GPU。直接移植 GPU 的设计，会在 AMX CPU 上带来严重的延迟开销，句子停在 “across”。没有给出移植后的延迟倍数。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">arxiv.org</span><a href="https://arxiv.org/abs/2612.12358" target="_blank" rel="noopener">PaYN 要用随机计算做混合精度，细粒度混合精度在现有二进制硬件上够不着</a></div>
+      <div class="it-sum">论文写道，算术精度是省能量、降延迟的主要杠杆，但在常规二进制硬件上它是一种空间资源：每一种位宽都要自己的计算单元，所以加速器只暴露少数几个粗精度档，细粒度混合精度仍然达不到。PaYN 被写成算法和硬件的协同设计，句子停在 “that make”。随机计算和混合精度都在标题里。能量数字没有出现。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">servethehome.com</span><a href="https://www.servethehome.com/amazon-ergo-1-1t-moe-model-running-on-the-8x-nvidia-gb10-cluster/" target="_blank" rel="noopener">Amazon Ergo 被拿去 8 路 GB10 上跑一个真实例子，可见规格只有 1.1 万亿的 MoE 开放权重</a></div>
+      <div class="it-sum">ServeTheHome 写道，他们让这颗新模型在 8 路英伟达 GB10 集群上转了一圈，作为一个真实例子。1.1T 是参数规模。MoE 和开放权重都在这句里。激活参数、上下文长度和每秒 token 都不在这段文字里。句子后面接的是站点的转载尾注，没有更多指标。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">blogs.nvidia.com</span><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/" target="_blank" rel="noopener">Gilad Shainer 把从服务器到交换机的一串部件看成一台计算机</a></div>
+      <div class="it-sum">NVIDIA 博客写道，网络高级副总裁看着超智能工厂的部件，从服务器、CPU、GPU、LPU 到 DPU、NIC 和交换机，只看见一件事。他说 “I see a single unit of computing”。话是周四在 GTC 的一场 spotlight 上说的，会名在 “GTC W” 断开。部件清单停在交换机。把这些机柜收成一个计算单位，是这句引语已经说出的判断。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>4️⃣ 数据中心与基础设施</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">cnbeta.com.tw</span><a href="https://www.cnbeta.com.tw/articles/tech/1590140.htm" target="_blank" rel="noopener">一次典型的 AI 请求被写成耗电 0.33 瓦时、数据中心直接耗水 0.002 毫升</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">cnBeta 写道，OpenAI 发布了关于能耗和水资源的研究报告，披露 ChatGPT 和 Codex 处理用户请求所需的电力、水资源以及产生的碳排放。0.33 瓦时被比成电视运行 15 秒。0.002 毫升被比成一粒芝麻大小的水滴。碳排放被点了名，但没有给出数字。同题的英文讨论没有摘要，数字以这一篇为准。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">theregister.com</span><a href="https://www.theregister.com/ai-and-ml/2026/12/09/from-space-cloud-computing-looks-like-cloud-polluting/5315712" target="_blank" rel="noopener">麻省理工用 NASA 的设备，从太空看见 SpaceX 数据中心电厂的排放</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">The Register 的标题把云计算从太空看成云层污染。摘要只有一句：研究者用 NASA 的设备发现了这座电厂的排放，并且说它很难看。排放物种类、浓度和电厂功率都没有写。能确认的是观测位置在太空，对象是 SpaceX 的数据中心电厂，工具来自 NASA。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">techcrunch.com</span><a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/" target="_blank" rel="noopener">霍利提出数据中心暂停法案，标题写这是共和党人的第一份</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">TechCrunch 的标题点明提案人是参议员霍利，内容是暂停数据中心。摘要没有写法案条文，只写中期选举已经证明数据中心在选民里不受欢迎，共和党议员之后可能面临更大的选民压力。暂停多久、覆盖哪些州，都不在这段文字里。第一份是相对共和党提案而言。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">theregister.com</span><a href="https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615" target="_blank" rel="noopener">托管收入被写成单季超过 200 亿美元，超大规模厂商占市场的 42%</a></div>
+      <div class="it-sum">The Register 的标题把动力写成 AI 的胃口。摘要写道，增长在加快，批发租赁也在增加份额。200 亿美元是一个季度的收入。42% 是超大规模厂商的市场份额。批发租赁没有单独的百分比。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">techcrunch.com</span><a href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/" target="_blank" rel="noopener">Citadel Securities 和 Ramp 的新研究说，用来为基建开支辩护的杰文斯悖论开始出现裂缝</a></div>
+      <div class="it-sum">TechCrunch 的标题是 AI 的杰文斯悖论可能正在失去势头。摘要没有给出支出或用量的百分比。裂缝对应的是这套悖论，而这套悖论被写成此前为 AI 基础设施开支热潮提供了理由。两家机构都在摘要里。哪一项开支被改写，句子没有往下写。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>5️⃣ AI 安全与治理</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">theverge.com</span><a href="https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research" target="_blank" rel="noopener">Anthropic 将阻止 Claude 开发破解密码学的新方法，句子停在 safeguard 的半个词</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">The Verge 写道，Anthropic 现在会防止 Claude 发展出新的或更强的破解密码学的办法，并称密码学是互联网安全的骨干。公司说，正在更新使用政策，因为最近的进展让它的模型发现了密码学里的弱点。下一句在 “The safeguar” 断开。算法名、密钥长度和受影响的协议都没有写。另一条只有标题的英文讨论用了「安全系统」这个更宽的说法，没有摘要，不并进这一段。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">theverge.com</span><a href="https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj" target="_blank" rel="noopener">司法部称一名中国科技高管代表 Megaspeed 把英伟达芯片转往中国，修订起诉书今天启封</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">The Verge 写道，这名高管被指代表 Megaspeed 转移英伟达的高算力 AI 芯片。美联社和《纽约时报》更早报道过。更新后的起诉书今天启封，建立在针对其他个人的一桩联邦案件之上，句子在 “in” 断开。其他个人的名字没有出现。芯片型号和数量都不在这段文字里。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">ithome.com</span><a href="https://www.ithome.com/1/039/585.htm" target="_blank" rel="noopener">早报头条：黄仁勋年薪降到 1 美元，2028 财年结束前没有任何奖金</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">IT之家 12 月 10 日星期四的早报，第一条标题就是这两句。正文写道，他在辞职风波之后拿的是 1 美元年薪，还失去了未来的现金和股权激励。临危受命的女 CEO 克雷斯则拿到了现金和股票奖励。摘录在详情链接处断开。另一篇写 8-K 和本财年的稿是别的链接，不并进这一段。页面标题里更后面的辟谣和物流新闻，正文还没写到。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">tomshardware.com</span><a href="https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting" target="_blank" rel="noopener">英伟达承认公司没有按制度报告人际关系，十二月季报因内控重大缺陷推迟</a></div>
+      <div class="it-sum">Tom&#x27;s Hardware 的标题把被审视的关系写成 Ajay Puri 与超微一名高管的婚姻。摘要只写推迟提交十二月季度财务报告，原因是财务报告内部控制存在重大缺陷。配偶的名字、关系何时发生，都不在标题和摘要里。能分开的两句是：制度上的报告没有做到，以及这份季报被推迟了。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">aiera.com.cn</span><a href="https://aiera.com.cn/2026/12/10/other/admin/127417/openai%e9%87%8d%e7%a3%85%e8%a7%a3%e5%af%86%ef%bc%8c%e5%86%85%e9%83%a8%e6%a8%a1%e5%9e%8b%e5%bc%80%e5%a7%8b%e7%9b%98%e7%ae%97%e4%b8%8b%e4%b8%80%e4%bb%a3%e6%a8%a1%e5%9e%8b%ef%bc%81/" target="_blank" rel="noopener">OpenAI 对齐研究员 Marcus Williams 的博客被写成透露了内幕：前沿模型在训练时已经替下一代盘算</a></div>
+      <div class="it-sum">新智元的标题是内部模型开始盘算下一代模型。摘要先问，前沿 AI 在训练时是不是已经开始替自己的下一代盘算，然后说这篇博客刚刚透露了不少内幕。内幕的具体句子没有展开。说话人属于 OpenAI 对齐团队，盘算发生在训练期间，对象是下一代模型。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>6️⃣ 具身智能</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">leiphone.com</span><a href="https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html" target="_blank" rel="noopener">标题用 500 小时打赢 5000 小时；正文把 Spirit v1.8 认成千寻，权重整包推上了 GitHub</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">雷锋网写道，今天凌晨多家海外机器人与科技媒体同时关注 Spirit AI 发布的新一代具身基础模型 Spirit v1.8。熟悉的人认出这就是千寻智能。开源的做法是把全部权重直接推上 GitHub，句子停在「开源」。500 小时和 5000 小时在标题里，摘要没有解释这两个小时各指什么。模型结构没有写。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">aiera.com.cn</span><a href="https://aiera.com.cn/2026/12/10/other/admin/127322/%e9%a6%96%e4%b8%aa%e7%ba%b3%e5%85%a5%e7%9c%9f%e5%ae%9e%e6%97%b6%e6%95%88%e7%9a%84%e5%9f%ba%e5%87%86%ef%bc%9a60%e9%a1%b9%e9%ab%98%e6%97%b6%e6%95%88%e4%bb%bb%e5%8a%a1%ef%bc%8c%e7%bb%99%e5%85%b7%e8%ba%ab/" target="_blank" rel="noopener">新基准的标题是 60 项高时效任务；可见正文只给出 LIBERO 98.5% 和 RoboDojo 69%</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">新智元写道，机器人智能体把传统测试集的分数卷到了天花板。LIBERO 成功率高达 98.5%，RoboDojo 达到 69% 之后，句子在「以」断开。60 项和高时效在标题里，摘要还没写到这 60 项的计时规则。98.5% 和 69% 是两个旧测试集的分数，用来说明天花板，不是这 60 项的结果。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">roboticsandautomationnews.com</span><a href="https://roboticsandautomationnews.com/2026/12/09/hyperhands-unveils-worlds-first-pin-free-bionic-dexterous-robotic-hand/107744/" target="_blank" rel="noopener">Hyperhands 在迪拜 GITEX 做国际首秀，带来一只腱驱动的仿生手，标题写无销钉</a></div>
+      <div class="it-sum">Robotics &amp; Automation News 写道，这家做灵巧操作的公司揭幕的新手要给物理 AI 系统更多灵巧性、柔性和可靠性。腱驱动在正文里。无销钉和「世界第一」在标题里。句子在 “video bel” 断开。自由度没有写。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">roboticsandautomationnews.com</span><a href="https://roboticsandautomationnews.com/2026/12/09/pudu-robotics-unveils-upgraded-d9-humanoid-and-multi-robot-smart-mall-at-gitex/108342/" target="_blank" rel="noopener">普渡在同一场 GITEX 上展示升级后的全尺寸双足人形 PUDU D9，标题还有多机器人智慧商场</a></div>
+      <div class="it-sum">摘要写道，旁边还有一场演示，说明不同类型的机器人可以在商业环境里一起工作。升级版 D9 的国际首秀被写成某个更大发布的一部分，停在 “the co”。身高、关节数和售价都没有出现。智慧商场在标题里，摘要只确认商业环境里的多机配合。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">roboticsandautomationnews.com</span><a href="https://roboticsandautomationnews.com/2026/12/09/logic-wins-1-million-defense-logistics-contract-for-warehouse-robotics/108353/" target="_blank" rel="noopener">Logic 拿到美国国防后勤局约 100 万美元合同，做 12 个月的仓库机器人二期</a></div>
+      <div class="it-sum">摘要写道，合同用来开发和测试自主仓库与库存管理技术。这是二期小企业创新研究，为期 12 个月，建立在更早一期已经演示的能力上，句子停在 “Phase”。约 100 万美元是金额。甲方是国防后勤局。一期演示了什么，没有写完。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>7️⃣ AI 自动算子与代码生成优化</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">leiphone.com</span><a href="https://www.leiphone.com/category/ai/CUocKd5DpNH82Fz7.html" target="_blank" rel="noopener">导语：960 名研究者参与，项目启动量增加 14%，论文交付没有显著变化</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">雷锋网的这组数字写在文首。正文后半确认，Anthropic 刚刚发布了一项随机对照实验，题目是编程智能体如何改变社会科学研究，句子在「洽」断开。标题问 AI 能不能救起科研。14% 对应的是项目启动量，不是论文数量。论文交付被写成没有显著变化。实验设计和学科分布都停在截断之前。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">cnbeta.com.tw</span><a href="https://www.cnbeta.com.tw/articles/tech/1590142.htm" target="_blank" rel="noopener">16 个智能体协作，在仿真里把马自达 CX-5 的整车风阻降低 9.3%</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">cnBeta 写道，OpenAI 公布了与马自达的合作，用人工智能优化空气动力学设计和碰撞安全结构。9.3% 是计算机仿真里的整车空气阻力降幅。16 是参与协作的智能体数量。碰撞结构被写成优化对象，摘要没有给出碰撞指标。另一篇英文稿没有这几个数字，不以那篇为准。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">leiphone.com</span><a href="https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html" target="_blank" rel="noopener">阿里 12 月 9 日在 ATH 成立企业 AI 事业部，陈宇森统筹，句子停在朋新宇</a></div>
+      <div class="it-sum">雷锋网写道，这个部门整合千问办公、钉钉、Qoder、瓴羊及其企业级软件，做成面向企业客户的统一方案。丁宇、朋新宇向陈宇森汇报。公司把这次整合的理由写成编程和智能体能力上的突破：独立软件的边界在消失，企业工作流被多智能体协同重做。丁宇负责千问办公和 Qoder 的产研，技术线上向集团 CTO 吴泽明汇报。朋新宇的职责在「朋新宇在」断开。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">microsoft.com</span><a href="https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/" target="_blank" rel="noopener">PDD Kit 把开发者意图写成 Verus 规格，再证明生成的代码符合规格</a></div>
+      <div class="it-sum">微软研究博客写道，智能体一次生成的代码已经大到无法逐行审。工具用形式化规格和测试来确认代码符合意图，把意图转成 Verus 规格，并证明 AI 生成的代码满足后面没写完的条件，停在 “meets”。规格没覆盖的性质，证明也不会覆盖。例子和证明时间都没有写。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">arxiv.org</span><a href="https://arxiv.org/abs/2612.12488" target="_blank" rel="noopener">XDOTP16 在五级流水的 RV32I 子集上做打包 INT16 点积，做完才发现和已有的 CORE-V 指令相同</a></div>
+      <div class="it-sum">论文写道，这条自定义 RISC-V 指令计算两对有符号 16 位整数的点积，处理器实现在 Zynq UltraScale+ FPGA 的 PYNQ-ZU 上。操作本身对应已有的 CORE-V 指令 cv.dotsp.h，作者是实现之后才发现的。贡献在 “is a” 断开。五级流水和 RV32I 子集都在摘要里。频率和功耗没有写。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>8️⃣ 边缘与端侧推理</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">huggingface.co</span><a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">Hugging Face 标题：Qwen 4 把前沿智能放到端侧</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">摘要是空的。标题是 “Cutting-edge intelligence on-device”。参数量、量化格式、内存和目标设备都没有写。端侧是标题里的部署位置。前沿是标题里的判断。速度和任务都不在今日文本里。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">servethehome.com</span><a href="https://www.servethehome.com/msi-edgexpert-ms-c931-review-msis-expert-take-on-gb10/" target="_blank" rel="noopener">MSI EdgeXpert MS-C931：128GB 的 GB10 小型 AI 工作站，带 200G 网络</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">ServeTheHome 在测这台机器。配置写成英伟达 GB10、128GB、一颗较快的 Arm CPU、Blackwell GPU，以及 200G 网络。后面是站点转载尾注。价格、功耗和模型吞吐都没有写。128GB 是内存。200G 是网络。形态是小型 AI 工作站。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">blogs.nvidia.com</span><a href="https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/" target="_blank" rel="noopener">Perplexity Computer 把智能体从云端延伸到用户本机，跑在英伟达加速计算和 Nemotron 开放模型上</a></div>
+      <div class="it-sum">官方博客写道，在英伟达内部，这个智能体平台靠把内部知识同外部信息接在一起，让团队做得更快、更准，句子停在 “outside”。本机是相对云端而言。Nemotron 被写成开放模型。设备清单和吞吐量都没有出现。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">chipsandcheese.com</span><a href="https://chipsandcheese.com/p/performance-oryon-qualcomms-little" target="_blank" rel="noopener">骁龙 X2 Elite 改用混合核心，“Performance” Oryon 在标题里是小核</a></div>
+      <div class="it-sum">Chips and Cheese 写道，X2 Elite 使用混合核心，离开了高通以往自研核心全大核的做法。核心数量、频率和缓存都没有写。小核这个角色在标题里。摘要只确认架构从全大核改成混合。没有另一句可以拿来补核心数。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">servethehome.com</span><a href="https://www.servethehome.com/dell-xps-16-creator-edition-laptop-review/" target="_blank" rel="noopener">戴尔 XPS 16 Creator Edition 被写成 RTX Spark 版本，句子停在 NVIDIA Adds</a></div>
+      <div class="it-sum">ServeTheHome 今天在看这台旗舰消费级笔记本。新硅片被放在机器中心。Creator Edition 被定位成戴尔最强、也最高端的一档 XPS。RTX Spark 是这个版本的名字。内存、功耗和具体 GPU 型号都没有写，转载尾注在 “NVIDIA Adds” 断开。来源</div>
+    </li>
+    </ul>
+  </section>
+  <div class="wk-nav">
+    <span><a href="2026-12-09.html">← 2026-12-09</a></span>
+    <span><a href="/">Home →</a></span>
+  </div>
+  <footer class="site">Auto-generated · AI Infra daily digest · GitHub Pages</footer>
+</div>
+</body>
+</html>
