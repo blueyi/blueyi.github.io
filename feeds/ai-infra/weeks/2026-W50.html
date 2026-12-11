@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Infra Weekly · 2026-W50 · 12-07 ~ 12-13</title>
+<link rel="stylesheet" href="../../assets/feeds.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="/"><svg class="home-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>Home</a> / <a href="../../index.html">Feeds</a> / <a href="../index.html">AI Infra Weekly</a> / 2026-W50</div>
+  <header class="site">
+    <h1>AI Infra Weekly · 2026-W50 · 12-07 ~ 12-13</h1>
+    <div class="sub">AI Infra Weekly weekly digest</div>
+  </header>
+  <div class="meta-bar">
+    <span>Window: <b>2026-12-05 ~ 2026-12-12</b></span>
+    <span>Sources: <b>HN / arXiv / industry media / official / funding / markets</b></span>
+    <span>Issue: <b>2026-W50</b></span>
+  </div>
+  <div class="highlights">
+    <h2>🌟 本周亮点</h2>
+    <ol>
+      <li>英伟达对部分区域云改成自己持有芯片：Tom&#x27;s Hardware 记载，从 Vera Rubin 起改为租用而不是出售，并打算在整个可用寿命内保留所有权，用来减少转售到中国。</li>
+      <li>博通近 5 日上涨 13.08%，新智元写道 12 月 9 日财报超预期、当日股价约涨 3%。美光近 5 日上涨 11.6%；同期有文章把后续 HBM 写成要和 AI 芯片一起设计的部件，也有报道称 TLC 512Gb 晶圆现货价大约下跌 20%。</li>
+      <li>ERCOT 预计德州电力需求到 2032 年可能翻倍，并在数据中心审计里取消 18 个项目。Karman 完成 3.2 亿美元融资，用超临界二氧化碳做数据中心冷却。</li>
+      <li>KV 缓存优化仍要编译进 vLLM 和 SGLang 才进得了生产引擎。KFC 在给封装了高带宽闪存的 GPU 写编译器，让计算和读写别互相堵死。LoopMax 把投机解码用到循环 Transformer 上。</li>
+      <li>端侧这边，DreamLite2 用混合注意力和步数蒸馏把扩散 Transformer 收进手机，GB10 小工作站有了 128GB 内存和 200G 网络的整机评测。机器人算力、部署和推理系统没有够格的公开条目。</li>
+    </ol>
+  </div>
+  <section class="domain" id="chips">
+    <h2>1️⃣ AI 芯片</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://chipsandcheese.com/p/nvidia-veras-system-architecture" target="_blank" rel="noopener">Vera 服务器芯片的系统架构在挤带宽</a></div>
+      <div class="it-sum">Chips and Cheese 写了英伟达 Vera 服务器芯片的系统架构，题目放在如何把带宽推上去。公开摘要只说这颗芯片瞄准很高的单核性能，没有给出可引用的带宽或频率数字。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://chipsandcheese.com/p/nvidias-olympus-core-pushing-server" target="_blank" rel="noopener">Olympus 核心要抬服务器的单线程性能</a></div>
+      <div class="it-sum">同一系列文章讨论英伟达 Olympus 核心。作者指出，服务器芯片长期以来单线程性能低于同期客户端芯片，这篇文章把问题放在如何把单线程性能往上推。摘要里没有测试分数。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/" target="_blank" rel="noopener">后 HBM 时代，内存要和 AI 芯片一起设计</a></div>
+      <div class="it-sum">SemiEngineering 讨论高带宽内存的下一步，点名 cHBM、SPHBM、zHBM 和 ZAM。文章的判断是，内存不再是一颗通用零件，而会变成和 AI 系统一起设计的部件。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://aiera.com.cn/2026/12/11/other/admin/127466/%e8%8b%b1%e4%bc%9f%e8%be%be%e9%9c%b8%e4%b8%bb%e5%8d%b1%e4%ba%86%ef%bc%9fai%e4%ba%94%e5%b7%a8%e5%a4%b4%e8%81%94%e6%89%8b%e5%9b%b4%e5%89%bf%ef%bc%8c%e5%8d%9a%e9%80%9a%e7%8b%82%e7%a0%b8%e5%ae%9a%e5%88%b6/" target="_blank" rel="noopener">博通财报超预期，定制芯片被写成对英伟达的挤压</a></div>
+      <div class="it-sum">新智元写道，12 月 9 日博通发布超预期财报，当日股价上涨约 3%，并把定制 AI 芯片放进对英伟达的竞争叙事里。标题里的「五巨头联手」没有在摘要中列出公司名单，这里不补名字。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online" target="_blank" rel="noopener">TLC 512Gb 晶圆现货价大约下跌 20%</a></div>
+      <div class="it-sum">Tom&#x27;s Hardware 引述一份报告：TLC 512Gb 晶圆现货价下跌约 20%，且这个月现货价格整体往下走。文章据此认为，现货下跌叠上后续新增产能，SSD 有变便宜的条件。说的是现货，不是合约价。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="compilers">
+    <h2>2️⃣ AI 编译器与框架</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.15049v1" target="_blank" rel="noopener">KFC：给带高带宽闪存的 GPU 写编译器</a></div>
+      <div class="it-sum">高带宽闪存把 TB 级 3D NAND 做进 GPU 封装，峰值读带宽接近 HBM，用来放权重和溢出的 KV 缓存。权重扫描和 KV 写入若共用闪存 bank，一次写入就能把整段扫描堵住数毫秒。KFC 是一套语言和编译器，用来把计算和这些 I/O 重叠开。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.14168v1" target="_blank" rel="noopener">LePallas 用 Lean 核对 TPU Pallas 内核</a></div>
+      <div class="it-sum">定制的 TPU Pallas 内核已经用在大规模机器学习里，但块切分、输出块重复访问、异步 DMA 同步，以及和 JAX 参考实现不一致，都可能埋下错。LePallas 用 Lean 4 针对这些问题做形式化验证。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener">CANN 开源一年后，基础软件有没有走过拐点</a></div>
+      <div class="it-sum">InfoQ 以昇腾 CANN 开源一年多为主题，问中国 AI 基础软件是否已从被动适配走到和硬件一起做原生设计。公开摘要没有给出新的接口清单或性能数字。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="https://arxiv.org/abs/2612.09934" target="_blank" rel="noopener">MiniMax-H3 搬上昇腾：GPU 的稀疏注意力分块水土不服</a></div>
+      <div class="it-sum">Ascend-H3 是面向昇腾 NPU 的全栈加速，包含稀疏核、生成流水线和并行策略。论文指出，GPU 上靠动态选块加速的 Video Sparse Attention，其分块方式到了昇腾会让 KV 访问变散、tile 变碎，Cube 利用率上不去。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="inference-dc">
+    <h2>3️⃣ AI 推理优化（数据中心）</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.16243v1" target="_blank" rel="noopener">把 KV 缓存优化编译进 vLLM 和 SGLang</a></div>
+      <div class="it-sum">改 KV 缓存形状、数据类型或内容的方法，在研究原型里能提高吞吐、降低延迟，却很少进到 vLLM、SGLang 这类生产引擎。KVCC 要做的就是把这些优化编译进去。作者写明的第一道障碍，是研究者得按引擎内部把方法重写一遍。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.16465v1" target="_blank" rel="noopener">GC-ECO 面对 MoE 解码的显存延迟墙</a></div>
+      <div class="it-sum">专家并行的 MoE 解码被两件事卡住：从 HBM 读权重，以及流水线要等最慢的那张 GPU。摘要对比了现有做法：MegaMoE 让通信和矩阵乘共享流式多处理器，会挤占 HBM 带宽；把 token 均匀切开则是另一条路。GC-ECO 针对的就是这道延迟墙。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.16414v1" target="_blank" rel="noopener">FuseFlow 用大内核重叠张量并行的计算和通信</a></div>
+      <div class="it-sum">张量并行把大模型推理的延迟压下去，但即使走 NVLink，通信开销仍可到 20%。已有做法多是把单次通信和相邻的矩阵乘重叠。FuseFlow 用 mega kernel，把计算和通信的重叠做得更通用。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.16928v1" target="_blank" rel="noopener">双列张量并行，专攻 MoE 推理</a></div>
+      <div class="it-sum">MoE 层占掉大模型推理延迟的很大一块，权重分布在多张 GPU 上。现有部署通常小批量用张量并行、大批量用专家并行，两边在矩阵效率、负载均衡和通信重叠上各有取舍。这篇论文提出双列张量并行。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="https://arxiv.org/abs/2612.11533" target="_blank" rel="noopener">LoopMax：循环 Transformer 上的投机解码</a></div>
+      <div class="it-sum">LoopMax 面向权重共享的循环 Transformer。它复用预训练权重和最后一圈的前缀 KV 缓存，在较浅的深度上并行起草 token，再跨循环深度做验证。作者称这样能拉开解码速度，并提高接受长度。摘要没有给出具体倍数。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="datacenter">
+    <h2>4️⃣ 数据中心与基础设施</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/" target="_blank" rel="noopener">德州电力需求到 2032 年或翻倍，18 个项目被拿掉</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">ERCOT 预计，在数据中心推动下，德州电力需求到 2032 年可能翻倍。同一轮数据中心审计里，18 个拟建项目被取消资格。这是电网侧的准入结果，不是已经建成的负荷。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/" target="_blank" rel="noopener">罗马尼亚 Reșița 项目因电、光纤和供水取消</a></div>
+      <div class="it-sum">Data Center Dynamics 报道，罗马尼亚西部 Reșița 的数据中心项目被取消。原因是没有落实所需的电力、光纤和供水。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/" target="_blank" rel="noopener">CoreWeave 计划在佛罗里达建 192.5MW 数据中心</a></div>
+      <div class="it-sum">CoreWeave 计划在佛罗里达州 Indiantown 建设 192.5MW 数据中心，并与 Fontainebleau Digital、Warfield 18 LLC 一起作为开发伙伴。报道说的是计划，不是已经送电。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://blogs.nvidia.com/blog/grid-data-centers/" target="_blank" rel="noopener">英伟达谈能跟着电网调档的数据中心</a></div>
+      <div class="it-sum">英伟达把传统数据中心比成电灯开关，要么全开要么全关。负责超智能工厂的 Warren Barkley 说，下一代可以更像调光器，跟着电网一起变负荷。这是公司在 GTC 场合的说法。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html" target="_blank" rel="noopener">不改液冷系统，只换 GB300 机柜的冷板</a></div>
+      <div class="it-sum">雷锋网以 GB300 NVL72 为例：72 颗 GPU 的机柜功耗大约 140kW，液冷已经是这种密度的基础配置。标题称不改液冷系统、只换一块冷板，GPU 还能再降 10℃。公开摘要没有写明冷板厂商和测试条件。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="safety">
+    <h2>5️⃣ AI 安全与治理</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin" target="_blank" rel="noopener">英伟达改以租用持有 Vera Rubin，防范芯片转售</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">Tom&#x27;s Hardware 记载黄仁勋的合规方案：对部分区域云服务商改为租用而不是出售，从 Vera Rubin 开始，在芯片整个可用寿命内由英伟达保留所有权，以避免系统被转售到中国。中外多家报道了同一次国会听证，这里只保留对方案本身的描述。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge hn">HN</span><span class="badge score">1656★</span><a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants" target="_blank" rel="noopener">1656 分的讨论：TRACE 法案会不会压住开源模型</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">Hacker News 上这篇帖子拿到 1656 分。标题认为 Anthropic 首席执行官达里奥·阿莫迪希望借 TRACE 法案压制开源大模型。这是作者的判断，不是法案原文，帖子也没有附上条文摘要。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge hn">HN</span><span class="badge score">245★</span><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/" target="_blank" rel="noopener">预训练数据被指会显著影响失准</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">Anthropic 对齐网站的文章标题是：预训练数据可以在模型失准里扮演很大角色。Hacker News 讨论为 245 分。条目没有摘要，这里不补充实验设置或数字。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge hn">HN</span><span class="badge score">119★</span><a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener">Anthropic 更新 8 月风险报告里的两项评估</a></div>
+      <div class="it-sum">Anthropic 更新了 8 月风险报告中的对齐评估，以及 AI 研发风险评估。Hacker News 讨论为 119 分。标题没有写出新的分级或分数。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/" target="_blank" rel="noopener">美国官员在讨论对 AI 做软国有化</a></div>
+      <div class="it-sum">TechCrunch 报道，美国官员正在探索对 AI 进行「软国有化」。文章同时写道，外国国籍、药物使用和非常规生活方式，可能让一部分前沿研究人员更难拿到安全许可。说的是正在讨论，不是已经立法。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="embodied-infra">
+    <h2>6️⃣ 具身智能（基础设施视角）</h2>
+    <div class="empty">本周该方向公开源未见重大动态。</div>
+  </section>
+  <section class="domain" id="autokernel">
+    <h2>7️⃣ AI 自动算子与代码生成优化</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.16515v1" target="_blank" rel="noopener">OptiLean：硬件优化代理先过 Lean 证明</a></div>
+      <div class="it-sum">大模型代理可以很快改数字电路，但改出来的设计可能钻验证空子、违反规格。OptiLean 在优化环里加了一道可信门：代理同时给出实现和 Lean 证明，门禁把设计译成 Lean，对照固定规格检查，只放行验证通过的候选。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.14258v1" target="_blank" rel="noopener">Revolta：核验智能体写出的机器学习内核</a></div>
+      <div class="it-sum">智能体已经能大量生成和调优机器学习内核，验证成了短板，既拖慢代理循环里的检查，也关系到优化后的内核能不能安全上线。Revolta 是一套多指令集框架，用来做这件核验。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.17157v1" target="_blank" rel="noopener">会写 RTL，不等于读得懂综合之后的电路</a></div>
+      <div class="it-sum">大模型已经能写出像样的 RTL，并从写测试平台一直用到后端的 DRC 清理。这篇报告区分两件事：写出 RTL，以及理解这段 RTL 代表什么、逻辑综合之后变成什么。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.15841v1" target="_blank" rel="noopener">VeriTune 用综合结果，逼模型写出能综合的 RTL</a></div>
+      <div class="it-sum">很多模型按自然语言规格生成的 RTL 根本综合不过，芯片流程里用不了。已有工作优化功能正确性或设计质量，却不直接把模型往「能综合」上微调。VeriTune 用综合结果来做偏好对齐。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="edge">
+    <h2>8️⃣ 边缘与端侧推理</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="https://arxiv.org/abs/2612.12225" target="_blank" rel="noopener">DreamLite2 把扩散 Transformer 收进手机</a></div>
+      <div class="it-sum">DreamLite2 是一个紧凑的扩散 Transformer，在手机上同时做文生图和按指令改图。手段包括混合注意力、潜空间降采样、多阶段训练和步数蒸馏。摘要没有给出参数量。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://chipsandcheese.com/p/performance-oryon-qualcomms-little" target="_blank" rel="noopener">骁龙 X2 Elite 改用大小核</a></div>
+      <div class="it-sum">Chips and Cheese 写高通 Snapdragon X2 Elite 里的小核 Oryon。这代改成大小核混合，不再沿用该系列以前自研核心的全大核做法。摘要没有给出频率或能效数字。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://www.servethehome.com/msi-edgexpert-ms-c931-review-msis-expert-take-on-gb10/" target="_blank" rel="noopener">MSI 的 GB10 小工作站：128GB 内存和 200G 网络</a></div>
+      <div class="it-sum">ServeTheHome 评测 MSI EdgeXpert MS-C931。这是一台基于英伟达 GB10 的小型 AI 工作站，内存 128GB，搭配 Arm CPU、Blackwell GPU 和 200G 网络。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://www.qbitai.com/2026/12/516549.html" target="_blank" rel="noopener">无问芯穹中标广东联通的端侧 PC 项目</a></div>
+      <div class="it-sum">量子位报道，无问芯穹中标广东联通产互的 AI+PC 项目，方向是端云协同把端侧智能落下去。摘要写的三道关是整机推理、端云协同和内生安全。稿件没有给出中标金额。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain industry" id="industry">
+    <h2>📈 产业动态</h2>
+    <details class="stocks-fold">
+      <summary>上市公司风向（9 只，点击展开 · 截至最近收盘）</summary>
+      <div class="stock-region">🌍 海外</div>
+      <table class="stocks"><thead><tr><th>公司</th><th>最新价</th><th>周涨跌</th><th>关键事件</th></tr></thead><tbody>
+        <tr><td>英伟达 <span class="tk">NVDA</span></td><td>127.53 USD</td><td class="down">-2.55%</td><td>TechCrunch 12 月 10 日写道，11 月 23 日人事回归带来的涨幅已基本回吐。本表涨跌幅是近 5 日行情，不是那篇稿件里的累计回撤。</td></tr>
+        <tr><td>AMD <span class="tk">AMD</span></td><td>420.28 USD</td><td class="down">-1.96%</td><td></td></tr>
+        <tr><td>博通 <span class="tk">AVGO</span></td><td>350.8 USD</td><td class="up">+13.08%</td><td>新智元称 12 月 9 日财报超预期，当日股价约涨 3%。本表 13.08% 是近 5 日涨跌，两数字不是同一口径。</td></tr>
+        <tr><td>台积电 <span class="tk">TSM</span></td><td>330.97 USD</td><td class="down">-2.88%</td><td></td></tr>
+        <tr><td>美光 <span class="tk">MU</span></td><td>756.75 USD</td><td class="up">+11.6%</td><td>SemiEngineering 本期在讨论 cHBM、SPHBM、zHBM 和 ZAM。涨跌幅本身不代表那篇文章的结论。</td></tr>
+        <tr><td>Arm <span class="tk">ARM</span></td><td>156.95 USD</td><td class="up">+2.01%</td><td></td></tr>
+        <tr><td>英特尔 <span class="tk">INTC</span></td><td>54.65 USD</td><td class="down">-1.78%</td><td></td></tr>
+        <tr><td>超微SMCI <span class="tk">SMCI</span></td><td>21.58 USD</td><td class="down">-6.5%</td><td></td></tr>
+      </tbody></table>
+      <div class="stock-region">🇨🇳 国内（A股/港股）</div>
+      <table class="stocks"><thead><tr><th>公司</th><th>最新价</th><th>周涨跌</th><th>关键事件</th></tr></thead><tbody>
+        <tr><td>中际旭创 <span class="tk">0.300308 · A股</span></td><td>416.75 CNY</td><td class="up">+0.77%</td><td></td></tr>
+      </tbody></table>
+    </details>
+    <h3 class="sub-h">融资与独角兽</h3>
+    <ul class="items">
+      <li><div class="it-title"><span class="badge amt">$320M</span><span class="badge region">海外</span><a href="https://siliconangle.com/2026/12/11/data-center-cooling-startup-karman-industries-closes-320m-round-backed-by-google-microsoft/" target="_blank" rel="noopener">Karman 完成 3.2 亿美元 B 轮，做数据中心冷却</a></div><div class="it-sum">SiliconANGLE 报道，Karman Industries 用超临界二氧化碳做数据中心冷却，完成 3.2 亿美元融资。Interlagos 和 Riot Ventures 领投这轮 B 轮，标题写明谷歌和微软也参与支持。金额来自该报道。</div></li>
+      <li><div class="it-title"><span class="badge region">海外</span><a href="https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/" target="_blank" rel="noopener">量子计算初创今年融资超过 65 亿美元</a></div><div class="it-sum">Crunchbase 统计，量子计算初创公司今年从种子轮到成长期合计融资刚过 65 亿美元，比 2025 年创下的前纪录高出 60% 以上。这是全年累计，不是本周某一轮的金额。</div></li>
+    </ul>
+  </section>
+  <div class="wk-nav">
+    <span><a href="../index.html">← All issues</a></span>
+    <span><a href="../../index.html">Feeds home →</a></span>
+  </div>
+  <footer class="site">Auto-generated · HN / arXiv / industry media / markets · GitHub Pages</footer>
+</div>
+</body>
+</html>
