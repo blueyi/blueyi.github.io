@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Infra Daily · 2026-12-12</title>
+<link rel="stylesheet" href="assets/daily.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="/"><svg class="home-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>Home</a> / <a href="index.html">Daily</a> / 2026-12-12</div>
+  <header class="site">
+    <h1>AI Infra Daily · 2026-12-12 · 周六</h1>
+    <div class="sub">AI Infra daily news digest — chips / compilers / inference / datacenters / safety / embodied / autokernels / edge</div>
+  </header>
+  <div class="meta-bar">
+    <span>Window: <b>2026-12-11 ~ 2026-12-12</b></span>
+    <span>Sources: <b>HN / arXiv / tech blogs / Chinese media / embodied RSS</b></span>
+    <span>Date: <b>2026-12-12</b></span>
+  </div>
+  <div class="highlights">
+    <h2>🌟 今日亮点</h2>
+    <ol>
+      <li><b>GPT-6.3 Astra 在 IT 早报里速度飙升 25%，首次原生支持运动与声音，并同步推出持久化模式；Hacker News 同一发布为 980 分。</b>：早报还写了编码、视觉设计和专业工作的突破，以及基准领先、成本大幅降低。持久化模式保存什么，摘录没有写完。Verge 的原生音视频对比停在 informat，不并进这条。来源</li>
+      <li><b>英伟达对区域云服务商改成租赁先进 AI 芯片并保留所有权，Tom&#x27;s Hardware 把目的写成阻止转卖到中国。</b>：链接后半段的寿命和起始代际没有用。博通 12 月 9 日财报超预期、股价涨约 3%，五巨头和定制芯片的规格正文没写。HBM 的四个名字是 cHBM、SPHBM、zHBM 和 ZAM，结论停在共同设计。来源</li>
+      <li><b>Karman 融资 3.2 亿美元，自称一台 HPU 可搬走 10 兆瓦热量，替代五台常规冷机且功耗少 10%。</b>：Temple 的 Stampede 是 400 兆瓦项目，ERCOT 审计后没拿到并网绿灯，因此停工。ERCOT 另文预计 2032 年得州电力需求可能翻倍，并取消 18 个拟议项目的资格。两篇没有写明是不是同一份名单。来源</li>
+      <li><b>TRACE 法案和开放大模型的帖子是 1761 分，标题是问句，正文不在材料里。</b>：Anthropic 周四发了两份长风险报告，另有一篇 45 页论文停在 advance，标题里的内部数据叫 Model 7。特朗普周五的备忘录要扩大 AI 在联邦网络防御中的使用。盖茨对 CNBC 的最后一句停在「AI 会让网络攻击更」。来源</li>
+      <li><b>酷睿 Ultra 9 4970K BFC 是 28 核的 Nova Lake-S，最高 5.48GHz，标题称 Geekbench 单核比 285K 高约 19.7%，绝对分数没写出来。</b>：Counterpoint 预计 2026 年智能手机 SoC 出货量同比下降 20%，入门和中端各约 30%，旗舰出货量约降 3%；均价上涨，标题里的旗舰均价涨约 20% 正文没写完。无问芯穹中标广东联通的 AI+PC，可见的三道关是整机推理、端云协同和内生安全。来源</li>
+    </ol>
+  </div>
+  <section class="domain">
+    <h2>1️⃣ AI 芯片</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">tomshardware.com</span><a href="https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin" target="_blank" rel="noopener">英伟达改成向区域云服务商租赁先进 AI 芯片，而不是卖掉，并保留系统所有权，以免转卖到中国</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">Tom&#x27;s Hardware 的标题把商业模式写成租赁，对象是区域云服务商。摘要只有一句：黄仁勋说公司会保留 AI 系统的所有权，用来阻止转卖到中国。链接后半段的整机寿命、从哪一代开始，都没有进入标题和摘要，不用。同一事件的 Verge 稿停在 “regiona”，众议院情报委员会和准备好的发言稿在那一篇，不并进这条。系统怎么收回、区域名单、已经售出的机器算不算，这篇都没有写。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">semiengineering.com</span><a href="https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/" target="_blank" rel="noopener">HBM 的下一步被写成 cHBM、SPHBM、zHBM 和 ZAM，内存不再是一件通用零件</a></div>
+      <div class="it-sum">SemiEngineering 的摘要说，这些形态指向内存成为 AI 系统里共同设计的一部分。容量、堆叠层数、接口和量产时间都没有写。四个名字都在摘要里。结论停在共同设计，而不是某一家已经宣布的路线图。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">aiera.com.cn</span><a href="https://aiera.com.cn/2026/12/11/other/admin/127466/%e8%8b%b1%e4%bc%9f%e8%be%be%e9%9c%b8%e4%b8%bb%e5%8d%b1%e4%ba%86%ef%bc%9fai%e4%ba%94%e5%b7%a8%e5%a4%b4%e8%81%94%e6%89%8b%e5%9b%b4%e5%89%bf%ef%bc%8c%e5%8d%9a%e9%80%9a%e7%8b%82%e7%a0%b8%e5%ae%9a%e5%88%b6/" target="_blank" rel="noopener">12 月 9 日博通财报超预期，股价涨约 3%；标题里的五巨头和定制芯片，正文没有展开</a></div>
+      <div class="it-sum">新智元写道，英伟达当天踩线补交季报，黄仁勋年薪被曝砍至 1 美元，同日博通发布超预期财报，股价涨约 3%。标题是 AI 五巨头联手围剿、博通狂砸定制芯片。五家是谁、定制芯片叫什么、3% 相对哪一个收盘，正文都没有写。年薪 1 美元会持续到什么时候，不在这一篇。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">chipsandcheese.com</span><a href="https://chipsandcheese.com/p/nvidia-veras-system-architecture" target="_blank" rel="noopener">Vera 的系统架构文章，摘要只写到这颗服务器芯片追求高的每核性能</a></div>
+      <div class="it-sum">Chips and Cheese 的标题是 Pushing Bandwidth。摘要没有带宽数字、核心数、内存控制器或和上一代的对比。能确认的停在目标是高每核性能。带宽写在标题里，没有量化。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">chipsandcheese.com</span><a href="https://chipsandcheese.com/p/nvidias-olympus-core-pushing-server" target="_blank" rel="noopener">Olympus 核被写成把服务器单线程性能往前推，摘要只比较了服务器和同时代客户端</a></div>
+      <div class="it-sum">摘要说，服务器芯片传统上单线程性能低于同时代的客户端零件。频率、缓存和这颗核用在哪一款 CPU，都没有写。能确认的是方向：服务器单线程，而不是又一块加速卡。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>2️⃣ AI 编译器与框架</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">ithome.com</span><a href="https://www.ithome.com/1/040/798.htm" target="_blank" rel="noopener">IT 早报：GPT-6.3 Astra 速度飙升 25%，首次原生支持运动与声音，并同步推出持久化模式</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">12 月 12 日的早报把第一条写成 OpenAI 的新旗舰。正文说它在编码、视觉设计与专业工作上取得突破，多项基准测试领先竞品且成本大幅降低，首次原生支持运动与声音感知，并同步推出持久化模式。小标题里的 25% 对应速度。基准的名字、成本降了多少、持久化模式保存什么，摘录停在详情链接，没有写完。页面标题里的闲鱼禁令和游戏奖项，正文还没走到，不用。Hacker News 上同一发布是 980 分，链到 OpenAI 的介绍页，那一页的正文不在这份材料里。Verge 写到原生音视频之后，句子停在 “informat”，不并进这条。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">theregister.com</span><a href="https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245" target="_blank" rel="noopener">Meta 和英伟达称，只靠软件优化就能把面向 Muse 的 PyTorch 训练性能提到 2 倍，最新一代 Vera Rubin GPU 上到 4 倍</a></div>
+      <div class="it-sum">The Register 12 月 11 日的摘要就是这两句倍数。2 倍对应软件优化本身。4 倍对应最新一代 Vera Rubin GPU。比较基线、模型规模和是训练还是某一种算子，都没有写。能确认的是双方把提升算在 PyTorch 训练上，对象写成 Muse。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">arxiv.org</span><a href="https://arxiv.org/abs/2612.15632" target="_blank" rel="noopener">权重共享的循环 Transformer 在不超过 2 跳的浅层监督下，一过训练视野就塌掉，摘要停在 rather t</a></div>
+      <div class="it-sum">论文写道，系统推理要把学过的原子操作串到训练时没见过的深度。循环 Transformer 每一步共用一块。浅层监督下，它一过训练视野就立刻失败。因果干预把失败追到表示接口，而不是别的原因，句子停在 “rather t”。跳数上限是 2。接口具体断在哪，没有写完。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">arxiv.org</span><a href="https://arxiv.org/abs/2612.15723" target="_blank" rel="noopener">用 LoRA 只在人名那个词上打开适配器，七个模型、五家开发者里，微调过的事实能被另一个模型读到，摘要停在 fro</a></div>
+      <div class="it-sum">论文先问，奖励模型、守卫和验证器只吐一个判决词，从不复述它们判定的句子，这种训练还记不记得句子的内容。做法是训练 LoRA，把编造人物的陈述标成真或假，再只在选定的词上打开适配器。七个模型来自五家。只在人名上打开时，句子停在 “fro”。传过去的是真假标签还是整句事实，后文没有写完。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">openface.co</span><a href="https://openface.co/" target="_blank" rel="noopener">OpenFace 要给开源 AI 模型做一份永久档案，Hacker News 848 分，帖子没有摘要</a></div>
+      <div class="it-sum">标题就是这句。链接指向 openface.co。收录范围、是否保存权重、谁来运营，材料里都没有写。能确认的停在标题：对象是开源模型，目标写成永久档案。分数是这条帖子的 848。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>3️⃣ AI 推理优化（数据中心）</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">cnbeta.com.tw</span><a href="https://www.cnbeta.com.tw/articles/tech/1590438.htm" target="_blank" rel="noopener">马斯克转发 a16z 的数据：未来两到三年，智能体用的 Token 将是人类的 1000 倍</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">cnBeta 写道，AI 智能体正在成为算力需求增长的主要驱动力。马斯克于当地时间 12 月 11 日在 X 上转发 Andreessen Horowitz 的相关数据，并说了这句 1000 倍。比较的分子是智能体，分母是人类。a16z 原图里的绝对量和是训练还是推理，这篇没有展开。能确认的是他把未来两到三年的需求差写成三个数量级。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">arxiv.org</span><a href="https://arxiv.org/abs/2612.15797" target="_blank" rel="noopener">SER-RS 想把随机平滑里丢掉的那一组选择样本收回来，认证被缩短到 “to a” 就断了</a></div>
+      <div class="it-sum">随机平滑要证明分类结果在一个 ℓ₂ 半径内不变，但需要很多次高斯噪声下的前向。标准做法用一组带噪声的预测选类，再用全新的一组做认证，并且丢掉选择组，因为从数据里挑出来的类，界限会有偏。序贯方法把认证缩短，句子停在 “to a”。半径和能少掉多少次前向都没有写。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">blogs.nvidia.com</span><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/" target="_blank" rel="noopener">Gilad Shainer 周四说，超智能工厂从服务器、CPU、GPU、LPU 到 DPU、网卡和交换机，他看到的是一个计算单元，句子停在 GTC W</a></div>
+      <div class="it-sum">职务是英伟达网络高级副总裁。原话是 “I see a single unit of computing”。地点写到 GTC W 就断了。带宽、拓扑和这句判断对应的产品代都没有写。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">infoq.cn</span><a href="https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener">InfoQ 标题：DoorDash 把大模型搜索费用砍了 98%，但拼信息时效，还是原生搜索赢了</a></div>
+      <div class="it-sum">摘要只有「点击查看原文」。98% 相对哪一种基线、省下的是查询费用还是索引费用、时效差了多少，都没有写。能确认的停在标题。费用下降和时效落后同时成立，对象是大模型搜索对原生搜索。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">semiengineering.com</span><a href="https://semiengineering.com/moving-compute-to-the-data/" target="_blank" rel="noopener">把计算挪到数据旁边：传感器、内存、存储和网络内部或附近都能算，但挑战很多</a></div>
+      <div class="it-sum">SemiEngineering 的摘要只写了这个范围，以及可能降低功耗、提高性能。没有功耗百分比，也没有点名哪一种近存或近网芯片。能确认的是计算搬移的四个落点，以及作者认为挑战仍然很多。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>4️⃣ 数据中心与基础设施</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">techcrunch.com</span><a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" target="_blank" rel="noopener">Karman 融资 3.2 亿美元做数据中心热泵，自称一台 HPU 可搬走 10 兆瓦热量，替代五台常规冷机，功耗再少 10%</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">TechCrunch 12 月 11 日的标题把它写成受 SpaceX 启发的热泵公司，金额是 3.2 亿美元。摘要只有这句性能声明。投资人、轮次和工质不在这一篇。另一篇写到超临界二氧化碳，并由 Interlagos、Riot、谷歌和微软参与，句子停在 “a gro”，不并进这条。10 兆瓦是搬热量，不是 IT 负荷。10% 对应功耗，比较对象是被替代的常规冷机。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">tomshardware.com</span><a href="https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium" target="_blank" rel="noopener">得州 Temple 的 Stampede 数据中心暂停施工，400 兆瓦项目在 ERCOT 审计后没有拿到并网绿灯</a></div>
+      <div class="it-sum">Tom&#x27;s Hardware 的标题是并网不确定，所以停工。摘要写它是少数被重新分类、审计之后没有获得并网许可的项目之一。原文用了 “not give then”，意思是没给绿灯。链接后半段的州长禁令和“不公平”的说法没有进入标题和摘要，不用。400 兆瓦在标题里。地点是 Temple。客户和已经浇了多少混凝土都没有写。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">datacenterdynamics.com</span><a href="https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/" target="_blank" rel="noopener">ERCOT 预计到 2032 年得州电力需求可能翻倍，数据中心是驱动力，审计里取消了 18 个拟议项目的资格</a></div>
+      <div class="it-sum">Data Center Dynamics 的标题是需求可能翻倍，驱动因素写成数据中心。摘要只有一句：作为数据中心审计的一部分，18 个拟议项目被取消资格。翻倍是 “could”，不是已经锁定的负荷。18 个和 Temple 那个 400 兆瓦项目是不是同一份名单，这篇没有写，不合并。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">datacenterdynamics.com</span><a href="https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/" target="_blank" rel="noopener">CoreWeave 计划在佛罗里达 Indiantown 建 192.5 兆瓦数据中心，开发伙伴是 Fontainebleau Digital 和 Warfield 18 LLC</a></div>
+      <div class="it-sum">摘要只写了这两家伙伴。192.5 兆瓦和地点在标题里。谁出地、谁出电、何时送电，都没有写。能确认的是功率、城市，以及 CoreWeave 正在加入这两家作为开发伙伴。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">techcrunch.com</span><a href="https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/" target="_blank" rel="noopener">SpaceX 要在 Colossus 数据中心外围建 64 英尺高的墙，这些场地已经因噪声被告</a></div>
+      <div class="it-sum">TechCrunch 12 月 11 日写道，Colossus 数据中心成为诉讼对象，诉由是噪声滋扰。摘要接着问，也许一堵墙能解决问题。64 英尺在标题里。墙是否已经开工、能降多少分贝，都没有写。另一篇的摘要写这堵墙应能吸收并改向电厂的噪声，不并进这条。链接里更高的比较没有进入标题和摘要，不用。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>5️⃣ AI 安全与治理</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">impidev.substack.com</span><a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants" target="_blank" rel="noopener">Hacker News 1761 分的帖子问：Dario Amodei 是不是想用 TRACE 法案毁掉开放大模型</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">标题是一个问句。链接指向一篇 Substack，材料里没有正文。法案条文、哪些模型算开放、Anthropic 有没有公开支持，都没有写。能确认的停在标题和分数。1761 是这份材料里最高的 Hacker News 分数。对象被写成开放 LLM，工具被写成 TRACE Act，人物是 Dario Amodei。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">siliconangle.com</span><a href="https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/" target="_blank" rel="noopener">Anthropic 用内部称为 Model 7 的数据更新了风险说明：周四两份长报告，外加一篇 45 页的论文，句子停在 advance</a></div>
+      <div class="it-sum">SiliconANGLE 写道，公司公开了模型风险，以及正在采取的应对。更新的形式是周四发表的两份长报告。第三篇 45 页，主题是预测 AI 的进展，句子停在 “advance”。Model 7 出现在标题里，正文没有解释它是第几代对外模型。另一条 Hacker News 119 分的帖子标题写的是更新 8 月风险报告里的对齐和 AI 研发评估，不并进这条。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">cnbeta.com.tw</span><a href="https://www.cnbeta.com.tw/articles/tech/1590434.htm" target="_blank" rel="noopener">特朗普周五签署备忘录，扩大 AI 在联邦网络防御中的使用，并要求企业分享更多黑客攻击信息</a></div>
+      <div class="it-sum">cnBeta 援引政府高级官员。备忘录的目的写成加强美国网络安全。背景是接连发生的网络攻击和技术故障，其中不少攻击借助了 AI，动摇了人们对数字系统的信心。备忘录的编号、哪些部门执行、企业必须交到什么粒度，都没有写。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">ithome.com</span><a href="https://www.ithome.com/1/040/797.htm" target="_blank" rel="noopener">比尔·盖茨对 CNBC 说，他近期最担心的是网络攻击造成停摆、泄露和客户影响，摘录停在「更」</a></div>
+      <div class="it-sum">IT之家 12 月 12 日写道，当地时间 11 日的采访里，他被问到现实中最坏的情况。他警告未来一年攻击可能进一步升级，原话是“每周都会发生一些事情。”他反驳把 AI 风险警告称为末日营销，认为这些警告不是为了夸大 AI 的能力。最后一句停在“AI 会让网络攻击更”。更糟的机制没有写完。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">tomshardware.com</span><a href="https://www.tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang" target="_blank" rel="noopener">又一场闭门听证之后，标题说议员认为黄仁勋不该再当英伟达 CEO；可见正文只有 Crawford 的一句失望</a></div>
+      <div class="it-sum">Tom&#x27;s Hardware 的标题是这个判断。摘要是阿肯色州共和党议员 Rick Crawford 对记者说的话：他感谢对全体委员会的配合和透明，但对黄仁勋答不上一些问题感到失望。链接后半段的委员会全称、一个人名，以及“感到难过和关切”，都没有进入标题和摘要，不用。可见正文里的失望，指向的是答不上一些问题。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>6️⃣ 具身智能</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">roboticsandautomationnews.com</span><a href="https://roboticsandautomationnews.com/2026/12/11/dhl-oxa-and-applied-ev-advance-autonomous-baggage-handling-at-heathrow/108583/" target="_blank" rel="noopener">希思罗机场行李进入下一阶段：DHL、Oxa 和 Applied EV 要在真实空侧验证电动机器人，摘录停在 2024 年试验的 wh</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">三家宣布的是自主物流项目的下一阶段。机器人来自 Applied EV，自动驾驶来自 Oxa，验证环境写成正在使用的空侧。项目建立在 2024 年的一次试验之上，句子停在 “wh”。那次试验的规模、这一阶段的车辆数和班次都没有写完。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">roboticsandautomationnews.com</span><a href="https://roboticsandautomationnews.com/2026/12/11/wing-and-walmart-launch-drone-delivery-across-greater-tampa/108573/" target="_blank" rel="noopener">Wing 和沃尔玛把无人机配送铺到坦帕都会区，最快 30 分钟，12 月 9 日开始，摘录停在 household</a></div>
+      <div class="it-sum">服务覆盖多家沃尔玛超级中心。30 分钟是“最快”。开始日期是 12 月 9 日。它把两家公司现有的佛罗里达配送网延伸到数以万计的本地家庭，句子停在 “household”。航线和禁飞区没有写。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">roboticsandautomationnews.com</span><a href="https://roboticsandautomationnews.com/2026/12/11/researchers-develop-approach-to-keep-language-models-from-controlling-robots-directly/108588/" target="_blank" rel="noopener">伦斯勒理工的 HARMONIC 不让语言模型直接决定机器人怎么动，OntoAgent 先判断知识够不够，句子停在 to ac</a></div>
+      <div class="it-sum">这篇 12 月 11 日的报道说，架构把语言处理和物理动作的决策分开。推理代理叫 OntoAgent，用来评估自己是否有足够知识，句子停在 “to ac”。知识不够时交给谁、已经在哪种机器人上跑过，都没有写完。能确认的是语言层不再直接输出动作。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">arxiv.org</span><a href="https://arxiv.org/abs/2612.16075" target="_blank" rel="noopener">OnCue 想在部署时复用固定的全身策略做精细操作，直接改手臂关节会和身体冲突，句子停在 whole-body</a></div>
+      <div class="it-sum">论文写道，全身控制器负责平衡，但要做精细操作通常得再训练。重训下半身或学习任务残差又贵又受范围限制。直接覆盖手臂关节会改变编码器反馈，并触发手臂和身体的冲突。OnCue 被写成部署时的方法，复用一个固定的全身策略，句子停在 “whole-body”。精度和任务名单没有写完。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">siliconangle.com</span><a href="https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/" target="_blank" rel="noopener">ZaiNar 融资 1.9 亿美元，用无线网络给机器人和别的系统定位，投资人名单停在 Alpa</a></div>
+      <div class="it-sum">SiliconANGLE 12 月 10 日写道，软件让无线网络能够追踪机器人和其他系统的位置。Steve Jurvetson 和 IfMagic Ventures 联合领投。一起进来的还有 Open Doors、General Innovation，句子停在 “Alpa”。1.9 亿美元是本轮金额。定位误差和用的是哪一种无线信号，没有写。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>7️⃣ AI 自动算子与代码生成优化</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">microsoft.com</span><a href="https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/" target="_blank" rel="noopener">PDD Kit 把开发者意图转成 Verus 规格，再证明智能体写的代码满足它，句子停在 meets</a></div>
+      <div class="it-sum">微软研究院写道，智能体生成代码的规模已经难以逐行审阅。PDD Kit 用形式化规格和测试来确认代码做的是开发者想要的事。它把意图转成 Verus 规格，并证明 AI 生成的代码满足该规格，句子停在 “meets”。证明覆盖了前后端的哪一层，没有写完。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">semiengineering.com</span><a href="https://semiengineering.com/introduction-to-fp8-formats-part-2/" target="_blank" rel="noopener">FP8 的下一篇把 8 位浮点指令从转换和缩放写到点积、矩阵乘和外积</a></div>
+      <div class="it-sum">SemiEngineering 的摘要只列了这个范围。格式变体、舍入方式和哪一代硬件实现，都没有写。能确认的是指令面已经盖到外积，而不是只停留在数据转换。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">roboticsandautomationnews.com</span><a href="https://roboticsandautomationnews.com/2026/12/11/augmentus-introduces-free-trial-of-ai-powered-robot-programming-software/108582/" target="_blank" rel="noopener">Augmentus 给工业机器人编程软件 AutoPath 开了 7 天试用，上传 CAD 或 STEP 并描述任务就能出路径，摘录停在 simula</a></div>
+      <div class="it-sum">报道写于 12 月 11 日。软件在浏览器里。试用包含 AI 路径规划，句子停在 “simula”。仿真做到哪一步、支持哪些机器人品牌，都没有写完。能确认的是输入是 CAD 或 STEP 加一段任务描述，输出是一条机器人路径。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">theregister.com</span><a href="https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033" target="_blank" rel="noopener">CodeRabbit 称，生成变快之后下游堵住了，改完流程，发版速度是六个月前的 20 倍</a></div>
+      <div class="it-sum">The Register 把这篇标成赞助内容。摘要说，AI 写代码的速度造成软件生命周期下游瓶颈，于是他们做了一次改造。现在发布代码的速度是六个月前的 20 倍。20 倍对应的是发布，不是模型本身。比较的是六个月前的同一家流程。客户名单没有写。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">infoq.cn</span><a href="https://www.infoq.cn/article/zDUe7WeAdyrHDvUH3O98?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener">InfoQ 标题：SDDAutopilot 让智能体端到端交付可验收的软件，这是一种工程范式</a></div>
+      <div class="it-sum">摘要只有「点击查看原文」。标题里还有 AICon 北京。验收标准、和规格驱动的关系、已经交付了什么，都没有写。能确认的停在标题：端到端，并且交付物要可验收。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>8️⃣ 边缘与端侧推理</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">ithome.com</span><a href="https://www.ithome.com/1/040/800.htm" target="_blank" rel="noopener">酷睿 Ultra 9 4970K BFC 出现在 Geekbench，28 核、最高 5.48GHz，标题称单核比 285K 高约 19.7%，跑分句子停在「它」</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">IT之家 12 月 12 日援引 Wccftech：这颗处理器 12 月 11 日出现在 Geekbench。它属于 Nova Lake-S，28 个核心，定位高端，最高频率 5.48GHz。Geekbench 7 的句子在“它”字断开，绝对分数没有写出来。19.7% 在标题里，比较对象是 285K，维度是单核。多核差多少，正文没写到。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">ithome.com</span><a href="https://www.ithome.com/1/040/786.htm" target="_blank" rel="noopener">Counterpoint：2026 年全球智能手机 SoC 出货量预计同比下降 20%，入门和中端各约 30%，旗舰出货量约降 3%</a></div>
+      <div class="it-sum">IT之家把原因写成元件成本上升和内存短缺带来的市场放缓。入门和中端下滑，是因为 OEM 削减低端机型以控成本、保利润。高端原本被看成稳健，现在也走弱。出货量在掉，但平均售价还在涨，高端尤其明显。正文接着写到高通和联发科最新一代旗舰，停在 “S”。标题里的旗舰芯片均价涨约 20%，正文这一段没有把 20% 写完，均价涨幅以标题为准，正文只确认高端涨幅更突出。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">qbitai.com</span><a href="https://www.qbitai.com/2026/12/516549.html" target="_blank" rel="noopener">无问芯穹中标广东联通产互的 AI+PC 项目，可见正文只有三道关：整机推理、端云协同、内生安全</a></div>
+      <div class="it-sum">量子位的标题补上端云协同全栈，用来加速端侧智能落地。摘要没有合同金额、台数和交付日期。三道关都在这一句里。能确认的是中标方、甲方方向，以及这三件要攻的事。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">chipsandcheese.com</span><a href="https://chipsandcheese.com/p/performance-oryon-qualcomms-little" target="_blank" rel="noopener">骁龙 X2 Elite 改用混合核心，Performance Oryon 是小核，告别以前自研核心的全大核</a></div>
+      <div class="it-sum">Chips and Cheese 的标题把 Performance Oryon 写成高通的小核。摘要说，X2 Elite 使用混合核心，离开了该公司先前自研核心那种全大核策略。大核数量、小核数量、频率和 NPU 都没有写。能确认的是布局从全大核改成混合，被点名的小核叫 Performance Oryon。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">servethehome.com</span><a href="https://www.servethehome.com/msi-edgexpert-ms-c931-review-msis-expert-take-on-gb10/" target="_blank" rel="noopener">MSI EdgeXpert MS-C931 是基于 GB10 的 128GB 小型 AI 工作站，Arm CPU、Blackwell GPU，网络 200G</a></div>
+      <div class="it-sum">ServeTheHome 的测试摘要写到这里，后面是转载套话。128GB 是机器内存。200G 是网络。CPU 只写成快的 Arm，没有型号。GPU 写成 Blackwell。能确认的是这台小工作站的四个配置，而不是服务器机柜。来源</div>
+    </li>
+    </ul>
+  </section>
+  <div class="wk-nav">
+    <span><a href="2026-12-11.html">← 2026-12-11</a></span>
+    <span><a href="/">Home →</a></span>
+  </div>
+  <footer class="site">Auto-generated · AI Infra daily digest · GitHub Pages</footer>
+</div>
+</body>
+</html>
