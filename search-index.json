@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:08:15.059494+00:00",
+ "generated_at": "2026-12-12T12:07:02.015702+00:00",
  "entries": [
   {
    "type": "daily",
@@ -58201,6 +58201,270 @@
    "summary": "Robotics & Automation News 报道，德国传感公司 Flexoo 入选 Sprind 的 Next Frontier Robotics Challenge 第一阶段后，获得约 240 万欧元非稀释资金，用于开发触觉优先的物理智能平台 Reflex。",
    "url": "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/",
    "page": "/feeds/embodied-ai/weeks/2026-W49.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "1️⃣ VLA（视觉-语言-动作模型）",
+   "title": "MiDiVLA：用互联网视频的多尺度潜动作预训练 VLA",
+   "summary": "该方法从无标注互联网视频里，用多尺度解耦的动力学建模学习潜动作，再把这些潜动作当作伪标签预训练视觉-语言-动作模型，并用有限的机器人数据提高操作成功率。代码已公开。[端到端VLA]",
+   "url": "https://arxiv.org/abs/2612.16918",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "1️⃣ VLA（视觉-语言-动作模型）",
+   "title": "WM4VLA：用世界模型预见对齐实时 VLA",
+   "summary": "异步动作分块仍会让新的动作块基于过时画面来规划。WM4VLA 用随预见范围调节的世界模型预测执行时刻的观测，把 VLA 推理和机器人执行对齐，从而在更低延迟下做实时控制。代码已公开。[端到端VLA]",
+   "url": "https://arxiv.org/abs/2612.17132",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "1️⃣ VLA（视觉-语言-动作模型）",
+   "title": "扩散智能谈 Dream-VLA：用扩散打通语言、视觉和动作",
+   "summary": "雷锋网记录 XAIR 2026 上孔令鹏的说法：在扩散语言模型 Dream 7B 上训练出 Dream-VL，再用约 97 万条机器人操作轨迹得到动作模型 Dream-VLA。同一报道称，Dream-VL 在未经机器人数据预训练、只用仿真任务数据微调时，LIBERO-Long 成功率比同规模自回归模型高 25 个百分点。这是大会发言的媒体转述，模型细节以官方材料核验。[控制层·扩散]",
+   "url": "https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "1️⃣ VLA（视觉-语言-动作模型）",
+   "title": "WarpGeo-VLA：把几何预测补进无人机的细粒度导航",
+   "summary": "语言引导的无人机导航要把指令连到三维运动及其视觉后果。文章指出常见视觉-语言-动作模型和世界动作模型把空间结构留在隐式表示里，几何基础模型又缺少面向任务的视觉-指令先验。WarpGeo-VLA 把这两边结合起来，用于细粒度导航。[端到端VLA]",
+   "url": "http://arxiv.org/abs/2612.17206v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "DexWAM：从第一人称人类数据学通用灵巧世界动作模型",
+   "summary": "论文给出数据整理流程，并在大规模第一人称人类示范上预训练通用世界动作模型，用于灵巧机器人控制，并改进实时执行和分布外泛化。代码已公开。[控制层·世界模型]",
+   "url": "https://arxiv.org/abs/2612.09718",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "MobileRUA：家庭场景里交替搜索和双手操作的智能体",
+   "summary": "家庭移动操作要在跨房间搜索和双手操作之间切换。单一多模态大模型会遇到三个障碍：自我视角看不清够得着的范围、推理太慢做不了高频控制、局部画面丢失房间上下文。MobileRUA 用通用的机器人使用智能体框架来驱动这个循环。代码已公开。[规划层]",
+   "url": "https://arxiv.org/abs/2612.14377",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "从运动学示范反推灵巧手的关节动作",
+   "summary": "动作捕捉手套和 DexUMI 式外骨骼比遥操作更容易采集，但只记录看到的手部运动，不记录对应的关节指令。接触时要对物体或环境施力，缺的正是这些关节指令。该工作用生成式动作合成来补上这一段。[控制层·BC]",
+   "url": "http://arxiv.org/abs/2612.17334v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "TouchMeter：用物理交互事件约束机器人奖励模型",
+   "summary": "机器人奖励模型用观测估计操作进度，给强化学习、轨迹排序、示范筛选和失败检测提供稠密反馈。现有视觉语言奖励模型多在粗时间标签或终局标签上训练，中间的物理交互缺少监督。TouchMeter 把奖励锚定到物理交互事件上。[感知层]",
+   "url": "http://arxiv.org/abs/2612.17163v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "SpatialRT：把照片级具身仿真加速超过 200 倍",
+   "summary": "SpatialRT 把物理和渲染拆开，以便大规模并行的照片级具身仿真，用来加速强化学习、模仿学习和世界动作模型训练，并称可以零样本迁到虚幻引擎。代码已公开。[控制层·RL]",
+   "url": "https://arxiv.org/abs/2612.14607",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "RoboSimReady：编程智能体能从真实观测搭出可交互仿真吗",
+   "summary": "高保真仿真世界仍大多靠人工搭建。RoboSimReady 是一个面向仿真就绪的真实到仿真基准，用来检验编程智能体能否把真实观测变成机器人可以在其中可靠行动的物理环境。代码已公开。[规划层]",
+   "url": "https://arxiv.org/abs/2612.00957",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "GigaEvo-Robotics：把失败试跑收成可复用的长时程技能",
+   "summary": "长时程操作需要反复调试、按任务适配，并复用已有能力。GigaEvo-Robotics 用编程智能体和由试跑驱动的程序修改，自动开发、改进和复用机器人控制器，覆盖仿真和真机。代码已公开。[控制层·RL]",
+   "url": "https://arxiv.org/abs/2612.02290",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "FMC³ 拿下 RoboSynChallenge 仿真与真机两段第一",
+   "summary": "Robotics & Automation News 报道，FMC³ Robotics 在 NeurIPS 2026 竞赛 RoboSynChallenge 的仿真评测和真机决赛均列第一。比赛考察如何用有限示范和仿真数据学习双臂操作；报道称该队从 60 条真实示范起步。[控制层·BC]",
+   "url": "https://roboticsandautomationnews.com/2026/12/12/fmc%c2%b3-robotics-wins-both-robosynchallenge-stages/108603/",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "Kairos 3.2：按可操控性扩展世界-动作预训练",
+   "summary": "Kairos 3.2 是面向可操控性的世界-动作基础模型，在 20 万小时第一人称数据上预训练，使用层次指令、潜动作和嵌套的混合 Transformer，以改善跨本体的物理任务和智能体控制。代码已公开。[控制层·世界模型]",
+   "url": "https://arxiv.org/abs/2612.00978",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "Seoul Drive Model：把真实街道变成可编程驾驶世界",
+   "summary": "这个驾驶世界模型把城市级交通仿真和视频生成接在一起，同时约束街道和车流，从而对真实城市提出 what-if。代码已公开。[控制层·世界模型]",
+   "url": "https://arxiv.org/abs/2612.11222",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "一个简单的世界动作模型：直接从视觉特征回归动作",
+   "summary": "该方法用 L1 损失，从冻结的预训练视觉特征直接回归动作块，不做未来想象，也不做迭代去噪，仍称能达到有竞争力的操作成功率，并且延迟更低。代码已公开。[控制层·BC]",
+   "url": "https://arxiv.org/abs/2612.07966",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "世界动作模型该用哪一种视觉表示",
+   "summary": "这项对照研究比较世界动作模型的视觉表示空间，发现经由 Feature Forcing 对齐到第二空间的表示潜变量给出最好的状态，并带来机器人策略上的最新结果。代码已公开。[感知层]",
+   "url": "https://arxiv.org/abs/2612.12528",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "CanonMimic：未见过人形本体上的零样本动作跟踪",
+   "summary": "全身动作跟踪仍常要按每台机器人单独训练。CanonMimic 提出一个规范接口，希望单一策略能跨形态泛化，并零样本跟踪没见过的人形本体。[控制层·BC]",
+   "url": "http://arxiv.org/abs/2612.17317v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "PyRUA-Coder 1.0：用可执行代码做实时开放世界机器人智能体",
+   "summary": "机器人使用智能体要同时满足实时执行和开放世界泛化。文章认为，需要显式推理主要是因为动作被写成文本；可执行代码和只编码孤立运动的末端动作不同。PyRUA-Coder 1.0 沿着代码动作来做实时开放世界智能体。[规划层]",
+   "url": "http://arxiv.org/abs/2612.17172v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "LiteVA：面向实时工业操作的小型视觉-动作策略",
+   "summary": "LiteVA 用预训练的 ConvNeXt V2 Atto 编码器、混合 Transformer 融合、流匹配动作块和本体感觉先验，组成按任务条件化的小型视觉-动作策略。文章称它在仿真和真机操作上超过更大的 VLA 基线，并满足嵌入式延迟约束。代码已公开。[控制层·扩散]",
+   "url": "https://arxiv.org/abs/2612.07734",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "6️⃣ 制造 / 产线",
+   "title": "自动化仓库里的多机器人布局优化",
+   "summary": "论文研究自动化仓库的多目标布局优化。场景是成百上千台机器人在库内运送包裹。已有工作多在库容固定的前提下，通过调整货架等物理位置来提高吞吐。[规划层]",
+   "url": "http://arxiv.org/abs/2612.17322v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "7️⃣ 市场 / 产业",
+   "title": "保险理赔如何反映 Waymo 的安全性",
+   "summary": "Hacker News 上这则高分讨论指向瑞士再保险的分析，题目是保险理赔如何反映 Waymo 的安全性。本周素材只有标题，没有给出具体理赔数字，结论以原文为准。[市场/产业]",
+   "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "7️⃣ 市场 / 产业",
+   "title": "ATEC2026 在香港让机器人上山越野",
+   "summary": "雷锋网报道，12 月 12 日 ATEC2026 线下决赛在香港开幕，主题是真实世界的极端挑战。约 1 公里山地环线上要连续完成越野行进、垃圾拾取与分类投放、复杂地形越障，限时 60 分钟。20 支赛队、131 位选手入围，来自清华、北大、中科大、港大和伯克利等高校及具身企业。决赛成绩报道未给出。[市场/产业]",
+   "url": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "7️⃣ 市场 / 产业",
+   "title": "Aseon Labs 设想给无人车队做机器人进站维护",
+   "summary": "Robotics & Automation News 12 月 12 日的书面采访称，Aseon Labs 在做面向自动驾驶车队的机器人进站，打算承担反复出现的充电、清洁和检查。这是媒体采访中的方案，未见采购或部署规模，落地情况以官方渠道核验。[市场/产业]",
+   "url": "https://roboticsandautomationnews.com/2026/12/12/interview-with-aseon-labs-engineer-robotic-pit-stops-for-robotaxis/108604/",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W50",
+   "category": "7️⃣ 市场 / 产业",
+   "title": "Crunchbase：2026 年机器人融资同比超过翻倍",
+   "summary": "Crunchbase News 称，基础模型、机器人和航空航天是 2026 年融资增速突出的板块，这些方向的融资同比超过翻倍；其中排在最先的基础模型超过两倍。这是年度板块统计，不是单笔交易。[市场/产业]",
+   "url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
+   "page": "/feeds/embodied-ai/weeks/2026-W50.html"
   }
  ]
 }
