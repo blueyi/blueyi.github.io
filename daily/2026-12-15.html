@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Infra Daily · 2026-12-15</title>
+<link rel="stylesheet" href="assets/daily.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="/"><svg class="home-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>Home</a> / <a href="index.html">Daily</a> / 2026-12-15</div>
+  <header class="site">
+    <h1>AI Infra Daily · 2026-12-15 · 周二</h1>
+    <div class="sub">AI Infra daily news digest — chips / compilers / inference / datacenters / safety / embodied / autokernels / edge</div>
+  </header>
+  <div class="meta-bar">
+    <span>Window: <b>2026-12-13 ~ 2026-12-15</b></span>
+    <span>Sources: <b>HN / arXiv / tech blogs / Chinese media / embodied RSS</b></span>
+    <span>Date: <b>2026-12-15</b></span>
+  </div>
+  <div class="highlights">
+    <h2>🌟 今日亮点</h2>
+    <ol>
+      <li><b>Skydive 把 ChatGPT 对 Mac 的操作绑到 GPT-6.1 Terra，声称只用掉人所需时间的一个零头，Hacker News 924 分。</b>：可以点击之后句子就断了。另一篇写比现有计算机使用能力快 10 倍以上，比较对象停在 already f，不并成已核对的基准。语音控制是第三篇。来源</li>
+      <li><b>OpenAI 写明不追求完全的递归自我改进，AI 研究保持在人的方向之下。</b>：摘要没有列出因此取消的实验，也没有写签字流程。来源</li>
+      <li><b>DeepSeek V4.1-Flash 被写成用英伟达 GPU 和华为 NPU 一起训练。</b>：两边的卡数、型号和是否已经训完都没有写。这是双供应的训练披露，不是已完成的单一国产替换。来源</li>
+      <li><b>一名共和党参议员提议 AI 数据中心先停一年，除非满足五项严格标准。</b>：姓名和五项标准的内容都不在摘要里。材料里另一篇选址新闻是：Stack 与 OpenAI 仍在考虑沃特福德，投资表述是 several billions。来源</li>
+      <li><b>台积电把 2029 年 AI 内存带宽写成 830 倍，路径包括 3D 堆叠 SRAM、更大的 CoWoS 和更先进的 HBM 基底。</b>：830 倍的基线年份和带宽口径没有写。英特尔 Nova Lake 原生 DDR5-8000、32GB 套条从 710 美元起，是同一窗口里的另一条内存价格新闻。来源</li>
+    </ol>
+  </div>
+  <section class="domain">
+    <h2>1️⃣ AI 芯片</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">theregister.com</span><a href="https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510" target="_blank" rel="noopener">DeepSeek V4.1-Flash 被写成同时用英伟达 GPU 和华为 NPU 训练，还没有丢掉英伟达</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">The Register 12 月 14 日的标题说，这家中国模型公司还没戒掉对英伟达的依赖，同时在把训练铺到华为 NPU。摘要只有一句：V4.1-Flash 用英伟达 GPU 和华为 NPU 的组合来训练。两边各占多少卡、是哪一档 GPU 和哪一档 NPU、训练是否已经跑完，都没有写。重要性在于材料把一次前沿模型训练写成双供应，而不是宣布已经换成单一国产集群。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">tomshardware.com</span><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2" target="_blank" rel="noopener">台积电把 2029 年的 AI 内存带宽目标写成当前的 830 倍，路径是 3D 堆叠 SRAM</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">Tom&#x27;s Hardware 的标题给出倍数和年份。摘要接着写三件事：更大的 CoWoS 封装、更先进的 HBM 基底芯片，以及垂直整合的内存，用来给未来加速器提供前所未有的带宽。没有写对比的基线年份、单栈容量，也没有写这 830 倍是芯片对外带宽还是封装内带宽。倍数留在标题里。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">tomshardware.com</span><a href="https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu" target="_blank" rel="noopener">英特尔 Nova Lake 被泄漏的主板图写成原生支持 DDR5-8000，32GB 套条标题价从 710 美元起</a></div>
+      <div class="it-sum">Tom&#x27;s Hardware 的摘要说，下一代桌面处理器将原生支持 DDR5-8000，内存很容易比旗舰型号更贵。套条容量和起价在标题里。旗舰 CPU 本身卖多少、内存颗粒是谁的、量产主板是否已经列出合格供应商，摘要都没有写。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">aiera.com.cn</span><a href="https://aiera.com.cn/2026/12/15/other/admin/127857/%e4%b8%a4%e6%a6%9c%e7%99%bb%e9%a1%b6%ef%bc%81%e4%b8%89%e5%a4%a7%e5%9b%bd%e4%ba%a7gpu%e5%8f%82%e8%ae%ad%ef%bc%8c%e4%b8%ad%e5%9b%bdai%e6%96%b0%e7%8e%8b%e7%89%8c%e6%9d%a5%e4%ba%86/" target="_blank" rel="noopener">商汤发布日日新 SenseNova 6.9 Flash，标题写两榜登顶、三大国产 GPU 参训，摘要没有点名</a></div>
+      <div class="it-sum">新智元 12 月 15 日的摘要先下一句判断，「国产芯片扛不住前沿大模型」这本老黄历要翻篇，然后只说今天发布了这款模型。哪两个榜、哪三家 GPU、参训是预训练还是后训练，摘要都没有写。三家 GPU 和两榜只留在标题里，不补名字。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">tomshardware.com</span><a href="https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team" target="_blank" rel="noopener">Sapphire 日本暗示 AMD Radeon 显卡还要再涨一轮</a></div>
+      <div class="it-sum">Tom&#x27;s Hardware 的摘要说，对方放出了很重的暗示，价格很快还会上升。涨幅、生效日期和是全线还是部分型号，都没有写。把它和上面的 DDR5-8000 放在一起看，是内存和显卡报价还在被往上推，不是某一颗新芯片的规格发布。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>2️⃣ AI 编译器与框架</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">arxiv.org</span><a href="https://arxiv.org/abs/2612.17604" target="_blank" rel="noopener">稀疏 MoE 被写成会在损失曲线仍然平滑时失去整组底层专家，论文把这叫做 silent expert death</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">arXiv cs.LG 的摘要说，这种现象发生在预训练里，稳态路由看起来仍然平衡。塌掉的早期层在很短的初始窗口之后，收到的学习信号严重变弱。作者引入一种语言模型损失作为辅助项，句子停在 “as an Au”。标题把这项损失写成 Transient Language-Modeling Auxiliary Loss。加在哪一层、加多久、专家是否恢复，摘要都没写完。它重要，是因为材料把「损失正常、路由也平衡」从健康信号里摘了出去。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">aiera.com.cn</span><a href="https://aiera.com.cn/2026/12/15/other/admin/127896/loop%e6%a8%a1%e5%9e%8b%e4%b8%8d%e9%9c%80%e8%a6%81loop%ef%bc%9f%e5%9b%bd%e4%ba%a73t%e5%a4%a7%e6%a8%a1%e5%9e%8b%e7%82%b8%e5%9c%ba%ef%bc%81/" target="_blank" rel="noopener">小米加入 Loop 技术路线，标题写「Loop 模型不需要 Loop」和国产 3T，摘要都没有</a></div>
+      <div class="it-sum">新智元 12 月 15 日的摘要只有一句：2026 年 12 月，在 OpenAI 和智谱之后，小米也加入了这条路线的竞争。3T 指参数、词元还是别的单位，摘要没有出现这个数字，也不解释标题里的「不需要 Loop」。模型名字、是否已发布权重，都没有写。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">huggingface.co</span><a href="https://huggingface.co/blog/allenai/google-cloud-neurips" target="_blank" rel="noopener">下一代 Olmo 被写成要在谷歌云 TPU 上训练，这条没有摘要</a></div>
+      <div class="it-sum">Hugging Face 博客的标题就是这句。TPU 的型号、模型规模、数据配比和训练是否已经开始，材料里都没有正文。它仍然值得记一笔，因为标题把一个开放模型的下一代直接绑到 TPU，而不是只写云厂商的泛泛合作。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">arxiv.org</span><a href="https://arxiv.org/abs/2612.17569" target="_blank" rel="noopener">一次通信的联邦学习里，FedLatMix 用有预算的潜变量混合代替生成器</a></div>
+      <div class="it-sum">同一批 cs.LG 摘要说，单轮联邦学习用紧凑特征摘要能省传输，但可能丢掉分类有用的信息。FedLatMix 不训练生成器，把有预算的潜变量混合和知识蒸馏放在一起。客户端在归一化的冻结编码器特征上训练仿射分类器，再传出采样的特征，句子停在 “sampled fe”。预算是多少、混合发生在服务器还是客户端，后文没有了。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">blogs.nvidia.com</span><a href="https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/" target="_blank" rel="noopener">英伟达 Nemotron Labs 问模型继续变好时公司该投资什么，可见正文还停在开源栈的编者按</a></div>
+      <div class="it-sum">摘要标明这是该系列的一篇。系列讨论的是最新的开放模型、数据集和训练方法，帮企业在英伟达平台上做专用系统。每一篇要写怎样用开放栈交付真实价值，句子停在 “real v”。问题本身还没有被这段文字回答。投资对象是算力、数据还是工具链，都没有写到。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>3️⃣ AI 推理优化（数据中心）</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">semiengineering.com</span><a href="https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/" target="_blank" rel="noopener">南加州大学、斯坦福和耶鲁的 Let2Gain：用 2T 增益单元内存做 2.5D 芯粒上的大模型推理</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">SemiEngineering 转述的论文题是 Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory。摘要里的摘要说，AI 负载的计算和内存需求在涨，2.5D 加速器提供一条可扩展的路，句子停在 “scalable”。没有能耗数字，没有写增益单元相对 HBM 的容量或带宽，也没有点名哪一种芯粒互联。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">datacenterdynamics.com</span><a href="https://www.datacenterdynamics.com/en/opinions/the-ai-memory-shortage-is-also-an-architecture-problem/" target="_blank" rel="noopener">AI 内存短缺被写成架构问题：每 TB 能做多少有用的功，以及为此付出的功耗、带宽和机柜空间</a></div>
+      <div class="it-sum">Data Center Dynamics 的这篇意见文，可见文字就是这个问句，没有给出数值答案。它把短缺从「买不到颗粒」挪到「同样一 TB 在系统里值多少工作」。和上面的增益单元内存是两篇，一个是论文，一个是这个还没展开的问题。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">semiengineering.com</span><a href="https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible/" target="_blank" rel="noopener">机柜朝 1 兆瓦走的时候，每美元词元、每瓦性能和总拥有成本取决于整套系统是否合拍</a></div>
+      <div class="it-sum">SemiEngineering 的摘要用这一句概括下一层 AI 栈。1 兆瓦写的是机柜正在走向的量级，不是某一座已上线机房的铭牌。没有点名 GPU、内存或网络里的哪一层是当前瓶颈。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">semiengineering.com</span><a href="https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/" target="_blank" rel="noopener">苏黎世联邦理工和纽约大学的 PolyPUM：在 DRAM 里做存内计算，靠动态选择数制，摘要停在 throughpu</a></div>
+      <div class="it-sum">论文题是 High Performance Processing-Using-DRAM via Dynamic Number Representation Selection。摘录说，存内计算用模拟 DRAM 操作做大规模并行逻辑，吞吐写到 “high throughpu” 就断了。没有加速比，没有写动态数制在哪几种格式之间切换，也没有点名 DRAM 的代际。这和 Let2Gain 的增益单元不是同一篇。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>4️⃣ 数据中心与基础设施</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">datacenterdynamics.com</span><a href="https://www.datacenterdynamics.com/en/news/republican-senator-proposes-one-year-moratorium-on-ai-data-centers/" target="_blank" rel="noopener">一名共和党参议员提议，AI 数据中心先停一年，除非满足五项严格标准</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">Data Center Dynamics 的标题是一年暂停。摘要只有半句：除非它们满足五项严格标准。参议员的名字、五项标准分别是什么、法案走到哪一步，都没有写。重要性在于材料把新的 AI 数据中心写成默认要停，而不是默认可以建，例外条件本身还没展开。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">datacenterdynamics.com</span><a href="https://www.datacenterdynamics.com/en/news/stack-infrastructure-and-openai-consider-data-center-in-watford-uk/" target="_blank" rel="noopener">Stack Infrastructure 和 OpenAI 在考虑英国沃特福德的数据中心，投资被写成 several billions</a></div>
+      <div class="it-sum">摘要说 Stack 正在为这个项目安排这笔投资。原文用的是 “several billions”，没有写出币种，也没有写钱是否已经承诺、土地是否已经买下。功率、上架时间和是训练还是推理，都没有出现。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">datacenterdynamics.com</span><a href="https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas/" target="_blank" rel="noopener">Soluna 和 Applied Digital 做成 Project Dorothy 3 的合资，ChronoScale 签了十年容量租约</a></div>
+      <div class="it-sum">地点在标题里是得克萨斯。摘要只有一句：ChronoScale 为容量签订十年租约。合资哪一方出土地、哪一方出电力，租约覆盖多少兆瓦，摘要都没有写。十年是租期，不是项目的建设周期。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">tomshardware.com</span><a href="https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers" target="_blank" rel="noopener">维基百科运营方说硬件成本一年涨到三倍，推向 1300 万美元，摘要归因于 AI 数据中心热潮</a></div>
+      <div class="it-sum">Tom&#x27;s Hardware 的标题把说话人写成 Wikipedia 的拥有者，把幅度写成一年内变为三倍，把金额写成正在推向 1300 万美元。摘要把原因收成 AI 数据中心这股热潮。没有写这 1300 万是年支出还是某一次采购，也没有分列电费和服务器。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">aiera.com.cn</span><a href="https://aiera.com.cn/2026/12/15/other/admin/127912/%e4%bb%80%e4%b9%88%ef%bc%9f%e6%b2%a1gpu%e4%b9%9f%e8%83%bd%e8%b7%91cuda%e4%ba%86%ef%bc%81%e6%9d%ad%e5%b7%9e%e7%a5%9e%e7%a7%98%e5%a4%a7%e4%bd%ac%e5%8f%88%e6%95%b4%e4%ba%86%e4%b8%aa%e5%a4%a7%e6%b4%bb/" target="_blank" rel="noopener">新智元写英伟达要和 SpaceX 把 AI 数据中心送上近地轨道，标题里的「没 GPU 也能跑 CUDA」摘要没有</a></div>
+      <div class="it-sum">摘要说，本月初的华盛顿 GTC 上，英伟达宣布和 SpaceX 把 AI 数据中心送上近地轨道，并把 CUDA 生态从地球扩展到轨道。标题另外写了「没 GPU 也能跑 CUDA」和「杭州神秘大佬」。这两句在可见摘要里没有对应的产品、论文或人名。轨道数据中心和一种不依赖 GPU 的 CUDA 实现，不能收成同一件事。Data Center Dynamics 另有一篇《Space compute for who?》，摘要只是在拆轨道数据中心的需求，不并进这条。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>5️⃣ AI 安全与治理</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">openai.com</span><a href="https://openai.com/index/preserving-human-understanding" target="_blank" rel="noopener">OpenAI 写明不会追求完全的递归自我改进，研究要留在人的方向之下</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">官方这篇的摘要是完整的两句：公司概述怎样让 AI 研究保持在人类指导之下，以及为什么不追求 full recursive self-improvement。没有写哪些实验因此不做、由谁签字、以及「完全」排除了哪一类自动化研究。它重要，是因为材料把递归自我改进写成一条明确不走的路，而不是一句原则性的空话后面再留口子；口子本身这篇摘要没有写。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">tomshardware.com</span><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-ceo-dario-amodei-says-the-risk-of-human-extinction-from-ai-is-actually-much-lower-than-10-percent-but-warns-ai-is-still-unpredictable-claims-rival-tech-leaders-treat-safety-like-a-simple-bug-to-fix-and-calls-for-regulatory-speed-limit" target="_blank" rel="noopener">达里奥·阿莫迪在《60 分钟》里说，AI 让人类灭绝的概率「远低于」10%，同时认为监管还需要更好</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">Tom&#x27;s Hardware 的摘要写明场合是 CBS 的 60 Minutes，对象是消灭人类这个概率，用词是 much lower than 10%，后半句是政府监管需要变得更好。标题另外说 AI 仍然不可预测。10% 是他拿来作比较的上界，摘要没有给一个新的点估计。对手公司、具体法规文本，摘要都没有写。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">microsoft.com</span><a href="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/" target="_blank" rel="noopener">微软：很小的模型改动就能去掉拒绝行为，一种叫 Fool’s Gold 的训练防御还在</a></div>
+      <div class="it-sum">摘要说，不给有害请求提供可执行答案，对 AI 安全很重要。研究者发现 Fool’s Gold 让有害回答变得不可靠，并且仍然挡得住 Sparbliterate。Sparbliterate 被写成一种新方法，去掉拒绝的效果强于 “the ex” 就断了。没有写被改的是哪一个开源模型，也没有写改动了多少参数。防御还在，指的是这篇里它仍有效，不是说所有拒绝训练都经得起改。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">ithome.com</span><a href="https://www.ithome.com/1/041/830.htm" target="_blank" rel="noopener">Meta 的 Vellum 计划被写成要买下并扫描多达 2000 万册纸书来训练 AI，流程可能把书毁掉</a></div>
+      <div class="it-sum">IT之家 12 月 15 日引 Politico：为了避开盗版争议，Meta 曾试图购买数百万册实体书，再用工业扫描仪扫描，这样的流程容易导致书籍被毁。版权诉讼里的内部文件把行动叫做「Vellum 项目」。公司一度计划在数月内购入并扫描多达 2000 万册。出版商和数百名作家起诉之后，句子停在「这些内部文件随」。没有写已经扫了多少册、书是否被销毁。The Verge 和 The Register 是同一诉讼报道，不另开一条。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">techcrunch.com</span><a href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" target="_blank" rel="noopener">标题说 Claude 用户最大的请求是 AI 安全，摘要只写问了 490,074 人</a></div>
+      <div class="it-sum">TechCrunch 12 月 13 日的摘要说，Anthropic 询问 490,074 名 Claude 和 Claude Code 用户，AI 怎样影响了他们的生活、他们希望公司做什么。选项排名、安全具体指拒答、监督还是法规，摘要都没有写。「最大的请求是 AI 安全」留在标题里。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>6️⃣ 具身智能</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">leiphone.com</span><a href="https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html" target="_blank" rel="noopener">光鉴科技发布 Nova，用头环、双腕环和背包采第一人称数据，整机 10 路相机，头环占 6 路</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">雷锋网的摘要说，具身落地的瓶颈正从决策端转到数据源头，采集要匹配机器人本体，而不只是多采一些自我视角。Nova 被写成从本体的数据需求出发，在光学参数、轨迹精度、复杂场景识别和多传感器扩展上形成优势，让训练数据在采集时就对齐本体。可穿戴形态是头环、双腕环和随身背包。10 路相机里，头环 6 颗记录第一人称画面和周围环境，句子停在这里。剩下 4 路装在哪，摘要没有写完。这和只强调「开源机器人数据变多」的旧闻不是同一篇。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">roboticsandautomationnews.com</span><a href="https://roboticsandautomationnews.com/2026/12/14/georgia-tech-to-investigate-how-robots-can-learn-like-humans/108641/" target="_blank" rel="noopener">佐治亚理工牵头五年项目，问机器人能不能用人类学习的办法获得身体技能，资助方是美国海军研究办公室 2026 财年 MURI</a></div>
+      <div class="it-sum">Robotics &amp; Automation News 12 月 14 日的摘要写到项目被选中，句子停在 “MURI). Y”。负责人姓名没有写完。课题是身体技能，不是语言模型。五年和 MURI 说明它是一项已立项的多年研究，不是一份产品发布。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">roboticsandautomationnews.com</span><a href="https://roboticsandautomationnews.com/2026/12/14/would-older-people-welcome-humanoid-robots-into-their-homes/108639/" target="_blank" rel="noopener">瓦伦西亚大学一场公民科学活动里，27 位老人中有 19 位选择留在家里、由人形机器人协助，而不是搬进护理院</a></div>
+      <div class="it-sum">选择是假设的。项目由写作者 Hugo Alder 带领，句子停在 “which”。样本是参加这一场活动的老年人，不是全国调查。19 和 27 都在摘要里。没有写机器人的品牌，也没有写这些人是否真的试用过机器。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">roboticsandautomationnews.com</span><a href="https://roboticsandautomationnews.com/2026/12/14/teradyne-files-new-european-patent-case-against-dobot-and-distributors/108632/" target="_blank" rel="noopener">Teradyne 在欧洲对 Dobot 及其德国子公司和若干经销商提起新的专利案，法院还没有裁决</a></div>
+      <div class="it-sum">Robotics &amp; Automation News 12 月 14 日写道，Teradyne Robotics 说诉讼已经启动。指控尚未由法院判定，Dobot 表示还没有任何裁定认定其产品侵权。句子停在 “The comp”。专利号、涉案产品和销售地区的清单都没有写完。把它记成「已判侵权」会超出材料。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">roboticsandautomationnews.com</span><a href="https://roboticsandautomationnews.com/2026/12/14/sandisk-sees-automakers-expanding-into-robotics-as-ai-changes-vehicle-computing/108633/" target="_blank" rel="noopener">SanDisk 的 Russell Ruben 预计，到 2027 年底车厂会在机器人里变得更显眼，因为 AI 在改车辆的软件和计算</a></div>
+      <div class="it-sum">说话人是公司技术细分市场营销总监。摘要说他的展望把三件事连在一起，第一件的可见文字停在 “vehicles”。三件事的后两件没有出现。这是存储厂商对整车厂进入机器人的判断，不是 SanDisk 自己发布机器人产品。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>7️⃣ AI 自动算子与代码生成优化</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">arxiv.org</span><a href="https://arxiv.org/abs/2612.17505" target="_blank" rel="noopener">用前三个 epoch 的激活泰勒重要性，看能不能比早期准确率更好地预测网络最终精度</a></div>
+      <div class="it-sum">arXiv cs.LG 的摘要说，设计网络要训练很多候选，又贵又慢。他们问，训练最初三个 epoch 里一种便宜的内部测量，是否能在早期准确率之外改进对最终精度的预测。这种测量叫 activation-based Taylor importance，做一阶估计，句子停在 “how much the”。没有写预测误差下降了多少，也没有写它能不能代替完整训练。价值在于把「要不要把这条候选训完」变成一个更早的测量问题，测量本身还没在摘要里给出数字。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">blogs.nvidia.com</span><a href="https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/" target="_blank" rel="noopener">英伟达写开发者用前沿模型加上 Omniverse 库，把仿真从想法做成应用，句子停在 explori</a></div>
+      <div class="it-sum">摘要先定义这件事要做三步：装配资产、接上物理和渲染、检查场景是否按意图运动。开发者把前沿 AI 模型和 Omniverse 库合在一起承担这些步骤，应用写到 “explori” 就断了。没有点名哪一个前沿模型，也没有写生成的是场景、资产还是求解器代码。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">microsoft.com</span><a href="https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/" target="_blank" rel="noopener">微软 PDD Kit 把开发者意图收成 Verus 规格，再证明智能体写出的代码满足该规格，句子停在 meets</a></div>
+      <div class="it-sum">摘要说，智能体写代码的规模已经很难由人逐行审。PDD Kit 用形式化规格和针对规格的测试来核对代码是否符合开发者的意图。它把意图转成 Verus 规格，并证明生成的代码满足后面那半句，半句停在 “meets”。没有写证明覆盖了哪些性质，也没有写失败时把代码打回还是只报警。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">sid.ai</span><a href="https://www.sid.ai/research/llm-output-vs-human-text" target="_blank" rel="noopener">Hacker News 438 分：AI 正在以每 15 天相当于整个公网的速度写出文本，帖子没有摘要</a></div>
+      <div class="it-sum">标题就是这句，链接指向 sid.ai 的一篇研究。材料里没有方法、没有语料口径、也没有写「公网」按字节还是按文档计。438 是这份材料里的分数。它被放在代码和文本生成这一类，是因为标题谈的是模型产出的规模，不是因为帖子里有一套优化方法。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">infoq.cn</span><a href="https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener">亚马逊云科技的 Greenlight 在标题里负责给 AI 智能体生成策略并做形式化验证，正文没有进来</a></div>
+      <div class="it-sum">InfoQ 中国这条的摘要只是「点击查看原文」。策略用什么语言写、验证的是权限还是动作序列、对着哪一种智能体运行时，都没有写。它和上面的 PDD Kit 都在用形式化方法约束生成结果，一个对象是智能体策略，一个对象是全栈网页代码，标题不足以把它们并成同一个工具。来源</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain">
+    <h2>8️⃣ 边缘与端侧推理</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge score">theverge.com</span><a href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use" target="_blank" rel="noopener">ChatGPT 的 macOS 应用推出 Skydive，用 GPT-6.1 Terra 操作电脑，声称用时只是人的一个零头；Hacker News 924 分</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">The Verge 写道，OpenAI 正在给 Mac 桌面应用推一项大升级，让它控制电脑，在人所需时间的一个零头里把事情做完。这个更快的界面叫 Skydive，跑在新的 GPT-6.1 Terra 上，能力写到可以点击，句子停在 “click”。Hacker News 上同一发布是 924 分，标题只有 Skydive，链到 OpenAI 的介绍页，那一页正文不在这份材料里。SiliconANGLE 写它是实时操作 Mac 的界面，速度是主要卖点，比已经存在的计算机使用能力快 10 倍以上，句子停在 “already f”，比较对象没有写完，不把 10 倍收成一条已经核对过的基准。TechCrunch 另写可以用语音直接对模型说话来控制电脑。三篇是同一产品，数字和模型名各留在出现它们的那一篇里。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">ithome.com</span><a href="https://www.ithome.com/1/041/832.htm" target="_blank" rel="noopener">苹果向中国用户推出 Apple 智能，IT之家早报写的是 iOS / iPadOS 27.3，内部版本号 24C69</a></div>
+      <div class="it-sum">12 月 15 日的早报标题把这件事写成已经正式面向中国用户推出。正文小标题是「Apple 智能中国首秀，增强 iPhone Duo」。更新推给 iPhone 和 iPad，距离上一正式版 35 天，句子随后进入另一篇链接就断了。哪些功能进了这个版本、iPhone Duo 增强的是哪一项，可见文字都没有写。早报里的法拉第未来、微信方言和恒大退市不是这条。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">techcrunch.com</span><a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" target="_blank" rel="noopener">Perplexity 以 350 亿美元估值融资，英伟达参与，摘要只有一句：转向企业 AI 正在奏效</a></div>
+      <div class="it-sum">TechCrunch 12 月 14 日的标题把 350 亿写成估值，不是募资金额。轮次名称、实际募了多少、英伟达是领投还是跟投，摘要都没有写。这条不包含本地部署的说法。本地机器上的 Perplexity Computer 是下面另一篇。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">blogs.nvidia.com</span><a href="https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/" target="_blank" rel="noopener">Perplexity Computer 被写成就要在用户自己的机器上跑，用英伟达加速计算和 Nemotron 开源模型，句子停在 outside</a></div>
+      <div class="it-sum">英伟达的摘要说，智能体从云延伸到本地。在英伟达内部，这个平台把内部知识和外部连起来，让团队更快、更准，句子停在 “outside”。哪些任务留在本机、哪些仍回云上，后文没有写。不把上一篇的 350 亿估值写进这套本地运行时。来源</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge score">servethehome.com</span><a href="https://www.servethehome.com/msi-pro-max-edge-ai-review-ryzen-ai-to-the-max/" target="_blank" rel="noopener">微星 PRO MAX EDGE AI+ 的评测对象是 AMD Ryzen AI MAX+ 395，可见文字只写到功耗看起来有意思，没有瓦数</a></div>
+      <div class="it-sum">ServeTheHome 的摘要说，评测者看功耗时得到了一些很有意思的结果，后面就接到站点的转载尾巴。没有瓦数、没有电池续航、也没有写 NPU 的算力。机器被放在端侧这一类，是因为标题和型号都是一台 Ryzen AI 整机，而不是数据中心加速卡。来源</div>
+    </li>
+    </ul>
+  </section>
+  <div class="wk-nav">
+    <span><a href="2026-12-14.html">← 2026-12-14</a></span>
+    <span><a href="/">Home →</a></span>
+  </div>
+  <footer class="site">Auto-generated · AI Infra daily digest · GitHub Pages</footer>
+</div>
+</body>
+</html>
