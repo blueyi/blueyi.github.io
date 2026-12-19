@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:09:31.063713+00:00",
+ "generated_at": "2026-12-19T12:06:45.736048+00:00",
  "entries": [
   {
    "type": "daily",
@@ -61842,6 +61842,270 @@
    "summary": "Crunchbase News 称，基础模型、机器人和航空航天是 2026 年融资增速突出的板块，这些方向的融资同比超过翻倍；其中排在最先的基础模型超过两倍。这是年度板块统计，不是单笔交易。[市场/产业]",
    "url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
    "page": "/feeds/embodied-ai/weeks/2026-W50.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "1️⃣ VLA（视觉-语言-动作模型）",
+   "title": "Fi-1-Preview：36B 物理视觉语言模型开放操作 API",
+   "summary": "量子位 12 月 17 日报道，擎羽科技开放 Fi-1-Preview API。这款 36B 模型在同一视觉语言主干上联合学习二维定位和三维动作，同一组权重可在未见过的机械臂与夹爪上执行已有技能，也可按自然语言完成未见任务。报道转述擎羽的独立评测：LIBERO-Pro 2.0 扰动综合得分 86.5%；合并并发请求后，单任务推理成本不到 7 分钱。[端到端VLA]",
+   "url": "https://www.qbitai.com/2026/12/517829.html",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "1️⃣ VLA（视觉-语言-动作模型）",
+   "title": "ActAlign：把视觉语言表示对齐到动作",
+   "summary": "ActAlign 把视觉语言模型的表示和动作嵌入对齐，并让动作解码器与扩散动作头共享，用来提高视觉-语言-动作模型的表现和泛化。代码已公开。[端到端VLA]",
+   "url": "https://arxiv.org/abs/2612.21677",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "1️⃣ VLA（视觉-语言-动作模型）",
+   "title": "Edge-Expert VLA：用轻量视觉专家接入多相机",
+   "summary": "EE-VLA 给额外相机视角各配一个轻量视觉专家，先产出紧凑词元再生成动作，从而减少计算，并称操作表现持平或更好。[端到端VLA]",
+   "url": "https://arxiv.org/abs/2612.15996",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "1️⃣ VLA（视觉-语言-动作模型）",
+   "title": "规划器该给动作模型看什么",
+   "summary": "这项对照研究考察视觉-语言-动作模型的上下文条件：传入策略自己看不见、也推断不出、且与动作直接相关的简短信息，并让训练时的上下文和部署时一致，可以提高任务成功率。代码已公开。[端到端VLA]",
+   "url": "https://arxiv.org/abs/2612.23105",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "Touch in the Loop：视触觉世界动作模型做接触丰富操作",
+   "summary": "论文发布大规模视觉-触觉-语言-动作数据，并用在执行和预测两级都引入触觉反馈的层次化世界动作模型，称真机操作的成功率、稳健性和泛化都有提高。代码已公开。[控制层·世界模型]",
+   "url": "https://arxiv.org/abs/2612.13532",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "AuxGeoWAM：用几何去噪监督世界动作模型",
+   "summary": "AuxGeoWAM 增加一个几何扩散 Transformer，用真值 XYZ 点图监督策略骨干，称能提高操作成功率，而且推理时不再需要几何输入。[控制层·扩散]",
+   "url": "https://arxiv.org/abs/2612.21728",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "COOK-E：把人机协作的长时程厨房任务放进评测",
+   "summary": "COOK-E 追问现有具身策略能否和真人一起做长时程厨房任务。文章指出常见基准把操作、规划、沟通和时延拆开评，场景又多是无人环境、脚本搭档或简化布置。代码已公开。[规划层]",
+   "url": "https://arxiv.org/abs/2612.27404",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "CollaParte：搭档节奏一变，模仿策略还跟不跟得上",
+   "summary": "CollaParte 把双手示范拆成基准，两条手臂不再共用一个策略，用来检验从示范学到的策略能否跟上节奏与示范不同的人或另一台机器人。代码已公开。[控制层·BC]",
+   "url": "https://arxiv.org/abs/2612.17541",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "Track Action Model：把三维点跟踪器当成操作策略",
+   "summary": "一个预训练的视频扩散三维点跟踪器被改成操作策略，同时预测稠密三维场景运动和机器人动作，并称可以零样本迁到真机，再用少量示范适配。代码已公开。[控制层·扩散]",
+   "url": "https://arxiv.org/abs/2612.22942",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "Persim Labs：人类视频进仿真，真机数据只做校准",
+   "summary": "量子位 12 月 18 日报道，Persim Labs 结束隐身。其 Human2Sim 把人类视频重建成可训练仿真，策略先模仿，再在大量并行仿真里做强化学习；真机每次尝试只用来校准仿真器，不直接训练策略。报道中的演示包括灵巧手按真实速度弹《致爱丽丝》，并写明首个模型与数据集尚未发布。[控制层·RL]",
+   "url": "https://www.qbitai.com/2026/12/517873.html",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "Metamorphysics：面向 real2sim2real 的 GPU 物理引擎",
+   "summary": "Metamorphysics 把 Bullet 4 和 Tiny Differentiable Simulator 的关节动力学合在一个 GPU 引擎里，支持解析求解器和神经网络求解器，用于真实到仿真建模、仿真中的策略训练和再迁回真机。摘要写明，校准后的数字孪生与真机并行，并在线跟踪机器人和物体。[控制层·RL]",
+   "url": "http://arxiv.org/abs/2612.29337v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "AGX Cave：把工程机械的物理仿真接进学习环境",
+   "summary": "AGX Cave 面向自主工程机械和移动机器人，把包含接触和材料变形的物理仿真接到可配置的机器人学习环境。代码已公开。[控制层·RL]",
+   "url": "https://arxiv.org/abs/2612.15111",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "SMASH：只靠机载相机的人形乒乓球",
+   "summary": "IEEE Spectrum 12 月 16 日报道，香港大学与 Kinetix 的 SMASH 用宇树 G1，只靠机载立体相机完成乒乓球，不再把机器人放进外部动捕房间。项目负责人称感知到动作的端到端时延低于 20 毫秒，全身强化学习策略每 20 毫秒输出一次关节指令；论文已被 IEEE Transactions on Robotics 接收。[控制层·RL]",
+   "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "Lento 1.0：把通用机器人使用智能体拉到实时",
+   "summary": "建在大型专有视觉语言模型上的机器人使用智能体比专用视觉运动策略更通用，但远程接口、冗长思维链和不断变长的视觉历史让它难以实时控制；更小的开源模型更快，操作却明显落后。Lento 1.0 用最小完备接口，目标是把这类通用智能体做成实时系统。[规划层]",
+   "url": "https://arxiv.org/abs/2612.18627",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "Cosmos-Latent-Policy：在冻结视频世界模型的潜空间里出动作",
+   "summary": "Cosmos-Latent-Policy 在冻结的视频世界模型里加入轻量潜空间网关和动作专家，不必生成视频就能做机器人控制，并称仿真和真机表现都强。[控制层·世界模型]",
+   "url": "https://arxiv.org/abs/2612.23913",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "DirectAct：动作专家直接预测动作块",
+   "summary": "世界动作模型和视觉-语言-动作模型里的流匹配动作专家，通常要迭代去噪才得到动作块。DirectAct 保留条件骨干和动作专家的结构，改成确定性的直接预测，用来减少计算。代码已公开。[控制层·BC]",
+   "url": "https://arxiv.org/abs/2612.29037",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "Echo-RoboWorld：用动作条件视频世界模型生产机器人数据",
+   "summary": "这项工作把动作条件的视频世界模型做成机器人数据平台，生成带指定动作和出处、并且经过审核的片段，称视频质量和动作跟随都有提高，可用于预训练和任务微调。代码已公开。[控制层·世界模型]",
+   "url": "https://arxiv.org/abs/2612.18985",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "SwiftWAM：从零训练可实时闭环的潜空间世界动作模型",
+   "summary": "文章认为近期世界动作模型依赖数十亿参数的预训练视频或视觉语言骨干，在消费级 GPU 上难以做高频闭环。SwiftWAM 改为从零训练滚动的多时距潜空间世界动作模型，面向实时操作。[控制层·世界模型]",
+   "url": "http://arxiv.org/abs/2612.29342v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "SuperArt：用一致的超二次曲面拆关节物体",
+   "summary": "SuperArt 从多状态点云里同时恢复一套共享的超二次曲面分解和对应的关节运动，靠状态内与跨状态交替的注意力提高重建一致性和关节估计，用于机器人操作和可再关节化的物体生成。[感知层]",
+   "url": "https://arxiv.org/abs/2612.10413",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "5️⃣ 具身智能芯片",
+   "title": "Ascentiz 开放外骨骼机载计算机 B-core Pi 1",
+   "summary": "Robotics & Automation News 12 月 18 日报道，Ascentiz 用机载计算机 B-core Pi 1 把外骨骼平台开放给第三方。开发者可以用 Python 或 C++ 在 BodyOS 上写应用、记录动作，并在内置安全限制内请求助力或电机控制。公司技术说明称，运动传感数据为 100 赫兹，控制回路为 1 千赫兹。[市场/产业]",
+   "url": "https://roboticsandautomationnews.com/2026/12/18/ascentiz-opens-its-exoskeleton-platform-to-third-party-developers/108982/",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "6️⃣ 制造 / 产线",
+   "title": "GUMA：用工厂图纸和激光雷达地图调度巡检机器人",
+   "summary": "Robotics & Automation News 12 月 18 日报道，上海 GUMA Robots 的 GUMA Robots Studio 把 CAD 图纸和机器人激光雷达地图合在一起，让宇树四足在已有厂区里规划巡检路线并协调多机，而不必每次遥控。公司说明公开可视化改过现场信息，不能当作具体商业部署的独立证实。[规划层]",
+   "url": "https://roboticsandautomationnews.com/2026/12/18/guma-robots-introduces-software-for-autonomous-industrial-robot-fleets/108954/",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "7️⃣ 市场 / 产业",
+   "title": "Beta Infinity 将在 CES 展示家用机器人 Doomi",
+   "summary": "Robotics & Automation News 12 月 18 日报道，北京 Beta Infinity 计划在 2027 年 1 月的 CES 展示身高 1.2 米、44 个自由度的轮腿家用机器人 Doomi，以及数据采集工具 EGO 和 UMI。公司称单一模型能在非结构化环境里自主运行超过 10 分钟；这是展前预告。[市场/产业]",
+   "url": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980/",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "📈 产业动态 · 融资",
+   "title": "Grip Robotics 获得 300 万美元预种子轮，做有机垃圾除塑",
+   "summary": "Robotics & Automation News 12 月 18 日报道，瑞士 Grip Robotics 完成 300 万美元预种子融资，由 VitaminºC 与 Movens Capital 联合领投，Y Combinator、vastpoint 和 REALR 等跟投，用于开发从有机垃圾中去除塑料污染的机器人系统。",
+   "url": "https://roboticsandautomationnews.com/2026/12/18/grip-robotics-raises-3-million-to-develop-robotic-waste-sorting-systems/108965/",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W51",
+   "category": "📈 产业动态 · 融资",
+   "title": "World Mechanics 获得 3000 万美元预种子轮，研究物理 AI 如何推理",
+   "summary": "Robotics & Automation News 12 月 18 日报道，新实验室 World Mechanics 完成 3000 万美元预种子融资，由 Andreessen Horowitz 领投，Radical Ventures、Laude Ventures、Toyota Ventures 和 Samsung Next 参投。实验室 12 月 9 日由 Sonia Joseph、Constantin Venhoff 和 Ananya Kachru 创立，方向是检查模型是否把物理关系用对，应用指向机器人、自动驾驶和手术自动化。",
+   "url": "https://roboticsandautomationnews.com/2026/12/18/world-mechanics-raises-30-million-to-investigate-how-physical-ai-models-work/108952/",
+   "page": "/feeds/embodied-ai/weeks/2026-W51.html"
   }
  ]
 }

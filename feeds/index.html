@@ -51,6 +51,14 @@
       <p class="chan-desc">Embodied AI progress — VLA / dexterous manipulation / sim2real / embodied models / chips / manufacturing / market</p>
       <div class="chan-schedule">Updated every Sat 20:00 HKT</div>
       <div class="chan-highlights">
+      <div class="wk-block" data-href="embodied-ai/weeks/2026-W51.html" role="link" tabindex="0" aria-label="2026-W51 周报详情">
+        <a class="wk-badge" href="embodied-ai/weeks/2026-W51.html">2026-W51 · 12-14 ~ 12-20 →</a>
+        <ol>
+          <li>擎羽 Fi-1-Preview 用 36B 视觉语言主干直接预测三维接触和夹爪动作，并称同一组权重可以跨未见本体、跨未见任务，API 已免费开放。[端到端VLA]</li>
+          <li>港大与 Kinetix 的 SMASH 让宇树 G1 只靠机载相机打乒乓球，全身强化学习策略每 20 毫秒输出一次关节指令。[控制层·RL]</li>
+          <li>Cosmos-Latent-Policy 在冻结的视频世界模型里加潜空间动作专家，控制时不再把视频生成出来。[控制层·世界模型]</li>
+        </ol>
+      </div>
       <div class="wk-block" data-href="embodied-ai/weeks/2026-W50.html" role="link" tabindex="0" aria-label="2026-W50 周报详情">
         <a class="wk-badge" href="embodied-ai/weeks/2026-W50.html">2026-W50 · 12-07 ~ 12-13 →</a>
         <ol>
@@ -65,14 +73,6 @@
           <li>EmbodiVerse 把物理智能评测从少数机器人平台扩到开放世界本体：论文给出 1000 个任务、143 种本体，场景来自真实世界，并公开了代码。[规划层]</li>
           <li>EponaX 讨论如何把世界-动作模型部署到真实车辆上。车端要在算力预算内处理多相机和长时程动态，规划器还要随着轨迹假设的变化取回对应证据；代码已公开。[控制层·世界模型]</li>
           <li>Neso 发布开源的 4B 与 27B 机器人使用模型，直接根据任务指令、视觉观测和机器人状态给出末端执行器指令；27B 只靠仿真交互训练，不用专家示范，也不接外部动作策略。[端到端VLA]</li>
-        </ol>
-      </div>
-      <div class="wk-block" data-href="embodied-ai/weeks/2026-W48.html" role="link" tabindex="0" aria-label="2026-W48 周报详情">
-        <a class="wk-badge" href="embodied-ai/weeks/2026-W48.html">2026-W48 · 11-23 ~ 11-29 →</a>
-        <ol>
-          <li>Motion Mamba 2.0 面向交互式动画与人形机器人，用自回归扩散 Mamba 生成能随指令和空间目标改变的长时程动作，针对增量式扩散难以回看远处历史、以及反复去噪开销大的问题。[控制层·扩散]</li>
-          <li>原生潜动作从预训练视频扩散 Transformer 抽出紧凑动作，再用于预训练视觉语言动作策略，控制时不必生成视频，并报告跨本体迁移。[控制层·世界模型]</li>
-          <li>nanoAstra 用语义动作建模和尽量保留原有能力的监督微调，把视觉语言模型训练成可泛化的操作基础模型，并报告较强的零样本成功与更快的流式执行。[端到端VLA]</li>
         </ol>
       </div>
       </div>

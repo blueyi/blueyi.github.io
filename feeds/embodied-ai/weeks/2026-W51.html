@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embodied AI Weekly · 2026-W51 · 12-14 ~ 12-20</title>
+<link rel="stylesheet" href="../../assets/feeds.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="/"><svg class="home-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>Home</a> / <a href="../../index.html">Feeds</a> / <a href="../index.html">Embodied AI Weekly</a> / 2026-W51</div>
+  <header class="site">
+    <h1>Embodied AI Weekly · 2026-W51 · 12-14 ~ 12-20</h1>
+    <div class="sub">Embodied AI Weekly weekly digest</div>
+  </header>
+  <div class="meta-bar">
+    <span>Window: <b>2026-12-12 ~ 2026-12-19</b></span>
+    <span>Sources: <b>HN / arXiv / industry media / official / funding / markets</b></span>
+    <span>Issue: <b>2026-W51</b></span>
+  </div>
+  <div class="highlights">
+    <h2>🌟 本周亮点</h2>
+    <ol>
+      <li>擎羽 Fi-1-Preview 用 36B 视觉语言主干直接预测三维接触和夹爪动作，并称同一组权重可以跨未见本体、跨未见任务，API 已免费开放。[端到端VLA]</li>
+      <li>港大与 Kinetix 的 SMASH 让宇树 G1 只靠机载相机打乒乓球，全身强化学习策略每 20 毫秒输出一次关节指令。[控制层·RL]</li>
+      <li>Cosmos-Latent-Policy 在冻结的视频世界模型里加潜空间动作专家，控制时不再把视频生成出来。[控制层·世界模型]</li>
+      <li>量子位报道的 Persim Labs 把人类视频重建成仿真环境并在仿真里做强化学习，真机回合只用来校准仿真器。[控制层·RL]</li>
+      <li>Track Action Model 把预训练的视频扩散三维点跟踪器改成操作策略，并称可以零样本迁到真机。[控制层·扩散]</li>
+    </ol>
+  </div>
+  <section class="domain" id="vla">
+    <h2>1️⃣ VLA（视觉-语言-动作模型）</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://www.qbitai.com/2026/12/517829.html" target="_blank" rel="noopener">Fi-1-Preview：36B 物理视觉语言模型开放操作 API</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">量子位 12 月 17 日报道，擎羽科技开放 Fi-1-Preview API。这款 36B 模型在同一视觉语言主干上联合学习二维定位和三维动作，同一组权重可在未见过的机械臂与夹爪上执行已有技能，也可按自然语言完成未见任务。报道转述擎羽的独立评测：LIBERO-Pro 2.0 扰动综合得分 86.5%；合并并发请求后，单任务推理成本不到 7 分钱。[端到端VLA]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.21677" target="_blank" rel="noopener">ActAlign：把视觉语言表示对齐到动作</a></div>
+      <div class="it-sum">ActAlign 把视觉语言模型的表示和动作嵌入对齐，并让动作解码器与扩散动作头共享，用来提高视觉-语言-动作模型的表现和泛化。代码已公开。[端到端VLA]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.15996" target="_blank" rel="noopener">Edge-Expert VLA：用轻量视觉专家接入多相机</a></div>
+      <div class="it-sum">EE-VLA 给额外相机视角各配一个轻量视觉专家，先产出紧凑词元再生成动作，从而减少计算，并称操作表现持平或更好。[端到端VLA]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.23105" target="_blank" rel="noopener">规划器该给动作模型看什么</a></div>
+      <div class="it-sum">这项对照研究考察视觉-语言-动作模型的上下文条件：传入策略自己看不见、也推断不出、且与动作直接相关的简短信息，并让训练时的上下文和部署时一致，可以提高任务成功率。代码已公开。[端到端VLA]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="dexterous">
+    <h2>2️⃣ 灵巧手 / 灵巧操作</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.13532" target="_blank" rel="noopener">Touch in the Loop：视触觉世界动作模型做接触丰富操作</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">论文发布大规模视觉-触觉-语言-动作数据，并用在执行和预测两级都引入触觉反馈的层次化世界动作模型，称真机操作的成功率、稳健性和泛化都有提高。代码已公开。[控制层·世界模型]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.21728" target="_blank" rel="noopener">AuxGeoWAM：用几何去噪监督世界动作模型</a></div>
+      <div class="it-sum">AuxGeoWAM 增加一个几何扩散 Transformer，用真值 XYZ 点图监督策略骨干，称能提高操作成功率，而且推理时不再需要几何输入。[控制层·扩散]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.27404" target="_blank" rel="noopener">COOK-E：把人机协作的长时程厨房任务放进评测</a></div>
+      <div class="it-sum">COOK-E 追问现有具身策略能否和真人一起做长时程厨房任务。文章指出常见基准把操作、规划、沟通和时延拆开评，场景又多是无人环境、脚本搭档或简化布置。代码已公开。[规划层]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.17541" target="_blank" rel="noopener">CollaParte：搭档节奏一变，模仿策略还跟不跟得上</a></div>
+      <div class="it-sum">CollaParte 把双手示范拆成基准，两条手臂不再共用一个策略，用来检验从示范学到的策略能否跟上节奏与示范不同的人或另一台机器人。代码已公开。[控制层·BC]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="sim2real">
+    <h2>3️⃣ sim2real / 仿真到真实</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.22942" target="_blank" rel="noopener">Track Action Model：把三维点跟踪器当成操作策略</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">一个预训练的视频扩散三维点跟踪器被改成操作策略，同时预测稠密三维场景运动和机器人动作，并称可以零样本迁到真机，再用少量示范适配。代码已公开。[控制层·扩散]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://www.qbitai.com/2026/12/517873.html" target="_blank" rel="noopener">Persim Labs：人类视频进仿真，真机数据只做校准</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">量子位 12 月 18 日报道，Persim Labs 结束隐身。其 Human2Sim 把人类视频重建成可训练仿真，策略先模仿，再在大量并行仿真里做强化学习；真机每次尝试只用来校准仿真器，不直接训练策略。报道中的演示包括灵巧手按真实速度弹《致爱丽丝》，并写明首个模型与数据集尚未发布。[控制层·RL]</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.29337v1" target="_blank" rel="noopener">Metamorphysics：面向 real2sim2real 的 GPU 物理引擎</a></div>
+      <div class="it-sum">Metamorphysics 把 Bullet 4 和 Tiny Differentiable Simulator 的关节动力学合在一个 GPU 引擎里，支持解析求解器和神经网络求解器，用于真实到仿真建模、仿真中的策略训练和再迁回真机。摘要写明，校准后的数字孪生与真机并行，并在线跟踪机器人和物体。[控制层·RL]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.15111" target="_blank" rel="noopener">AGX Cave：把工程机械的物理仿真接进学习环境</a></div>
+      <div class="it-sum">AGX Cave 面向自主工程机械和移动机器人，把包含接触和材料变形的物理仿真接到可配置的机器人学习环境。代码已公开。[控制层·RL]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="embodied-model">
+    <h2>4️⃣ 具身模型（感知/规划/控制）</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://spectrum.ieee.org/ping-pong-humanoid-robot" target="_blank" rel="noopener">SMASH：只靠机载相机的人形乒乓球</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">IEEE Spectrum 12 月 16 日报道，香港大学与 Kinetix 的 SMASH 用宇树 G1，只靠机载立体相机完成乒乓球，不再把机器人放进外部动捕房间。项目负责人称感知到动作的端到端时延低于 20 毫秒，全身强化学习策略每 20 毫秒输出一次关节指令；论文已被 IEEE Transactions on Robotics 接收。[控制层·RL]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.18627" target="_blank" rel="noopener">Lento 1.0：把通用机器人使用智能体拉到实时</a></div>
+      <div class="it-sum">建在大型专有视觉语言模型上的机器人使用智能体比专用视觉运动策略更通用，但远程接口、冗长思维链和不断变长的视觉历史让它难以实时控制；更小的开源模型更快，操作却明显落后。Lento 1.0 用最小完备接口，目标是把这类通用智能体做成实时系统。[规划层]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.23913" target="_blank" rel="noopener">Cosmos-Latent-Policy：在冻结视频世界模型的潜空间里出动作</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">Cosmos-Latent-Policy 在冻结的视频世界模型里加入轻量潜空间网关和动作专家，不必生成视频就能做机器人控制，并称仿真和真机表现都强。[控制层·世界模型]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.29037" target="_blank" rel="noopener">DirectAct：动作专家直接预测动作块</a></div>
+      <div class="it-sum">世界动作模型和视觉-语言-动作模型里的流匹配动作专家，通常要迭代去噪才得到动作块。DirectAct 保留条件骨干和动作专家的结构，改成确定性的直接预测，用来减少计算。代码已公开。[控制层·BC]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.18985" target="_blank" rel="noopener">Echo-RoboWorld：用动作条件视频世界模型生产机器人数据</a></div>
+      <div class="it-sum">这项工作把动作条件的视频世界模型做成机器人数据平台，生成带指定动作和出处、并且经过审核的片段，称视频质量和动作跟随都有提高，可用于预训练和任务微调。代码已公开。[控制层·世界模型]</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.29342v1" target="_blank" rel="noopener">SwiftWAM：从零训练可实时闭环的潜空间世界动作模型</a></div>
+      <div class="it-sum">文章认为近期世界动作模型依赖数十亿参数的预训练视频或视觉语言骨干，在消费级 GPU 上难以做高频闭环。SwiftWAM 改为从零训练滚动的多时距潜空间世界动作模型，面向实时操作。[控制层·世界模型]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.10413" target="_blank" rel="noopener">SuperArt：用一致的超二次曲面拆关节物体</a></div>
+      <div class="it-sum">SuperArt 从多状态点云里同时恢复一套共享的超二次曲面分解和对应的关节运动，靠状态内与跨状态交替的注意力提高重建一致性和关节估计，用于机器人操作和可再关节化的物体生成。[感知层]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="embodied-chip">
+    <h2>5️⃣ 具身智能芯片</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://roboticsandautomationnews.com/2026/12/18/ascentiz-opens-its-exoskeleton-platform-to-third-party-developers/108982/" target="_blank" rel="noopener">Ascentiz 开放外骨骼机载计算机 B-core Pi 1</a></div>
+      <div class="it-sum">Robotics &amp; Automation News 12 月 18 日报道，Ascentiz 用机载计算机 B-core Pi 1 把外骨骼平台开放给第三方。开发者可以用 Python 或 C++ 在 BodyOS 上写应用、记录动作，并在内置安全限制内请求助力或电机控制。公司技术说明称，运动传感数据为 100 赫兹，控制回路为 1 千赫兹。[市场/产业]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="manufacturing">
+    <h2>6️⃣ 制造 / 产线</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://roboticsandautomationnews.com/2026/12/18/guma-robots-introduces-software-for-autonomous-industrial-robot-fleets/108954/" target="_blank" rel="noopener">GUMA：用工厂图纸和激光雷达地图调度巡检机器人</a></div>
+      <div class="it-sum">Robotics &amp; Automation News 12 月 18 日报道，上海 GUMA Robots 的 GUMA Robots Studio 把 CAD 图纸和机器人激光雷达地图合在一起，让宇树四足在已有厂区里规划巡检路线并协调多机，而不必每次遥控。公司说明公开可视化改过现场信息，不能当作具体商业部署的独立证实。[规划层]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="market">
+    <h2>7️⃣ 市场 / 产业</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980/" target="_blank" rel="noopener">Beta Infinity 将在 CES 展示家用机器人 Doomi</a></div>
+      <div class="it-sum">Robotics &amp; Automation News 12 月 18 日报道，北京 Beta Infinity 计划在 2027 年 1 月的 CES 展示身高 1.2 米、44 个自由度的轮腿家用机器人 Doomi，以及数据采集工具 EGO 和 UMI。公司称单一模型能在非结构化环境里自主运行超过 10 分钟；这是展前预告。[市场/产业]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain industry" id="industry">
+    <h2>📈 产业动态</h2>
+    <details class="stocks-fold">
+      <summary>上市公司风向（6 只，点击展开 · 截至最近收盘）</summary>
+      <div class="stock-region">🌍 海外</div>
+      <table class="stocks"><thead><tr><th>公司</th><th>最新价</th><th>周涨跌</th><th>关键事件</th></tr></thead><tbody>
+        <tr><td>特斯拉(Optimus) <span class="tk">TSLA</span></td><td>393.33 USD</td><td class="up">+8.48%</td><td></td></tr>
+        <tr><td>直觉外科(手术机器人) <span class="tk">ISRG</span></td><td>417.49 USD</td><td class="up">+1.74%</td><td></td></tr>
+        <tr><td>Symbotic(仓储机器人) <span class="tk">SYM</span></td><td>34.06 USD</td><td class="up">+10.84%</td><td></td></tr>
+        <tr><td>Serve Robotics(配送) <span class="tk">SERV</span></td><td>2.16 USD</td><td class="up">+3.85%</td><td></td></tr>
+        <tr><td>英伟达(机器人算力) <span class="tk">NVDA</span></td><td>141.22 USD</td><td class="up">+14.24%</td><td></td></tr>
+        <tr><td>京东(物流机器人) <span class="tk">9618.HK</span></td><td>103.6 HKD</td><td class="down">-3.63%</td><td></td></tr>
+      </tbody></table>
+    </details>
+    <h3 class="sub-h">融资与独角兽</h3>
+    <ul class="items">
+      <li><div class="it-title"><span class="badge amt">$3M</span><span class="badge region">瑞士</span><a href="https://roboticsandautomationnews.com/2026/12/18/grip-robotics-raises-3-million-to-develop-robotic-waste-sorting-systems/108965/" target="_blank" rel="noopener">Grip Robotics 获得 300 万美元预种子轮，做有机垃圾除塑</a></div><div class="it-sum">Robotics &amp; Automation News 12 月 18 日报道，瑞士 Grip Robotics 完成 300 万美元预种子融资，由 VitaminºC 与 Movens Capital 联合领投，Y Combinator、vastpoint 和 REALR 等跟投，用于开发从有机垃圾中去除塑料污染的机器人系统。</div></li>
+      <li><div class="it-title"><span class="badge amt">$30M</span><a href="https://roboticsandautomationnews.com/2026/12/18/world-mechanics-raises-30-million-to-investigate-how-physical-ai-models-work/108952/" target="_blank" rel="noopener">World Mechanics 获得 3000 万美元预种子轮，研究物理 AI 如何推理</a></div><div class="it-sum">Robotics &amp; Automation News 12 月 18 日报道，新实验室 World Mechanics 完成 3000 万美元预种子融资，由 Andreessen Horowitz 领投，Radical Ventures、Laude Ventures、Toyota Ventures 和 Samsung Next 参投。实验室 12 月 9 日由 Sonia Joseph、Constantin Venhoff 和 Ananya Kachru 创立，方向是检查模型是否把物理关系用对，应用指向机器人、自动驾驶和手术自动化。</div></li>
+    </ul>
+  </section>
+  <div class="wk-nav">
+    <span><a href="../index.html">← All issues</a></span>
+    <span><a href="../../index.html">Feeds home →</a></span>
+  </div>
+  <footer class="site">Auto-generated · HN / arXiv / industry media / markets · GitHub Pages</footer>
+</div>
+</body>
+</html>

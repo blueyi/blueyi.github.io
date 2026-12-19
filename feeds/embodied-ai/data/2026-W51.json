@@ -1,0 +1,2692 @@
+{
+  "channel": "embodied-ai",
+  "week": "2026-W51",
+  "raw": {
+    "channel": "embodied-ai",
+    "week": "2026-W51",
+    "generated_at": "2026-12-19T20:01:28.038951+08:00",
+    "window": {
+      "start": "2026-12-12",
+      "end": "2026-12-19"
+    },
+    "hn": [],
+    "arxiv": [
+      {
+        "source": "arxiv:cs.RO",
+        "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+        "url": "http://arxiv.org/abs/2612.29441v1",
+        "abstract": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost",
+        "domains": [
+          "dexterous",
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "arxiv:cs.RO",
+        "title": "Hybrid Analytic Differentiability for Physics Simulation",
+        "url": "http://arxiv.org/abs/2612.29429v1",
+        "abstract": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constrai",
+        "domains": [
+          "sim2real"
+        ]
+      },
+      {
+        "source": "arxiv:cs.RO",
+        "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+        "url": "http://arxiv.org/abs/2612.29411v1",
+        "abstract": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy obse",
+        "domains": [
+          "dexterous",
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "arxiv:cs.RO",
+        "title": "WAMology: What Matters in World Action Modeling",
+        "url": "http://arxiv.org/abs/2612.29375v1",
+        "abstract": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running o",
+        "domains": [
+          "vla",
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "arxiv:cs.RO",
+        "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+        "url": "http://arxiv.org/abs/2612.29367v1",
+        "abstract": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld,",
+        "domains": [
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "arxiv:cs.RO",
+        "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+        "url": "http://arxiv.org/abs/2612.29351v1",
+        "abstract": "Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinematics. Hence, careful design is required to harness the full potential of egocentric data. In this work, we investigate h",
+        "domains": [
+          "vla",
+          "dexterous",
+          "sim2real"
+        ]
+      },
+      {
+        "source": "arxiv:cs.RO",
+        "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+        "url": "http://arxiv.org/abs/2612.29342v1",
+        "abstract": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we ",
+        "domains": [
+          "vla",
+          "dexterous"
+        ]
+      },
+      {
+        "source": "arxiv:cs.RO",
+        "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+        "url": "http://arxiv.org/abs/2612.29337v1",
+        "abstract": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. It combines Bullet 4, the next generation of Bullet Physics, with articulated dynamics from the Tiny Differentiable Simulator and supports analytical and neural solvers. MMP runs a calibrated digital twin alongside a real robot. The twin tracks the robot and objects online",
+        "domains": [
+          "sim2real",
+          "embodied-model",
+          "market"
+        ]
+      },
+      {
+        "source": "arxiv:cs.RO",
+        "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+        "url": "http://arxiv.org/abs/2612.29333v1",
+        "abstract": "Can a vision-language model (VLM) use its knowledge of a task to control a dexterous hand without being queried at every control step? We introduce WISP (Weight-space Iterative Synthesis of Policies), in which a VLM designs a small neural network and writes its weights from scratch. During each rollout, the network controls the hand using joint and tactile feedback. Between rollouts, the VLM revie",
+        "domains": [
+          "dexterous",
+          "sim2real"
+        ]
+      },
+      {
+        "source": "arxiv:cs.RO",
+        "title": "Flow Policy Optimization with Steerable Editing",
+        "url": "http://arxiv.org/abs/2612.29330v1",
+        "abstract": "Flow policies model multimodal actions and scale to generalist robot control, but optimizing them with online reinforcement learning remains costly in both interaction data and multi-step generation. Prior methods tilt the flow toward high-value actions or edit its samples, yet an action with low current value is still worth generating if an edit moves it into a high-value region. We introduce Ste",
+        "domains": [
+          "dexterous",
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "arxiv:cs.RO",
+        "title": "Executable contracts and version selection govern capability retention in artificial intelligence agents",
+        "url": "http://arxiv.org/abs/2612.29296v1",
+        "abstract": "Artificial intelligence agents handing over scientific control software across isolated sessions can archive every revision yet still lose verified physical capability. Built atop OmniForge, we formalize TENET, an executable-contract framework that binds each transferable program to a typed six-tuple record, decouples computational identity from qualification authority via orthogonal cryptographic",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.RO",
+        "title": "DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training",
+        "url": "http://arxiv.org/abs/2612.29272v1",
+        "abstract": "Obtaining high-performance, deployable robot policies from real-world interaction remains costly in time, computation, and human effort. We present DexLoop, an asynchronous edge-cloud infrastructure for efficient real-robot policy post-training. DexLoop decouples robot execution from cloud-side learning, enabling asynchronous real-world interaction and policy improvement. In single-task evaluation",
+        "domains": [
+          "dexterous"
+        ]
+      },
+      {
+        "source": "arxiv:cs.RO",
+        "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+        "url": "http://arxiv.org/abs/2612.29267v1",
+        "abstract": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gra",
+        "domains": [
+          "sim2real",
+          "embodied-model",
+          "market"
+        ]
+      },
+      {
+        "source": "arxiv:cs.RO",
+        "title": "Imitative Autonomous Play for Robotic World Model Data Collection",
+        "url": "http://arxiv.org/abs/2612.29261v1",
+        "abstract": "World models enable robots to predict the dynamics of their environment, opening up new avenues for policy improvement and evaluation. One of the most important drivers for the accuracy of a world model is its training data -- a robust dynamics model requires training data that covers a diverse spectrum of physical interactions. A viable method for acquiring such training data is collecting explor",
+        "domains": [
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "arxiv:cs.RO",
+        "title": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
+        "url": "http://arxiv.org/abs/2612.29249v1",
+        "abstract": "End-to-end driving policies are mostly trained by behavior cloning (BC) with human data. When such a policy drives on its own, small mistakes can take it into states its demonstrations rarely cover, and errors compound. Closed-loop training addresses this mismatch but remains rare for two reasons: scalable infrastructure is lacking, and the training recipe is tricky, especially for flow-matching (",
+        "domains": [
+          "vla",
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "arxiv:cs.LG",
+        "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+        "url": "http://arxiv.org/abs/2612.29447v1",
+        "abstract": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We theref",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.LG",
+        "title": "Joint Discrete Diffusion",
+        "url": "http://arxiv.org/abs/2612.29437v1",
+        "abstract": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model",
+        "domains": [
+          "embodied-chip"
+        ]
+      },
+      {
+        "source": "arxiv:cs.LG",
+        "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+        "url": "http://arxiv.org/abs/2612.29435v1",
+        "abstract": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four chan",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.LG",
+        "title": "Hybrid Analytic Differentiability for Physics Simulation",
+        "url": "http://arxiv.org/abs/2612.29429v1",
+        "abstract": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constrai",
+        "domains": [
+          "sim2real"
+        ]
+      },
+      {
+        "source": "arxiv:cs.LG",
+        "title": "Executable annotations of SAE features",
+        "url": "http://arxiv.org/abs/2612.29416v1",
+        "abstract": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent ",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.LG",
+        "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+        "url": "http://arxiv.org/abs/2612.29405v1",
+        "abstract": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva proposed a generalized front-door criterion that admits strictly more front-door adjustment sets. We st",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.LG",
+        "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+        "url": "http://arxiv.org/abs/2612.29403v1",
+        "abstract": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a step sits in a solution. Pooled over several corpora, it also rewards knowing which corpus a step came ",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.LG",
+        "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+        "url": "http://arxiv.org/abs/2612.29399v1",
+        "abstract": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce C",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.LG",
+        "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+        "url": "http://arxiv.org/abs/2612.29398v1",
+        "abstract": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can m",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.LG",
+        "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
+        "url": "http://arxiv.org/abs/2612.29385v1",
+        "abstract": "Deep one-class classification (DOCC) maps normal samples toward a fixed center, yet at test time it must distinguish unseen normal and anomalous inputs. How DOCC training shapes representations of inputs that never appear in the training objective remains poorly understood. We study the training dynamics of DOCC under gradient descent and derive a finite-time first-order description of the represe",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.LG",
+        "title": "WAMology: What Matters in World Action Modeling",
+        "url": "http://arxiv.org/abs/2612.29375v1",
+        "abstract": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running o",
+        "domains": [
+          "vla",
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "arxiv:cs.LG",
+        "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+        "url": "http://arxiv.org/abs/2612.29373v1",
+        "abstract": "Echocardiography is central to assessing cardiac structure and function. Large collections of clinical echocardiograms enable the development of foundation models through self-supervised learning. However, learning representations that capture both clinically meaningful structural features and myocardial motion remains challenging because these complementary aspects require modeling distinct spati",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+        "url": "http://arxiv.org/abs/2612.29444v1",
+        "abstract": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor fo",
+        "domains": [
+          "embodied-model",
+          "embodied-chip"
+        ]
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "Joint Discrete Diffusion",
+        "url": "http://arxiv.org/abs/2612.29437v1",
+        "abstract": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model",
+        "domains": [
+          "embodied-chip"
+        ]
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+        "url": "http://arxiv.org/abs/2612.29424v1",
+        "abstract": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday p",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+        "url": "http://arxiv.org/abs/2612.29421v1",
+        "abstract": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencod",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "Executable annotations of SAE features",
+        "url": "http://arxiv.org/abs/2612.29416v1",
+        "abstract": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent ",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+        "url": "http://arxiv.org/abs/2612.29411v1",
+        "abstract": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy obse",
+        "domains": [
+          "dexterous",
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+        "url": "http://arxiv.org/abs/2612.29410v1",
+        "abstract": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to the source text, goes beyond the traditional idea of lexical matching used for relevance in early QA ",
+        "domains": [
+          "embodied-chip"
+        ]
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+        "url": "http://arxiv.org/abs/2612.29405v1",
+        "abstract": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva proposed a generalized front-door criterion that admits strictly more front-door adjustment sets. We st",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+        "url": "http://arxiv.org/abs/2612.29403v1",
+        "abstract": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a step sits in a solution. Pooled over several corpora, it also rewards knowing which corpus a step came ",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+        "url": "http://arxiv.org/abs/2612.29399v1",
+        "abstract": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce C",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+        "url": "http://arxiv.org/abs/2612.29398v1",
+        "abstract": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can m",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+        "url": "http://arxiv.org/abs/2612.29395v1",
+        "abstract": "Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask under what conditions an external verifier can determine that an agentic AI system is loyal or careful. W",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "Benchmarking Embodied Fluid Intelligence",
+        "url": "http://arxiv.org/abs/2612.29393v1",
+        "abstract": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privilege",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+        "url": "http://arxiv.org/abs/2612.29391v1",
+        "abstract": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the ",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.AI",
+        "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
+        "url": "http://arxiv.org/abs/2612.29385v1",
+        "abstract": "Deep one-class classification (DOCC) maps normal samples toward a fixed center, yet at test time it must distinguish unseen normal and anomalous inputs. How DOCC training shapes representations of inputs that never appear in the training objective remains poorly understood. We study the training dynamics of DOCC under gradient descent and derive a finite-time first-order description of the represe",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.CV",
+        "title": "AMoMo: The Future as a Query for World Motion Models",
+        "url": "http://arxiv.org/abs/2612.29449v1",
+        "abstract": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed fram",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.CV",
+        "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+        "url": "http://arxiv.org/abs/2612.29448v1",
+        "abstract": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient fram",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.CV",
+        "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+        "url": "http://arxiv.org/abs/2612.29447v1",
+        "abstract": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We theref",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.CV",
+        "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+        "url": "http://arxiv.org/abs/2612.29444v1",
+        "abstract": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor fo",
+        "domains": [
+          "embodied-model",
+          "embodied-chip"
+        ]
+      },
+      {
+        "source": "arxiv:cs.CV",
+        "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+        "url": "http://arxiv.org/abs/2612.29445v1",
+        "abstract": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stic",
+        "domains": [
+          "vla"
+        ]
+      },
+      {
+        "source": "arxiv:cs.CV",
+        "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+        "url": "http://arxiv.org/abs/2612.29446v1",
+        "abstract": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding s",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.CV",
+        "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
+        "url": "http://arxiv.org/abs/2612.29443v1",
+        "abstract": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation protocols complicate comparisons. We introduce the Wild-NVS dataset and benchmark, curated from inte",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.CV",
+        "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
+        "url": "http://arxiv.org/abs/2612.29442v1",
+        "abstract": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes require separating ego and participant motion, preserving traffic interactions, and keeping motion plausible beyond the camera view. We therefore introduce DriveMirro",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.CV",
+        "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+        "url": "http://arxiv.org/abs/2612.29441v1",
+        "abstract": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost",
+        "domains": [
+          "dexterous",
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "arxiv:cs.CV",
+        "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+        "url": "http://arxiv.org/abs/2612.29435v1",
+        "abstract": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four chan",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.CV",
+        "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+        "url": "http://arxiv.org/abs/2612.29421v1",
+        "abstract": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencod",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.CV",
+        "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+        "url": "http://arxiv.org/abs/2612.29418v1",
+        "abstract": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an image was taken. This limits performance on queries beyond coarse scene categories. Second, existing EO vision-language models rank images by ove",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.CV",
+        "title": "CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination",
+        "url": "http://arxiv.org/abs/2612.29413v1",
+        "abstract": "Generating multi-person motion requires modeling both individual behavior and group-level social coordination. Existing methods either compose pairwise interactions, limiting global coordination, or jointly generate full-body motion, increasing complexity with group size. Our key insight is that social coordination can be modeled jointly in a compact, socially expressive motion space without joint",
+        "domains": []
+      },
+      {
+        "source": "arxiv:cs.CV",
+        "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+        "url": "http://arxiv.org/abs/2612.29408v1",
+        "abstract": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual i",
+        "domains": []
+      }
+    ],
+    "hf_papers": [
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-16",
+        "upvotes": 76,
+        "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+        "url": "https://arxiv.org/abs/2612.22951",
+        "abstract": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
+        "ai_keywords": [
+          "agentic world model",
+          "coding agents",
+          "streaming video model",
+          "video priors",
+          "2D boxes",
+          "3D boxes",
+          "world engine",
+          "camera pose",
+          "in-the-wild videos",
+          "3D annotations",
+          "scene reconstruction",
+          "out-of-sight dynamics",
+          "NPC interaction"
+        ],
+        "github_repo": "https://github.com/TencentARC/JiT-World",
+        "domains": [
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-14",
+        "upvotes": 58,
+        "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+        "url": "https://arxiv.org/abs/2612.18627",
+        "abstract": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drive",
+        "ai_keywords": [],
+        "github_repo": "",
+        "domains": [
+          "dexterous",
+          "embodied-model",
+          "embodied-chip"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-18",
+        "upvotes": 56,
+        "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+        "url": "https://arxiv.org/abs/2612.29238",
+        "abstract": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visu",
+        "ai_keywords": [],
+        "github_repo": "https://github.com/OpenEnvision/WorldAtlas",
+        "domains": [
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-18",
+        "upvotes": 49,
+        "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+        "url": "https://arxiv.org/abs/2612.27404",
+        "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the abil",
+        "ai_keywords": [],
+        "github_repo": "https://github.com/worv-ai/COOK-E",
+        "domains": [
+          "dexterous"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-15",
+        "upvotes": 48,
+        "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+        "url": "https://arxiv.org/abs/2612.21728",
+        "abstract": "AuxGeoWAM uses an auxiliary geometry diffusion transformer to supervise a robotic policy backbone with ground-truth XYZ point maps, improving manipulation success without requiring geometric inputs at inference.",
+        "ai_keywords": [
+          "World action models (WAMs)",
+          "robotic manipulation",
+          "joint visual prediction and action generation",
+          "geometry diffusion transformer",
+          "XYZ point maps",
+          "visual features",
+          "asymmetric attention",
+          "policy learning",
+          "backbone",
+          "auxiliary branch",
+          "inference",
+          "ground-truth depth",
+          "teacher features",
+          "head-only supervision",
+          "three-view supervision",
+          "geometric gradients",
+          "geometry tokens"
+        ],
+        "github_repo": "",
+        "domains": [
+          "vla",
+          "dexterous"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-14",
+        "upvotes": 46,
+        "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+        "url": "https://arxiv.org/abs/2612.17541",
+        "abstract": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The lear",
+        "ai_keywords": [],
+        "github_repo": "https://github.com/worv-ai/collaparte",
+        "domains": [
+          "dexterous"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-14",
+        "upvotes": 39,
+        "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+        "url": "https://arxiv.org/abs/2612.18985",
+        "abstract": "An action-conditioned video world model is adapted into a robotic data platform that generates audited clips with commanded actions and provenance, improving video quality and action-following while supporting pretraining and task fine-tuning.",
+        "ai_keywords": [
+          "action-conditioned video world model",
+          "head-camera views",
+          "end-effector targets",
+          "H-pack",
+          "WorldArena",
+          "aesthetic quality (AQ)",
+          "FID",
+          "FVD",
+          "ERWBench",
+          "DreamDojo",
+          "counterfactual futures",
+          "world-action pretraining",
+          "Mixture-H",
+          "held-out action loss",
+          "RoboTwin fine-tuning",
+          "Elo",
+          "simulator head views",
+          "task fine-tuning",
+          "pretraining"
+        ],
+        "github_repo": "https://github.com/WayneJin0918/Echo-RoboWorld",
+        "domains": [
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-17",
+        "upvotes": 37,
+        "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+        "url": "https://arxiv.org/abs/2612.23913",
+        "abstract": "Cosmos-Latent-Policy uses a lightweight latent gateway and action expert within a frozen video world model to enable efficient robotic control without video generation, achieving strong simulated and real-world performance.",
+        "ai_keywords": [
+          "World-action models (WAMs)",
+          "video world model",
+          "latent states",
+          "motion priors",
+          "policy",
+          "Cosmos-Latent-Policy",
+          "two-stage framework",
+          "latent gateway",
+          "learnable queries",
+          "frozen vision-language reasoner",
+          "video generator",
+          "Cosmos3-Nano",
+          "denoising objective",
+          "action expert",
+          "query states",
+          "visual states",
+          "embodiments",
+          "action supervision",
+          "action-chunk latency",
+          "LIBERO-Plus",
+          "SimplerEnv",
+          "LIBERO",
+          "RoboTwin 2.0"
+        ],
+        "github_repo": "",
+        "domains": [
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-17",
+        "upvotes": 37,
+        "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+        "url": "https://arxiv.org/abs/2612.26709",
+        "abstract": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code",
+        "ai_keywords": [],
+        "github_repo": "https://github.com/NoizAI/AuraWorld",
+        "domains": [
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-15",
+        "upvotes": 36,
+        "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+        "url": "https://arxiv.org/abs/2612.22942",
+        "abstract": "A pretrained video-diffusion 3D point tracker is repurposed as a manipulation policy that forecasts dense 3D scene motion and predicts robot actions, enabling zero-shot real-world transfer and adaptation from few demonstrations.",
+        "ai_keywords": [
+          "Track Action Model",
+          "video-diffusion",
+          "3D point tracker",
+          "manipulation policy",
+          "RGB-D observation",
+          "dense 3D scene motion",
+          "motion latents",
+          "action head",
+          "robot poses",
+          "gripper commands",
+          "zero-shot transfer",
+          "video-generation pipeline",
+          "VLM-based policy",
+          "dense track supervision",
+          "action learning"
+        ],
+        "github_repo": "https://github.com/cvlab-kaist/TAM",
+        "domains": [
+          "vla",
+          "dexterous",
+          "sim2real"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-14",
+        "upvotes": 30,
+        "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+        "url": "https://arxiv.org/abs/2612.10413",
+        "abstract": "SuperArt jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds by alternating attention within and across states, improving reconstruction consistency and articulation estimation for robotic manipulation and rearticulable object generation.",
+        "ai_keywords": [
+          "superquadric decomposition",
+          "articulated motion",
+          "per-instance optimization",
+          "feed-forward methods",
+          "point clouds",
+          "multi-state point clouds",
+          "attention within and across states",
+          "shared geometry",
+          "shared screw axis",
+          "state-specific joint parameters",
+          "L1 Chamfer errors",
+          "PartNet-Mobility",
+          "robotic manipulation",
+          "rearticulable object generation"
+        ],
+        "github_repo": "",
+        "domains": [
+          "dexterous"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-14",
+        "upvotes": 25,
+        "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+        "url": "https://arxiv.org/abs/2612.15490",
+        "abstract": "StreamJIT decouples answer preparation from notification delivery using a duplex architecture and temporal notification module to enable low-latency proactive streaming video monitoring, improving request fulfillment rate over a Qwen3-VL-4B-Instruct baseline.",
+        "ai_keywords": [
+          "proactive streaming video interaction",
+          "streaming video models",
+          "duplex architecture",
+          "candidate answer generation",
+          "shared visual features",
+          "temporal notification module",
+          "request-level sequence supervision",
+          "event coverage",
+          "response timing",
+          "notification counts",
+          "JIT-Respond",
+          "request fulfillment rate (RFR)",
+          "single-occurrence monitoring",
+          "recurring-event monitoring",
+          "no-event monitoring",
+          "Qwen3-VL-4B-Instruct backbone",
+          "bounded-memory streaming systems"
+        ],
+        "github_repo": "https://github.com/YXY0807/StreamJIT",
+        "domains": [
+          "embodied-chip"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-14",
+        "upvotes": 23,
+        "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+        "url": "https://arxiv.org/abs/2612.18226",
+        "abstract": "CoWISE jointly trains a shared-backbone world model and agent so task outcomes shape the world model’s predictions, improving agent decisions and robustness with small 7B/9B models.",
+        "ai_keywords": [
+          "world models",
+          "large language model agents",
+          "action outcomes",
+          "world-model predictions",
+          "joint training",
+          "cold start",
+          "backbone",
+          "noisy observations",
+          "7B and 9B backbones",
+          "CoWISE"
+        ],
+        "github_repo": "https://github.com/HKUST-KnowComp/CoWISE",
+        "domains": [
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-18",
+        "upvotes": 22,
+        "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+        "url": "https://arxiv.org/abs/2612.28590",
+        "abstract": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challeng",
+        "ai_keywords": [],
+        "github_repo": "https://github.com/UNIA0735/roboforcing-code",
+        "domains": [
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-18",
+        "upvotes": 20,
+        "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+        "url": "https://arxiv.org/abs/2612.26210",
+        "abstract": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence consumes a large token budget, even though many frames add li",
+        "ai_keywords": [],
+        "github_repo": "https://github.com/Visionary-Laboratory/SceneCompiler",
+        "domains": [
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-17",
+        "upvotes": 20,
+        "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+        "url": "https://arxiv.org/abs/2612.23105",
+        "abstract": "For vision-language-action models, passing concise, action-relevant information that the policy cannot see or infer and matching training context to deployment context improves robotic task success.",
+        "ai_keywords": [
+          "vision-language model (VLM)",
+          "vision-language-action (VLA) model",
+          "agentic robotic systems",
+          "context conditioning",
+          "perception",
+          "knowledge",
+          "memory",
+          "prediction",
+          "layer-wise probing",
+          "action prediction",
+          "RoboMME",
+          "planners",
+          "subgoal",
+          "ground-truth subgoals",
+          "instruction only"
+        ],
+        "github_repo": "https://github.com/choiszt/context-for-vla",
+        "domains": [
+          "vla"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-16",
+        "upvotes": 20,
+        "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+        "url": "https://arxiv.org/abs/2612.13532",
+        "abstract": "A large-scale vision-tactile-language-action dataset and a hierarchical visuo-tactile world action model with tactile feedback at execution and prediction levels improve real-world manipulation success, robustness, and generalization.",
+        "ai_keywords": [
+          "vision-tactile-language-action dataset",
+          "multimodal trajectories",
+          "contact behaviors",
+          "hierarchical visuo-tactile world action modeling",
+          "tactile feedback loop",
+          "visuo-tactile world action model",
+          "denoising",
+          "Interaction State",
+          "pretraining",
+          "contact perturbations",
+          "generalization"
+        ],
+        "github_repo": "https://github.com/bl9cksheep/touch-in-the-loop-code",
+        "domains": [
+          "vla",
+          "dexterous"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-18",
+        "upvotes": 18,
+        "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+        "url": "https://arxiv.org/abs/2612.29037",
+        "abstract": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected ",
+        "ai_keywords": [],
+        "github_repo": "https://github.com/iPPLab/DirectAct",
+        "domains": [
+          "vla"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-16",
+        "upvotes": 18,
+        "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+        "url": "https://arxiv.org/abs/2612.15996",
+        "abstract": "EE-VLA assigns lightweight visual experts to additional camera views, producing compact tokens for action generation and reducing computation while matching or improving robotic manipulation performance.",
+        "ai_keywords": [
+          "Vision-Language-Action (VLA) models",
+          "multi-view processing",
+          "visual encoding",
+          "visual tokens",
+          "Vision-Language Model (VLM)",
+          "Edge-Expert VLA (EE-VLA)",
+          "lightweight visual experts",
+          "compact token",
+          "action generation",
+          "decoupled experts",
+          "vision-language pathway",
+          "GR00T N1.7",
+          "π_{0.5}",
+          "RoboCasa-GR1-Tabletop-Tasks",
+          "inference FLOPs",
+          "inference latency",
+          "policy learning",
+          "action prediction",
+          "multi-view perception"
+        ],
+        "github_repo": "",
+        "domains": [
+          "vla",
+          "dexterous"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-18",
+        "upvotes": 17,
+        "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+        "url": "https://arxiv.org/abs/2612.21677",
+        "abstract": "ActAlign learns action-aware representations by aligning vision-language model representations with action embeddings and sharing an action decoder with a diffusion action head, improving vision-language-action model performance and generalization.",
+        "ai_keywords": [
+          "vision-language models (VLMs)",
+          "vision-language-action models (VLAs)",
+          "pretrained VLMs",
+          "embodied decision-making",
+          "action prediction heads",
+          "out-of-domain distribution shifts",
+          "visual-language understanding",
+          "object-level generalization",
+          "semantic-level generalization",
+          "action-related generalization",
+          "representation gap",
+          "VLM pretraining",
+          "object-centric representations",
+          "semantic-centric representations",
+          "action-aware representations",
+          "ActAlign",
+          "action embeddings",
+          "dense supervision",
+          "decoder-based reconstruction objective",
+          "action decoder",
+          "alignment module",
+          "diffusion action head",
+          "representation alignment",
+          "action generation",
+          "action-aware latent space"
+        ],
+        "github_repo": "https://github.com/Lydia-yang/ActAlign",
+        "domains": [
+          "vla"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-18",
+        "upvotes": 17,
+        "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+        "url": "https://arxiv.org/abs/2612.25928",
+        "abstract": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and execute an analysis in a sandbox, then submit a report, figure",
+        "ai_keywords": [],
+        "github_repo": "https://github.com/SpeedAI-Lab/Codar-Bio-Bench",
+        "domains": [
+          "embodied-chip",
+          "market"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-16",
+        "upvotes": 17,
+        "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+        "url": "https://arxiv.org/abs/2612.24999",
+        "abstract": "Dexterous manipulation systems can be organized into task decision-making, motion generation, and contact execution layers, with contact execution and contact data emerging as the key bottleneck for future progress.",
+        "ai_keywords": [
+          "multi-fingered dexterous hands",
+          "embodied manipulation",
+          "simulation-based reinforcement learning",
+          "learning from demonstration",
+          "foundation models",
+          "vision-language-action models",
+          "world action models",
+          "dexterous manipulation systems",
+          "System 2",
+          "System 1",
+          "System 0",
+          "task decision-making",
+          "motion generation",
+          "contact execution",
+          "interaction-feedback loop",
+          "task annotations",
+          "motion trajectories",
+          "contact data",
+          "reusable contact-execution layer"
+        ],
+        "github_repo": "",
+        "domains": [
+          "dexterous",
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-16",
+        "upvotes": 14,
+        "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+        "url": "https://arxiv.org/abs/2612.24835",
+        "abstract": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-mod",
+        "ai_keywords": [],
+        "github_repo": "",
+        "domains": [
+          "dexterous",
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-18",
+        "upvotes": 13,
+        "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+        "url": "https://arxiv.org/abs/2612.28983",
+        "abstract": "Pelican-Sim 2.0 is a unified world model simulator that predicts visual outcomes of actions or instructions across navigation, driving, manipulation, and mobile manipulation using composable action videos, a three-stream diffusion transformer, staged training, and keyframe memory to achieve top benchmark results.",
+        "ai_keywords": [
+          "embodied intelligence",
+          "generative world models",
+          "composable control",
+          "heterogeneous supervision",
+          "persistent scene context",
+          "world model simulator",
+          "visual action videos",
+          "three-stream diffusion transformer",
+          "three-stage training strategy",
+          "visual dynamics",
+          "embodied videos",
+          "factorized controls",
+          "cross-domain multi-task supervision",
+          "mobile-manipulation trajectories",
+          "Agentic Keyframe Memory (AKM)",
+          "observation window",
+          "WorldOracle",
+          "SV Score",
+          "WorldSimProbe",
+          "RMFA",
+          "RoboTwin T2",
+          "RoboTwin T3",
+          "HTEWorld",
+          "EWMScore",
+          "TriWorldBench",
+          "tri-view consistency",
+          "task alignment",
+          "WEM (Wan2.2)"
+        ],
+        "github_repo": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
+        "domains": [
+          "dexterous",
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-18",
+        "upvotes": 13,
+        "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+        "url": "https://arxiv.org/abs/2612.24235",
+        "abstract": "ARISE uses a vision-language model to rehearse and revise tool-center-point trajectories through a stage-structured skill tree evolved by offline recursive self-improvement, improving robot manipulation success and enabling zero-shot transfer to unseen action sources.",
+        "ai_keywords": [
+          "vision-language models (VLMs)",
+          "pretrained robot policies",
+          "agentic manipulation systems",
+          "tool-center-point (TCP) trajectory",
+          "3D point queries",
+          "stage-structured skill tree",
+          "physical stage modules",
+          "offline recursive self-improvement (RSI)",
+          "failure attribution",
+          "shared modules",
+          "zero-shot transfer",
+          "action proposals",
+          "frozen π0.5",
+          "RoboTwin 2.0 Hard",
+          "InternW0-Δ",
+          "RoboDojo",
+          "LingBot-VLA2",
+          "GPT-6.2",
+          "Franka FR3"
+        ],
+        "github_repo": "https://github.com/Wrioste/ARISE",
+        "domains": [
+          "vla",
+          "dexterous"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-18",
+        "upvotes": 12,
+        "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+        "url": "https://arxiv.org/abs/2612.29360",
+        "abstract": "Scoring transformer block removals by their impact on in-context learning improves depth-pruning selection and post-repair quality across language and vision-language models.",
+        "ai_keywords": [
+          "depth pruning",
+          "transformer blocks",
+          "model repair",
+          "prune-and-repair",
+          "in-context learning",
+          "implicit weight update",
+          "language models",
+          "vision-language models",
+          "language tower",
+          "forward passes",
+          "fine-tuning",
+          "post-repair quality",
+          "pruning criteria",
+          "repair objectives",
+          "demonstrations",
+          "backbone"
+        ],
+        "github_repo": "https://github.com/naver-ai/ICL4DepthPruning",
+        "domains": [
+          "embodied-chip"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-17",
+        "upvotes": 11,
+        "title": "Grounding Dexterous World Action Models in Physical Representations",
+        "url": "https://arxiv.org/abs/2612.24998",
+        "abstract": "Sage-DexMan is a physically grounded world action model that jointly predicts video, 3D point flow, hand topology, and actions to improve dexterous manipulation by enforcing physical constraints between hand-object interaction and finger articulation.",
+        "ai_keywords": [
+          "world action models (WAMs)",
+          "robot policies",
+          "video generators",
+          "dexterous manipulation",
+          "dexterous hands",
+          "hand-object interaction",
+          "finger articulation",
+          "video-action correspondence",
+          "physically factorized",
+          "Sage-DexMan",
+          "physically grounded world action model",
+          "3D point flow",
+          "kinematically defined hand topology",
+          "robot actions",
+          "camera projection",
+          "local 3D motion",
+          "forward kinematics",
+          "joint command",
+          "VLAs",
+          "underdetermined pixel observations"
+        ],
+        "github_repo": "https://github.com/Sage-PhysicalAI/Sage-DexMan",
+        "domains": [
+          "vla",
+          "dexterous"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-15",
+        "upvotes": 11,
+        "title": "Flux Learns to Write",
+        "url": "https://arxiv.org/abs/2612.06439",
+        "abstract": "UniFlux adapts a pretrained multimodal diffusion transformer with block-wise discrete flow matching and cross-modal reinforcement learning to improve long-range multimodal reasoning and generation alignment.",
+        "ai_keywords": [
+          "Multimodal Diffusion Transformers (MM-DiTs)",
+          "image and text tokens",
+          "image-to-text feedback",
+          "visually grounded semantics",
+          "unified understanding and generation",
+          "pixel-level grounding",
+          "editing",
+          "full-sequence text denoising",
+          "long-range reasoning",
+          "cross-modal coupling",
+          "semantic misalignment",
+          "pretrained MM-DiT",
+          "block-wise discrete flow matching",
+          "generation prior",
+          "X-GRPO",
+          "cross-modal reinforcement-learning objective",
+          "text- and image-side advantages",
+          "positive-gated multiplicative credit",
+          "rollout credit",
+          "reasoning quality",
+          "image-regeneration fidelity",
+          "group baselines"
+        ],
+        "github_repo": "",
+        "domains": [
+          "vla"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-18",
+        "upvotes": 10,
+        "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+        "url": "https://arxiv.org/abs/2612.29445",
+        "abstract": "A framework called OctoPhys improves the physical plausibility of generated videos with multiple simultaneous events by separating independent events and aligning each with plausible dynamics.",
+        "ai_keywords": [
+          "video generation models",
+          "physical plausibility",
+          "concurrent physical events",
+          "disentangling",
+          "orthogonality objective",
+          "alignment objective",
+          "OctoPhys",
+          "VideoPhy2",
+          "OctoPhysBench",
+          "Physics-IQ"
+        ],
+        "github_repo": "",
+        "domains": [
+          "vla"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-16",
+        "upvotes": 9,
+        "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+        "url": "https://arxiv.org/abs/2612.24271",
+        "abstract": "DRAWAM uses learnable action queries to match latent action targets from a pretrained Unified Latent Action Model, separating physical dynamics from visual appearance and improving robot manipulation under distribution shifts.",
+        "ai_keywords": [
+          "World-Action Models",
+          "pretrained video generators",
+          "robot manipulation",
+          "pixel-level future prediction",
+          "visual distribution shifts",
+          "future static representation",
+          "semantic features",
+          "geometric features",
+          "Dynamic Representation Alignment",
+          "learnable action queries",
+          "latent action targets",
+          "Unified Latent Action Model",
+          "latent action space",
+          "zero-shot OOD generalization",
+          "LIBERO benchmark",
+          "LIBERO-Plus",
+          "Fast-WAM-Joint baseline"
+        ],
+        "github_repo": "",
+        "domains": [
+          "vla",
+          "dexterous"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-16",
+        "upvotes": 9,
+        "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
+        "url": "https://arxiv.org/abs/2612.24370",
+        "abstract": "AstroWM is an astronomical world model that forecasts transients by using a bounded memory and self-consistency constraints on latent dynamics, achieving superior performance on Zwicky Transient Facility benchmark tasks.",
+        "ai_keywords": [
+          "world model",
+          "recursive update-predict loop",
+          "bounded memory layer",
+          "short-term buffering",
+          "long-term consolidation",
+          "self-consistency principles",
+          "next-hop prediction",
+          "multi-hop invariance",
+          "latent dynamics",
+          "transient forecasting"
+        ],
+        "github_repo": "https://github.com/recursci/AstroWM",
+        "domains": [
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-18",
+        "upvotes": 8,
+        "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+        "url": "https://arxiv.org/abs/2612.17885",
+        "abstract": "A new benchmark evaluates whether vision-language and instruction-based image-editing models can predict the visual outcomes of dashboard interactions, revealing that recognizing outcomes is easier than predicting them.",
+        "ai_keywords": [
+          "vision-language models (VLMs)",
+          "instruction-based image editing (IIE) models",
+          "world model",
+          "visual world modeling"
+        ],
+        "github_repo": "https://github.com/DabiriAghdam/DashWorld",
+        "domains": [
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-15",
+        "upvotes": 8,
+        "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+        "url": "https://arxiv.org/abs/2612.22746",
+        "abstract": "ReWAM provides a unified framework for analyzing how diverse world representations influence autonomous driving planning, compares world-action interaction paradigms, and introduces a training strategy that improves planning while allowing fast action-only inference.",
+        "ai_keywords": [
+          "World-action models (WAMs)",
+          "world representations",
+          "inverse dynamics model",
+          "world model",
+          "world-action model",
+          "VAE latents",
+          "visual foundation features",
+          "BEV features",
+          "foundation latents",
+          "action recovery",
+          "appearance-agnostic world-action consistency",
+          "world-action interaction paradigms",
+          "world-prediction supervision",
+          "action generation",
+          "action-only inference",
+          "future-world generation",
+          "visual foundation representations",
+          "PDMS",
+          "EPDMS"
+        ],
+        "github_repo": "https://github.com/AFARI-Research/ReWAM",
+        "domains": [
+          "vla"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-15",
+        "upvotes": 8,
+        "title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
+        "url": "https://arxiv.org/abs/2612.22658",
+        "abstract": "World action models often struggle with synthesizing redundant pixels rather than modeling object physical dynamics. To address this, we introduce ScaleMore, a new framework that shifts the focus from pixel generation to spatiotemporal, object-centric motion generation. Our approach comprises three key components: 1) an embodiment-agnostic spatiotemporal motion representation extracting object dyn",
+        "ai_keywords": [],
+        "github_repo": "",
+        "domains": [
+          "vla",
+          "dexterous"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-14",
+        "upvotes": 8,
+        "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+        "url": "https://arxiv.org/abs/2612.12533",
+        "abstract": "AnyTool-Agent uses API specifications and sandbox execution to synthesize verified tool-use tasks and optimize policies with execution-grounded action scoring, improving adaptation to new API ecosystems.",
+        "ai_keywords": [
+          "tool-using agents",
+          "API ecosystems",
+          "GRPO",
+          "AnyTool-Agent",
+          "API-Guided Compositional Synthesis",
+          "supervised fine-tuning",
+          "reinforcement learning",
+          "Execution-Grounded Policy Optimization",
+          "EGPO",
+          "reference matching",
+          "deterministic execution feedback",
+          "within-group scarcity weighting",
+          "action scores",
+          "outcome advantage",
+          "action-level advantages",
+          "policy optimization",
+          "rollouts",
+          "trajectories",
+          "sandbox execution",
+          "API specifications",
+          "AppWorld",
+          "APIGen-MT",
+          "BFCL multi-turn",
+          "avg@4",
+          "SFT",
+          "backbones"
+        ],
+        "github_repo": "https://github.com/Siaaaaaa1/anytool-agent",
+        "domains": [
+          "embodied-chip"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-17",
+        "upvotes": 7,
+        "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+        "url": "https://arxiv.org/abs/2612.26213",
+        "abstract": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance challenging. Existing solutions rely on observability and are reactive. They detect incidents only afte",
+        "ai_keywords": [],
+        "github_repo": "",
+        "domains": [
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-16",
+        "upvotes": 7,
+        "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
+        "url": "https://arxiv.org/abs/2612.15111",
+        "abstract": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact, and material deformation. Integrating such models into learning environments, however, demands expertise in both computational physics and robotics. AGX Cave is a framework that connects physics-based simulation with configurable robot-learning environments. Built on AGX Dynamic",
+        "ai_keywords": [],
+        "github_repo": "https://github.com/Algoryx/agxcave",
+        "domains": [
+          "sim2real"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-15",
+        "upvotes": 6,
+        "title": "Irodori-TTS v5 Technical Report",
+        "url": "https://arxiv.org/abs/2612.20156",
+        "abstract": "Irodori-TTS v5 is an open Japanese text-to-speech diffusion transformer trained with flow matching on audio VAE latents that supports zero-shot voice cloning, voice design, style and local control, and continuation, with a distilled four-step variant.",
+        "ai_keywords": [
+          "diffusion transformer",
+          "flow matching",
+          "continuous latents",
+          "audio variational autoencoder",
+          "VAE",
+          "zero-shot voice cloning",
+          "voice design",
+          "style control",
+          "local control through tags",
+          "fine-tuned audio language model",
+          "MeanFlow-distilled model",
+          "classifier-free guidance",
+          "reading accuracy",
+          "speaker similarity"
+        ],
+        "github_repo": "https://github.com/Aratako/Irodori-TTS",
+        "domains": [
+          "vla"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-14",
+        "upvotes": 6,
+        "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+        "url": "https://arxiv.org/abs/2612.15199",
+        "abstract": "DejaWorld trains action-conditioned video world models to ground actions using in-context examples, enabling cross-robot learning and adaptation to unseen setups while improving robot task success through action-outcome previews.",
+        "ai_keywords": [
+          "action-conditioned world models",
+          "action-conditioned video world models",
+          "in-context dynamics grounding",
+          "heterogeneous robot data",
+          "in-context adaptation",
+          "GPT-based vision-language policy",
+          "vision-language policy",
+          "world-model scaling"
+        ],
+        "github_repo": "",
+        "domains": [
+          "embodied-model"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-14",
+        "upvotes": 6,
+        "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+        "url": "https://arxiv.org/abs/2612.18396",
+        "abstract": "Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing interfaces tie each demonstration to how it was collected: hardware-matched geometric interfaces such as UMI transfer across robots only when the capture gripper and wrist camera are replicated on the r",
+        "ai_keywords": [],
+        "github_repo": "",
+        "domains": [
+          "dexterous",
+          "embodied-model",
+          "market"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-14",
+        "upvotes": 6,
+        "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+        "url": "https://arxiv.org/abs/2612.15773",
+        "abstract": "A decision-model-based framework for summarization evaluation achieves strong faithfulness and coverage judgments with lower cost and efficient single-pass inference.",
+        "ai_keywords": [
+          "pre-trained language model (PLM)-based evaluators",
+          "prompted large language model (LLM) judges",
+          "decision models",
+          "post-trained decision-making",
+          "answer probabilities",
+          "autoregressive generation",
+          "Decision-as-a-Judge",
+          "DecisionScore",
+          "DecisionScore-ZS",
+          "DecisionScore-FT",
+          "faithfulness evaluation",
+          "coverage evaluation",
+          "zero-shot",
+          "fine-tuned",
+          "2B local evaluator",
+          "forward pass",
+          "summary-level judgment",
+          "LLM-generated summaries",
+          "human faithfulness judgments",
+          "scoring mechanism",
+          "decision probabilities",
+          "generated ratings",
+          "G-Eval"
+        ],
+        "github_repo": "https://github.com/HaohanYuan01/DecisionScore",
+        "domains": [
+          "embodied-chip"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-17",
+        "upvotes": 5,
+        "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+        "url": "https://arxiv.org/abs/2612.19034",
+        "abstract": "PLAMI is an agentic framework that plans, monitors, and intervenes with a frozen vision-language-action policy to improve long-horizon robot task success while reducing inference cost.",
+        "ai_keywords": [
+          "vision-language-action models",
+          "VLA policy",
+          "frozen policy",
+          "long-horizon reasoning",
+          "failure recovery",
+          "inference overhead",
+          "agentic framework",
+          "execution feedback",
+          "selective intervention",
+          "learned motor skills",
+          "privileged environment state",
+          "task success signals"
+        ],
+        "github_repo": "https://github.com/sarapieri/plami",
+        "domains": [
+          "vla",
+          "dexterous"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-16",
+        "upvotes": 4,
+        "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+        "url": "https://arxiv.org/abs/2612.21000",
+        "abstract": "I-WAM explicitly supervises interaction tokens from a single human video to train a world action model that predicts robot dynamics and closed-loop actions, enabling in-context robot imitation without test-time weight updates.",
+        "ai_keywords": [
+          "in-context robot imitation",
+          "world action models",
+          "I-WAM",
+          "structured tokens",
+          "interaction region tokens",
+          "interaction state tokens",
+          "interaction relation tokens",
+          "auxiliary head",
+          "future-frame and action losses",
+          "robot pretraining corpora",
+          "human-robot paired datasets",
+          "global tokens",
+          "progress-aligned local demonstration frames",
+          "robot dynamics",
+          "closed-loop actions",
+          "cross-embodiment prompts",
+          "progressive training schedule",
+          "platform-specific post-training",
+          "RoboTwin 2.0",
+          "interaction supervision"
+        ],
+        "github_repo": "https://github.com/primorLee/I-WAM",
+        "domains": [
+          "vla"
+        ]
+      },
+      {
+        "source": "hf_papers",
+        "hf_date": "2026-12-16",
+        "upvotes": 3,
+        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+        "url": "https://arxiv.org/abs/2612.22969",
+        "abstract": "SkillRefiner refines deployed agent skills offline from historical execution traces and observed outcomes, improving performance across spreadsheet manipulation, mathematical reasoning, and production pull-request review while using fewer refinement tokens than competing methods.",
+        "ai_keywords": [
+          "agents",
+          "skill-refinement",
+          "rollouts",
+          "candidate skills",
+          "offline method",
+          "execution traces",
+          "trajectories",
+          "failure modes",
+          "guardrails",
+          "procedural corrections",
+          "LLM",
+          "refinement tokens"
+        ],
+        "github_repo": "https://github.com/OpenHands/SkillRefiner",
+        "domains": [
+          "dexterous"
+        ]
+      }
+    ],
+    "rss": [
+      {
+        "source": "rss",
+        "feed": "IEEE Spectrum Robotics",
+        "kind": "media",
+        "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+        "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+        "summary": "The first humanoid robot that plays  table tennis  relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. The new capability could also vastly expand the range of environments and the scope of tasks humanoi",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "IEEE Spectrum Robotics",
+        "kind": "media",
+        "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+        "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+        "summary": "This article is brought to you by  TARSBOT .   For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequent",
+        "domains": [
+          "dexterous",
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "IEEE Spectrum Robotics",
+        "kind": "media",
+        "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
+        "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+        "summary": "In October, a  wave of Ukrainian drone strikes  hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to  drone-proof its data centers . Under the new rules, all data-center",
+        "domains": [
+          "vla"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "IEEE Spectrum Robotics",
+        "kind": "media",
+        "title": "Video Friday: The Robot You’ll Want to Hug",
+        "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at   IEEE Spectrum   robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please   send us your events   for inclusion.    Humanoids 2026 : 6–9 December 2026, SANTA CL",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "IEEE Spectrum Robotics",
+        "kind": "media",
+        "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
+        "url": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
+        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at   IEEE Spectrum   robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please   send us your events   for inclusion.    Humanoids 2026 : 6–9 December 2026, SANTA CL",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "IEEE Spectrum Robotics",
+        "kind": "media",
+        "title": "Video Friday: NASA PROMISEs a New Moon Rover",
+        "url": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
+        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at   IEEE Spectrum   robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please   send us your events   for inclusion.    Humanoids 2026 : 6–9 December 2026, SANTA CL",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Robotics",
+        "kind": "media",
+        "title": "Robot hand company settles Tesla trade secret suit and announces $11M raise",
+        "url": "https://techcrunch.com/2026/06/29/robot-hand-company-settles-tesla-trade-secret-suit-and-announces-11m-raise/",
+        "summary": "The startup, Proception, is taking a unique approach to collecting training data to tackle one of the hardest problems in robotics: hands.",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Fundraising",
+        "kind": "finance",
+        "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+        "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+        "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Fundraising",
+        "kind": "finance",
+        "title": "Khosla Ventures files to raise more than $6B across three new funds",
+        "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+        "summary": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Fundraising",
+        "kind": "finance",
+        "title": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation",
+        "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/",
+        "summary": "OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expected to in the coming weeks.",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Fundraising",
+        "kind": "finance",
+        "title": "Investors break down how founders can raise a Series A today",
+        "url": "https://techcrunch.com/2026/10/22/investors-break-down-how-founders-can-raise-a-series-a-today/",
+        "summary": "Raising a Series A these days isn't so simple — top investors break down what founders need to know now.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Fundraising",
+        "kind": "finance",
+        "title": "Thiel Capital’s Jack Selby nabs stakes in hot startups like Etched through Arizona connections",
+        "url": "https://techcrunch.com/2026/07/02/thiel-capitals-jack-selby-nabs-stakes-in-hot-startups-like-etched-through-arizona-connections/",
+        "summary": "Selby's VC firm, Copper Sky Capital, is currently raising a $300 million second fund, according to a regulatory filing.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Fundraising",
+        "kind": "finance",
+        "title": "Whoop’s valuation just tripled to $10 billion",
+        "url": "https://techcrunch.com/2026/03/31/whoop-valuation-10b-series-g-fundraise/",
+        "summary": "The fitness tracking startup just closed a $575 million Series G with Cristiano Ronaldo and LeBron James among its investors. The obvious question looming over a round of this size at this valuation: Is an IPO coming?",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Fundraising",
+        "kind": "finance",
+        "title": "Modelence raises $3M to smooth out the vibe-coding stack",
+        "url": "https://techcrunch.com/2026/01/28/modelence-raises-13-million-to-smooth-out-the-vibe-coding-stack/",
+        "summary": "How do you build tooling for the AI software stack? A company called Modelence has an interesting answer.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Fundraising",
+        "kind": "finance",
+        "title": "VC firm 2150 raises €210M fund to solve cities’ climate challenges",
+        "url": "https://techcrunch.com/2026/01/26/vc-firm-2150-raises-e210m-fund-to-solve-cities-climate-challenges/",
+        "summary": "Europe-based venture fund 2150 raised the money to invest in climate tech startups that help solve cities' carbon footprint.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Fundraising",
+        "kind": "finance",
+        "title": "Superorganism raises $25M to back biodiversity startups",
+        "url": "https://techcrunch.com/2026/01/13/superorganism-raises-25m-to-back-biodiversity-startups/",
+        "summary": "Superorganism backs companies across three categories: tech that slows or reverses extinction, startups that operate at the intersection of climate and biodiversity, and tools that enable conservationists to do their work more effectively.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Fundraising",
+        "kind": "finance",
+        "title": "More than 100 new tech unicorns were minted in 2025 — here they are",
+        "url": "https://techcrunch.com/2026/01/12/at-least-36-new-tech-unicorns-were-minted-in-2025-so-far/",
+        "summary": "Using data from Crunchbase and PitchBook, TechCrunch tracked down the VC-backed startups that became unicorns so far this year.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Fundraising",
+        "kind": "finance",
+        "title": "Supabase hit $5B by turning down million-dollar contracts. Here’s why.",
+        "url": "https://techcrunch.com/video/supabase-hit-5b-by-turning-down-million-dollar-contracts-heres-why/",
+        "summary": "Vibe coding has taken the tech industry by storm, and it’s not just the Lovables and Replits of the world that are winning. The startups building the infrastructure behind them are cashing in too.  Supabase, the open source database platform that’s become the back end of choice for the vibe-coding w",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Fundraising",
+        "kind": "finance",
+        "title": "Sequoia unveils $950M in new early-stage funds as it strives to be ‘only as good as our next investment’",
+        "url": "https://techcrunch.com/2025/10/27/sequoia-unveils-950m-in-new-early-stage-funds-as-it-strives-to-be-only-as-good-as-our-next-investment/",
+        "summary": "The legendary firm launched a $750 million early-stage fund targeting Series A startups and a $200 million seed fund.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Venture",
+        "kind": "finance",
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Venture",
+        "kind": "finance",
+        "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+        "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+        "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Venture",
+        "kind": "finance",
+        "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+        "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+        "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Venture",
+        "kind": "finance",
+        "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+        "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+        "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Venture",
+        "kind": "finance",
+        "title": "Orange Collective has a new playbook for AI-native venture capital",
+        "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+        "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Venture",
+        "kind": "finance",
+        "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+        "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+        "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Venture",
+        "kind": "finance",
+        "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+        "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+        "summary": "The fund will value Stripe at $159 billion.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Venture",
+        "kind": "finance",
+        "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+        "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+        "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Venture",
+        "kind": "finance",
+        "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+        "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Venture",
+        "kind": "finance",
+        "title": "T. Rowe Price raises $880M for late-stage startups",
+        "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+        "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Venture",
+        "kind": "finance",
+        "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+        "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+        "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "TechCrunch Venture",
+        "kind": "finance",
+        "title": "Khosla Ventures files to raise more than $6B across three new funds",
+        "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+        "summary": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "Crunchbase News",
+        "kind": "finance",
+        "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+        "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+        "summary": "This is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate, with four companies announced rounds of $1 billion or more.",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "Crunchbase News",
+        "kind": "finance",
+        "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
+        "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+        "summary": "Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup’s revenue will last and why they sometimes pass even when sales are soaring.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "Crunchbase News",
+        "kind": "finance",
+        "title": "Why This VC Plans His Exit Before He Even Invests",
+        "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
+        "summary": "Here's why Navigate Ventures typically invests $1 million to $2 million in enterprise software startups, then helps those companies find a growth investor willing to buy Navigate’s shares alongside a fresh investment in the company.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "Crunchbase News",
+        "kind": "finance",
+        "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+        "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+        "summary": "A total of 23 companies joined The Crunchbase Unicorn Board in November, the fewest in any month so far this year. The board’s more than 1,900 companies are now worth a combined $9.4 trillion, per Crunchbase, as Anthropic went public last month and took its nearly $1 trillion private valuation with ",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "Crunchbase News",
+        "kind": "finance",
+        "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+        "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+        "summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, startups related to ag",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "Crunchbase News",
+        "kind": "finance",
+        "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+        "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+        "summary": "Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns.",
+        "domains": []
+      },
+      {
+        "source": "rss",
+        "feed": "Crunchbase News",
+        "kind": "finance",
+        "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
+        "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
+        "summary": "Frontier AI labs and startups working on AI infrastructure and physical AI head into 2027 as strong candidates for fresh venture funding. After a year in which funding to these sectors at least doubled, Crunchbase’s predictive models rate 85% of frontier labs and 65% of aerospace companies in our an",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "Crunchbase News",
+        "kind": "finance",
+        "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
+        "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
+        "summary": "Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos’ space venture Blue Origin.",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "Crunchbase News",
+        "kind": "finance",
+        "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
+        "url": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
+        "summary": "Global fintech funding fell 21% year over year in the third quarter, and deal count dropped nearly 31%, our data shows. Looking ahead to 2027, venture investors see room for AI to lower the cost of lending and other financial services, but they differ on whether those opportunities will translate in",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "Crunchbase News",
+        "kind": "finance",
+        "title": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year’s Record Level",
+        "url": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
+        "summary": "Funding to companies in Crunchbase’s military, national security and law enforcement categories hit a staggering $38.6 billion in 2026, more than triple the record set just a year earlier.",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "CMU RI News",
+        "kind": "analysis",
+        "title": "Knitting a New Future for Robot Fashion",
+        "url": "https://www.ri.cmu.edu/news/2026/knitting-a-new-future-for-robot-fashion",
+        "summary": "Students surround a humanoid robot dressed in a white knit top and a layered plaid skirt, adjusting its outfit here and there. The look is part fashion, part experiment. One of those students is Robotics Institute (RI) Ph.D. student Angelica Bonilla, who helped create the garment through computation",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "BAIR Blog",
+        "kind": "analysis",
+        "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+        "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+        "summary": "<div id=\"figure-1\" class=\"rv-figure l-page\" data-component=\"hero-population\" data-height=\"480\" data-variant=\"connectome\">\n  <div class=\"rv-caption\">\n    <p><strong>Figure 1. A neuron-level scaling law.</strong> We study how neuron populations scale using Rosetta Neurons (<a href=\"https://arxiv.org/a",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "BAIR Blog",
+        "kind": "analysis",
+        "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+        "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+        "summary": "<!-- twitter -->\n<meta name=\"twitter:title\" content=\"How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference\" />\n\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n\n<meta name=\"twitter:image\" content=\"https://bair.berkeley.edu/static/blog/peel/card.jpg\" />\n\n<meta ",
+        "domains": [
+          "dexterous"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "Robotics & Automation News",
+        "kind": "media",
+        "title": "Beta Infinity to demonstrate embodied AI systems at CES",
+        "url": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980/",
+        "summary": "Beijing-based Beta Infinity Intelligence Technology plans to demonstrate an embodied artificial intelligence system at CES 2027, combining a mobile companion robot with tools for collecting data on physical manipulation. The company’s Doomi Home Companion Robot stands 1.2 meters tall, has 44 degrees",
+        "domains": [
+          "dexterous"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "Robotics & Automation News",
+        "kind": "media",
+        "title": "Ascentiz opens its exoskeleton platform to third-party developers",
+        "url": "https://roboticsandautomationnews.com/2026/12/18/ascentiz-opens-its-exoskeleton-platform-to-third-party-developers/108982/",
+        "summary": "Wearable robotics company Ascentiz is opening its exoskeleton platform to third-party development with B-core Pi 1, an onboard computer that allows developers to run their own applications and connect external sensors to a working exoskeleton. Through the company’s BodyOS platform, developers can wr",
+        "domains": [
+          "embodied-chip"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "Robotics & Automation News",
+        "kind": "media",
+        "title": "Yorkshire steelwork manufacturer Tadweld invests in technology as orders approach £3 million",
+        "url": "https://roboticsandautomationnews.com/2026/12/18/yorkshire-steelwork-manufacturer-tadweld-invests-in-technology-as-orders-approach-3-million/108967/",
+        "summary": "Yorkshire steelwork manufacturer Tadweld is investing in manufacturing technology and exploring the use of artificial intelligence as the company prepares to fulfill almost £3 million in contracts secured for 2027. The Tadcaster-based fabrication specialist has begun an AI project through Made Smart",
+        "domains": [
+          "embodied-chip"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "Robotics & Automation News",
+        "kind": "media",
+        "title": "Grip Robotics raises $3 million to develop robotic waste sorting systems",
+        "url": "https://roboticsandautomationnews.com/2026/12/18/grip-robotics-raises-3-million-to-develop-robotic-waste-sorting-systems/108965/",
+        "summary": "Swiss start-up Grip Robotics has raised $3 million in pre-seed funding to develop robotic systems that remove plastic contamination from organic waste. The round was co-led by VitaminºC and Movens Capital, with participation from Y Combinator, vastpoint, REALR and angel investors. Grip is working wi",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "Robotics & Automation News",
+        "kind": "media",
+        "title": "GUMA Robots introduces software for autonomous industrial robot fleets",
+        "url": "https://roboticsandautomationnews.com/2026/12/18/guma-robots-introduces-software-for-autonomous-industrial-robot-fleets/108954/",
+        "summary": "GUMA Robots, a Shanghai-based supplier of robotic systems, has introduced software designed to enable quadruped and humanoid robots to carry out industrial inspection tasks using existing factory drawings and spatial maps. The company’s GUMA Robots Studio platform combines information from computer-",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "Robotics & Automation News",
+        "kind": "media",
+        "title": "World Mechanics raises $30 million to investigate how physical AI models work",
+        "url": "https://roboticsandautomationnews.com/2026/12/18/world-mechanics-raises-30-million-to-investigate-how-physical-ai-models-work/108952/",
+        "summary": "World Mechanics, a new artificial intelligence research laboratory, has raised $30 million in pre-seed funding to develop methods for understanding how AI systems reason about the physical world – an issue with implications for robotics, autonomous vehicles and surgical automation. Andreessen Horowi",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "Robohub",
+        "kind": "analysis",
+        "title": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
+        "url": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
+        "summary": "The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026! It’s always inspiring to see the creativity and rigor of the robotics community, and this year’s winners are no exception. Mike Stilman Award Foundational",
+        "domains": [
+          "market"
+        ]
+      },
+      {
+        "source": "rss",
+        "feed": "Robohub",
+        "kind": "analysis",
+        "title": "Robot Talk Episode 172 – Robots that learn like children, with Leticia Mara Berto",
+        "url": "https://robohub.org/robot-talk-episode-172-robots-that-learn-like-children-with-leticia-mara-berto/",
+        "summary": "Claire chatted to Leticia Mara Berto from the University of Manchester about self-motivation, learning and decision-making for robots. Letícia Berto is a postdoctoral researcher in the Cognitive Robotics Lab at the University of Manchester. Her research takes inspiration from child development to de",
+        "domains": [
+          "vla"
+        ]
+      }
+    ],
+    "cn_rss": [
+      {
+        "source": "cn_rss",
+        "feed": "量子位",
+        "kind": "cn_media",
+        "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+        "url": "https://www.qbitai.com/2026/12/517984.html",
+        "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "量子位",
+        "kind": "cn_media",
+        "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+        "url": "https://www.qbitai.com/2026/12/517972.html",
+        "summary": "大Bench理论是对的",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "量子位",
+        "kind": "cn_media",
+        "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+        "url": "https://www.qbitai.com/2026/12/517873.html",
+        "summary": "",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "量子位",
+        "kind": "cn_media",
+        "title": "对话陈安妮：搞破产了都要做仿生Agent",
+        "url": "https://www.qbitai.com/2026/12/517876.html",
+        "summary": "Livo要做仿生大脑。",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "量子位",
+        "kind": "cn_media",
+        "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+        "url": "https://www.qbitai.com/2026/12/517864.html",
+        "summary": "还是算力的问题",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "量子位",
+        "kind": "cn_media",
+        "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+        "url": "https://www.qbitai.com/2026/12/517852.html",
+        "summary": "还能兼容92号汽油",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "量子位",
+        "kind": "cn_media",
+        "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+        "url": "https://www.qbitai.com/2026/12/517829.html",
+        "summary": "跨本体跨任务零样本泛化",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "量子位",
+        "kind": "cn_media",
+        "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+        "url": "https://www.qbitai.com/2026/12/517821.html",
+        "summary": "24小时AI自主科研系统，完全开源",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "量子位",
+        "kind": "cn_media",
+        "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+        "url": "https://www.qbitai.com/2026/12/517805.html",
+        "summary": "国产算力生态迎来新变量",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "量子位",
+        "kind": "cn_media",
+        "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+        "url": "https://www.qbitai.com/2026/12/517786.html",
+        "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "雷锋网",
+        "kind": "cn_media",
+        "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+        "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+        "summary": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。     大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "雷锋网",
+        "kind": "cn_media",
+        "title": "地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭",
+        "url": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
+        "summary": "2026年12月18日，第二届地平线技术生态大会（Horizon Together 2026）在深圳盛大开幕。大会上，地平线创始人兼CEO余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云T9L将成为全球首款量产搭载地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统的车型，双方携手打造“中国首款整车智能体SUV”。  继2026年4月现款风云T9L搭载地平线征程6P与HSD全场景辅助驾驶方案正式上市后，此次官宣标志着双方合作从辅助驾驶进一步拓展至整车智能，地平线舱驾融合方案也正式迈入量产上车的新阶段，率先开启整车智能体时代。      舱驾同芯开启“中央计算",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "雷锋网",
+        "kind": "cn_media",
+        "title": "地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程",
+        "url": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html",
+        "summary": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。     大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "雷锋网",
+        "kind": "cn_media",
+        "title": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
+        "url": "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html",
+        "summary": "要闻提示              1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片  2.欧盟对字节TikTok罚款137亿元，TikTok指决定基于政治原因并将上诉  3.知名酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元  4.长安汽车：暂缓阿维塔10%股权转让  5.泡泡玛特旗下IP星星人成为春晚官方吉祥物  6.美国四州联合起诉中美AI巨头，DeepSeek、阿里、月之暗面、智谱被列为被告  7.中兴终端架构调整：申启纪元市场化独立运作，统筹中兴手机、努比亚、红魔三大品牌  8.传 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认    今",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "雷锋网",
+        "kind": "cn_media",
+        "title": "60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系",
+        "url": "https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html",
+        "summary": "要闻提示              1.60万保时捷报价13万无人买！网友：这些豪车买得起养不起  2.新国标充电宝卖到四百多元，涨价60元到100元！网友：充电宝成了“年抛”  3.豆包App图标更新！网友：豆包已整容  4.海底捞CEO张勇任新职，年薪1000万元  5.字节跳动CEO梁汝波：高性能算力目前几乎全给大语言模型  6.研发投入不足3亿不如猪企？宇树回应用35亿闲置募集资金“理财”  7.曝黄仁勋承认与更多女性发生关系  8.三星大动作：冻结DX部门600余名高管全员2027年年薪             今日头条                     60万保时捷报价13万",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "雷锋网",
+        "kind": "cn_media",
+        "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人",
+        "url": "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html",
+        "summary": "从高德到腾讯，一位深耕地图行业十余年的亲历者，如何用AI重绘世界地图。                                                 作者丨    李秋悦                      编辑丨  吴   彤                                                                                                                            地图行业，早已越过了创业的黄金时代。    谷歌、高德、腾讯等地图厂商用十几年乃至几十年积累的地理数",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "雷锋网",
+        "kind": "cn_media",
+        "title": "从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会",
+        "url": "https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html",
+        "summary": "12 月 18 日，2026 火山引擎 FORCE 原动力大会 GenMedia 板块在上海世博中心举行。围绕 Seedance 视频生成模型及其创作生态，即梦、LibTV 专场的品牌方、内容团队与创作者与其他客户一并到场，覆盖影视制作、广告营销、电商短视频、游戏互动、汽车、机器人、教育、短剧出海等方向，分享 AI 进入真实生产链路的实践案例。  本次大会上，Seedance 展示了高动态画面、长镜头一致性、指令遵循、参考素材理解、视频编辑与延长等能力进展。它与 Seedream、Seed Audio、Seed3D、Seed-World 共同组成 GenMedia 多模态模型矩阵，覆盖图像、声",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "雷锋网",
+        "kind": "cn_media",
+        "title": "金山世游《鹅鸭杀》入选2026年度精选移动游戏案例",
+        "url": "https://www.leiphone.com/category/industrynews/jL7CjkbSEcPxal1X.html",
+        "summary": "12月16日至20日，2026年度中国游戏产业年会在上海举行。作为本届年会的重要组成部分，2026年度游戏行业精选案例征集活动受到行业广泛关注。金山世游旗下社交推理手游《鹅鸭杀》成功入选“2026年度精选移动游戏”案例。     中国游戏产业年会由国家新闻出版署主管，中国音像与数字出版协会、上海市徐汇区人民政府主办，是国内游戏产业具有重要影响力的年度盛会。年度游戏行业精选案例征集活动面向全行业开展，通过公众投票、专家推荐、评议及复核等环节，遴选具有代表性的游戏企业及产品案例。此次入选，是对《鹅鸭杀》产品品质、市场表现及品牌建设成果的行业认可。  2026年1月7日，《鹅鸭杀》手游正式开启公测，",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "雷锋网",
+        "kind": "cn_media",
+        "title": "食品界“奥斯卡”天猫金麦奖出炉 良品铺子、美心等拿下大奖",
+        "url": "https://www.leiphone.com/category/industrynews/7nTcvssgtJAJqHyQ.html",
+        "summary": "12月17日，食品界“奥斯卡”天猫金麦奖在杭州揭晓，伊利、雀巢、可口可乐、良品铺子、康师傅、海天、人头马、八马、剑南春、美心10个品牌拿下2026年度最佳影响力大奖。      当天，淘宝天猫食品生鲜行业召开商家大会，备战2027年度天猫年货节。“年货节是食品销售最旺的季节。”淘宝天猫食品生鲜行业总经理董云鹏在会上表示，平台资源将向好品质、好服务、好价格的商品倾斜，通过数据洞察，帮助商家发现细分赛道，共同挖掘生意机会。     今年民生刚需和新鲜零食是增速显著的两大赛道。其中民生刚需品类成交增长稳健，不断走向健康化、便捷化、新场景，新鲜零食则异军突起，从线下火爆到线上。     与此同时，消费",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "雷锋网",
+        "kind": "cn_media",
+        "title": "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程",
+        "url": "https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html",
+        "summary": "12 月 18 至 19 日，第九届 GAIR 全球人工智能与机器人大会将在深圳前海华侨城 JW 万豪酒店举行。主论坛之外，大会开设五个分论坛，   “空间智能与多模态”是其中之一。   雷峰网雷峰网      2026 年，让 AI 从数字世界走进物理世界，成了不少论坛共同的开场白。落到这个专场，命题还要再具体一点：多模态攒下的理解能力，怎么接到空间表示与真机执行上，又怎么变成算得过账的交付。       这个专场的前身，是 2018 年 GAIR 大会首设的     计算机视觉专场     。此后八年里，Demetri Terzopoulos、权龙、田奇、王晓刚、林达华、孙剑、贾佳亚、梅涛",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "雷锋网",
+        "kind": "cn_media",
+        "title": "独家丨AWS 大中华区多位 L8 高管分工大调整",
+        "url": "https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html",
+        "summary": "雷峰网独家获悉，亚马逊云科技（AWS）大中华区近期进行了以下组织架构与 L8 高管调整：       在负责人任命上，Tian Feng（田锋）将兼任企业新客拓展团队负责人，持续从那些处于 AWS 云计算旅程早期阶段的大型企业中挖掘新的增长点；Ken Shen（沈涛）将兼任中小企业区域和国际业务拓展团队负责人，以规模化服务中小企业并助力客户出海。      此外，AWS 还将新组建一支专职的“中国区域”团队，由 Danffer Ni（倪殿令）出任负责人。      在团队整合方面，合作伙伴主导区域团队将并入由 Ryan Yang 领导的客户获取中心；游戏技术与服务团队将并入 Chris So ",
+        "domains": []
+      },
+      {
+        "source": "cn_rss",
+        "feed": "雷锋网",
+        "kind": "cn_media",
+        "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
+        "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+        "summary": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。                                                 作者丨   郑佳美                     编辑丨岑   峰                                                                                                                            刚刚，Anthropic 公开了一个很大胆的实验：他们",
+        "domains": []
+      }
+    ],
+    "markets": [
+      {
+        "sym": "TSLA",
+        "name": "特斯拉(Optimus)",
+        "price": 393.33,
+        "pct_5d": 8.48,
+        "currency": "USD"
+      },
+      {
+        "sym": "ISRG",
+        "name": "直觉外科(手术机器人)",
+        "price": 417.49,
+        "pct_5d": 1.74,
+        "currency": "USD"
+      },
+      {
+        "sym": "ABB",
+        "name": "ABB(工业机器人)",
+        "_error": "HTTP Error 404: Not Found"
+      },
+      {
+        "sym": "SYM",
+        "name": "Symbotic(仓储机器人)",
+        "price": 34.06,
+        "pct_5d": 10.84,
+        "currency": "USD"
+      },
+      {
+        "sym": "SERV",
+        "name": "Serve Robotics(配送)",
+        "price": 2.16,
+        "pct_5d": 3.85,
+        "currency": "USD"
+      },
+      {
+        "sym": "PATH",
+        "name": "UiPath(自动化)",
+        "price": 9.12,
+        "pct_5d": -0.87,
+        "currency": "USD"
+      },
+      {
+        "sym": "NVDA",
+        "name": "英伟达(机器人算力)",
+        "price": 141.22,
+        "pct_5d": 14.24,
+        "currency": "USD"
+      },
+      {
+        "sym": "9618.HK",
+        "name": "京东(物流机器人)",
+        "price": 103.6,
+        "pct_5d": -3.63,
+        "currency": "HKD"
+      }
+    ],
+    "cn_markets": [
+      {
+        "secid": "1.688836",
+        "name": "宇树科技",
+        "_error": "HTTP Error 502: Bad Gateway"
+      },
+      {
+        "secid": "116.09880",
+        "name": "优必选",
+        "_error": "HTTP Error 502: Bad Gateway"
+      },
+      {
+        "secid": "116.09660",
+        "name": "地平线机器人",
+        "_error": "HTTP Error 502: Bad Gateway"
+      },
+      {
+        "secid": "0.300124",
+        "name": "汇川技术",
+        "_error": "HTTP Error 502: Bad Gateway"
+      },
+      {
+        "secid": "0.002747",
+        "name": "埃斯顿",
+        "_error": "HTTP Error 502: Bad Gateway"
+      },
+      {
+        "secid": "1.688017",
+        "name": "绿的谐波",
+        "_error": "HTTP Error 502: Bad Gateway"
+      },
+      {
+        "secid": "0.002230",
+        "name": "科大讯飞",
+        "_error": "HTTP Error 502: Bad Gateway"
+      }
+    ],
+    "errors": [
+      "arxiv rss cs.RO: HTTP Error 403: Forbidden",
+      "arxiv rss cs.LG: HTTP Error 403: Forbidden",
+      "arxiv rss cs.CV: HTTP Error 403: Forbidden",
+      "rss VentureBeat AI: HTTP Error 429: Too Many Requests"
+    ],
+    "counts": {
+      "hn": 0,
+      "arxiv": 56,
+      "hf_papers": 44,
+      "rss": 52,
+      "cn_rss": 22,
+      "markets": 7,
+      "cn_markets": 0,
+      "errors": 4
+    }
+  },
+  "curated": {
+    "title_date": "2026-W51",
+    "window": "2026-12-12 ~ 2026-12-19",
+    "highlights": [
+      "擎羽 Fi-1-Preview 用 36B 视觉语言主干直接预测三维接触和夹爪动作，并称同一组权重可以跨未见本体、跨未见任务，API 已免费开放。[端到端VLA]",
+      "港大与 Kinetix 的 SMASH 让宇树 G1 只靠机载相机打乒乓球，全身强化学习策略每 20 毫秒输出一次关节指令。[控制层·RL]",
+      "Cosmos-Latent-Policy 在冻结的视频世界模型里加潜空间动作专家，控制时不再把视频生成出来。[控制层·世界模型]",
+      "量子位报道的 Persim Labs 把人类视频重建成仿真环境并在仿真里做强化学习，真机回合只用来校准仿真器。[控制层·RL]",
+      "Track Action Model 把预训练的视频扩散三维点跟踪器改成操作策略，并称可以零样本迁到真机。[控制层·扩散]"
+    ],
+    "domains": [
+      {
+        "id": "vla",
+        "emoji": "1️⃣",
+        "name": "VLA（视觉-语言-动作模型）",
+        "items": [
+          {
+            "title": "Fi-1-Preview：36B 物理视觉语言模型开放操作 API",
+            "summary": "量子位 12 月 17 日报道，擎羽科技开放 Fi-1-Preview API。这款 36B 模型在同一视觉语言主干上联合学习二维定位和三维动作，同一组权重可在未见过的机械臂与夹爪上执行已有技能，也可按自然语言完成未见任务。报道转述擎羽的独立评测：LIBERO-Pro 2.0 扰动综合得分 86.5%；合并并发请求后，单任务推理成本不到 7 分钱。[端到端VLA]",
+            "url": "https://www.qbitai.com/2026/12/517829.html",
+            "source": "cn_rss",
+            "hot": true
+          },
+          {
+            "title": "ActAlign：把视觉语言表示对齐到动作",
+            "summary": "ActAlign 把视觉语言模型的表示和动作嵌入对齐，并让动作解码器与扩散动作头共享，用来提高视觉-语言-动作模型的表现和泛化。代码已公开。[端到端VLA]",
+            "url": "https://arxiv.org/abs/2612.21677",
+            "source": "hf_papers"
+          },
+          {
+            "title": "Edge-Expert VLA：用轻量视觉专家接入多相机",
+            "summary": "EE-VLA 给额外相机视角各配一个轻量视觉专家，先产出紧凑词元再生成动作，从而减少计算，并称操作表现持平或更好。[端到端VLA]",
+            "url": "https://arxiv.org/abs/2612.15996",
+            "source": "hf_papers"
+          },
+          {
+            "title": "规划器该给动作模型看什么",
+            "summary": "这项对照研究考察视觉-语言-动作模型的上下文条件：传入策略自己看不见、也推断不出、且与动作直接相关的简短信息，并让训练时的上下文和部署时一致，可以提高任务成功率。代码已公开。[端到端VLA]",
+            "url": "https://arxiv.org/abs/2612.23105",
+            "source": "hf_papers"
+          }
+        ]
+      },
+      {
+        "id": "dexterous",
+        "emoji": "2️⃣",
+        "name": "灵巧手 / 灵巧操作",
+        "items": [
+          {
+            "title": "Touch in the Loop：视触觉世界动作模型做接触丰富操作",
+            "summary": "论文发布大规模视觉-触觉-语言-动作数据，并用在执行和预测两级都引入触觉反馈的层次化世界动作模型，称真机操作的成功率、稳健性和泛化都有提高。代码已公开。[控制层·世界模型]",
+            "url": "https://arxiv.org/abs/2612.13532",
+            "source": "hf_papers",
+            "hot": true
+          },
+          {
+            "title": "AuxGeoWAM：用几何去噪监督世界动作模型",
+            "summary": "AuxGeoWAM 增加一个几何扩散 Transformer，用真值 XYZ 点图监督策略骨干，称能提高操作成功率，而且推理时不再需要几何输入。[控制层·扩散]",
+            "url": "https://arxiv.org/abs/2612.21728",
+            "source": "hf_papers"
+          },
+          {
+            "title": "COOK-E：把人机协作的长时程厨房任务放进评测",
+            "summary": "COOK-E 追问现有具身策略能否和真人一起做长时程厨房任务。文章指出常见基准把操作、规划、沟通和时延拆开评，场景又多是无人环境、脚本搭档或简化布置。代码已公开。[规划层]",
+            "url": "https://arxiv.org/abs/2612.27404",
+            "source": "hf_papers"
+          },
+          {
+            "title": "CollaParte：搭档节奏一变，模仿策略还跟不跟得上",
+            "summary": "CollaParte 把双手示范拆成基准，两条手臂不再共用一个策略，用来检验从示范学到的策略能否跟上节奏与示范不同的人或另一台机器人。代码已公开。[控制层·BC]",
+            "url": "https://arxiv.org/abs/2612.17541",
+            "source": "hf_papers"
+          }
+        ]
+      },
+      {
+        "id": "sim2real",
+        "emoji": "3️⃣",
+        "name": "sim2real / 仿真到真实",
+        "items": [
+          {
+            "title": "Track Action Model：把三维点跟踪器当成操作策略",
+            "summary": "一个预训练的视频扩散三维点跟踪器被改成操作策略，同时预测稠密三维场景运动和机器人动作，并称可以零样本迁到真机，再用少量示范适配。代码已公开。[控制层·扩散]",
+            "url": "https://arxiv.org/abs/2612.22942",
+            "source": "hf_papers",
+            "hot": true
+          },
+          {
+            "title": "Persim Labs：人类视频进仿真，真机数据只做校准",
+            "summary": "量子位 12 月 18 日报道，Persim Labs 结束隐身。其 Human2Sim 把人类视频重建成可训练仿真，策略先模仿，再在大量并行仿真里做强化学习；真机每次尝试只用来校准仿真器，不直接训练策略。报道中的演示包括灵巧手按真实速度弹《致爱丽丝》，并写明首个模型与数据集尚未发布。[控制层·RL]",
+            "url": "https://www.qbitai.com/2026/12/517873.html",
+            "source": "cn_rss",
+            "hot": true
+          },
+          {
+            "title": "Metamorphysics：面向 real2sim2real 的 GPU 物理引擎",
+            "summary": "Metamorphysics 把 Bullet 4 和 Tiny Differentiable Simulator 的关节动力学合在一个 GPU 引擎里，支持解析求解器和神经网络求解器，用于真实到仿真建模、仿真中的策略训练和再迁回真机。摘要写明，校准后的数字孪生与真机并行，并在线跟踪机器人和物体。[控制层·RL]",
+            "url": "http://arxiv.org/abs/2612.29337v1",
+            "source": "arxiv"
+          },
+          {
+            "title": "AGX Cave：把工程机械的物理仿真接进学习环境",
+            "summary": "AGX Cave 面向自主工程机械和移动机器人，把包含接触和材料变形的物理仿真接到可配置的机器人学习环境。代码已公开。[控制层·RL]",
+            "url": "https://arxiv.org/abs/2612.15111",
+            "source": "hf_papers"
+          }
+        ]
+      },
+      {
+        "id": "embodied-model",
+        "emoji": "4️⃣",
+        "name": "具身模型（感知/规划/控制）",
+        "items": [
+          {
+            "title": "SMASH：只靠机载相机的人形乒乓球",
+            "summary": "IEEE Spectrum 12 月 16 日报道，香港大学与 Kinetix 的 SMASH 用宇树 G1，只靠机载立体相机完成乒乓球，不再把机器人放进外部动捕房间。项目负责人称感知到动作的端到端时延低于 20 毫秒，全身强化学习策略每 20 毫秒输出一次关节指令；论文已被 IEEE Transactions on Robotics 接收。[控制层·RL]",
+            "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+            "source": "rss",
+            "hot": true
+          },
+          {
+            "title": "Lento 1.0：把通用机器人使用智能体拉到实时",
+            "summary": "建在大型专有视觉语言模型上的机器人使用智能体比专用视觉运动策略更通用，但远程接口、冗长思维链和不断变长的视觉历史让它难以实时控制；更小的开源模型更快，操作却明显落后。Lento 1.0 用最小完备接口，目标是把这类通用智能体做成实时系统。[规划层]",
+            "url": "https://arxiv.org/abs/2612.18627",
+            "source": "hf_papers"
+          },
+          {
+            "title": "Cosmos-Latent-Policy：在冻结视频世界模型的潜空间里出动作",
+            "summary": "Cosmos-Latent-Policy 在冻结的视频世界模型里加入轻量潜空间网关和动作专家，不必生成视频就能做机器人控制，并称仿真和真机表现都强。[控制层·世界模型]",
+            "url": "https://arxiv.org/abs/2612.23913",
+            "source": "hf_papers",
+            "hot": true
+          },
+          {
+            "title": "DirectAct：动作专家直接预测动作块",
+            "summary": "世界动作模型和视觉-语言-动作模型里的流匹配动作专家，通常要迭代去噪才得到动作块。DirectAct 保留条件骨干和动作专家的结构，改成确定性的直接预测，用来减少计算。代码已公开。[控制层·BC]",
+            "url": "https://arxiv.org/abs/2612.29037",
+            "source": "hf_papers"
+          },
+          {
+            "title": "Echo-RoboWorld：用动作条件视频世界模型生产机器人数据",
+            "summary": "这项工作把动作条件的视频世界模型做成机器人数据平台，生成带指定动作和出处、并且经过审核的片段，称视频质量和动作跟随都有提高，可用于预训练和任务微调。代码已公开。[控制层·世界模型]",
+            "url": "https://arxiv.org/abs/2612.18985",
+            "source": "hf_papers"
+          },
+          {
+            "title": "SwiftWAM：从零训练可实时闭环的潜空间世界动作模型",
+            "summary": "文章认为近期世界动作模型依赖数十亿参数的预训练视频或视觉语言骨干，在消费级 GPU 上难以做高频闭环。SwiftWAM 改为从零训练滚动的多时距潜空间世界动作模型，面向实时操作。[控制层·世界模型]",
+            "url": "http://arxiv.org/abs/2612.29342v1",
+            "source": "arxiv"
+          },
+          {
+            "title": "SuperArt：用一致的超二次曲面拆关节物体",
+            "summary": "SuperArt 从多状态点云里同时恢复一套共享的超二次曲面分解和对应的关节运动，靠状态内与跨状态交替的注意力提高重建一致性和关节估计，用于机器人操作和可再关节化的物体生成。[感知层]",
+            "url": "https://arxiv.org/abs/2612.10413",
+            "source": "hf_papers"
+          }
+        ]
+      },
+      {
+        "id": "embodied-chip",
+        "emoji": "5️⃣",
+        "name": "具身智能芯片",
+        "items": [
+          {
+            "title": "Ascentiz 开放外骨骼机载计算机 B-core Pi 1",
+            "summary": "Robotics & Automation News 12 月 18 日报道，Ascentiz 用机载计算机 B-core Pi 1 把外骨骼平台开放给第三方。开发者可以用 Python 或 C++ 在 BodyOS 上写应用、记录动作，并在内置安全限制内请求助力或电机控制。公司技术说明称，运动传感数据为 100 赫兹，控制回路为 1 千赫兹。[市场/产业]",
+            "url": "https://roboticsandautomationnews.com/2026/12/18/ascentiz-opens-its-exoskeleton-platform-to-third-party-developers/108982/",
+            "source": "rss"
+          }
+        ]
+      },
+      {
+        "id": "manufacturing",
+        "emoji": "6️⃣",
+        "name": "制造 / 产线",
+        "items": [
+          {
+            "title": "GUMA：用工厂图纸和激光雷达地图调度巡检机器人",
+            "summary": "Robotics & Automation News 12 月 18 日报道，上海 GUMA Robots 的 GUMA Robots Studio 把 CAD 图纸和机器人激光雷达地图合在一起，让宇树四足在已有厂区里规划巡检路线并协调多机，而不必每次遥控。公司说明公开可视化改过现场信息，不能当作具体商业部署的独立证实。[规划层]",
+            "url": "https://roboticsandautomationnews.com/2026/12/18/guma-robots-introduces-software-for-autonomous-industrial-robot-fleets/108954/",
+            "source": "rss"
+          }
+        ]
+      },
+      {
+        "id": "market",
+        "emoji": "7️⃣",
+        "name": "市场 / 产业",
+        "items": [
+          {
+            "title": "Beta Infinity 将在 CES 展示家用机器人 Doomi",
+            "summary": "Robotics & Automation News 12 月 18 日报道，北京 Beta Infinity 计划在 2027 年 1 月的 CES 展示身高 1.2 米、44 个自由度的轮腿家用机器人 Doomi，以及数据采集工具 EGO 和 UMI。公司称单一模型能在非结构化环境里自主运行超过 10 分钟；这是展前预告。[市场/产业]",
+            "url": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980/",
+            "source": "rss"
+          }
+        ]
+      }
+    ],
+    "industry": {
+      "stocks": [
+        {
+          "name": "特斯拉(Optimus)",
+          "sym": "TSLA",
+          "price": 393.33,
+          "pct": 8.48,
+          "currency": "USD",
+          "note": ""
+        },
+        {
+          "name": "直觉外科(手术机器人)",
+          "sym": "ISRG",
+          "price": 417.49,
+          "pct": 1.74,
+          "currency": "USD",
+          "note": ""
+        },
+        {
+          "name": "Symbotic(仓储机器人)",
+          "sym": "SYM",
+          "price": 34.06,
+          "pct": 10.84,
+          "currency": "USD",
+          "note": ""
+        },
+        {
+          "name": "Serve Robotics(配送)",
+          "sym": "SERV",
+          "price": 2.16,
+          "pct": 3.85,
+          "currency": "USD",
+          "note": ""
+        },
+        {
+          "name": "英伟达(机器人算力)",
+          "sym": "NVDA",
+          "price": 141.22,
+          "pct": 14.24,
+          "currency": "USD",
+          "note": ""
+        },
+        {
+          "name": "京东(物流机器人)",
+          "sym": "9618.HK",
+          "price": 103.6,
+          "pct": -3.63,
+          "currency": "HKD",
+          "note": ""
+        }
+      ],
+      "cn_stocks": [],
+      "funding": [
+        {
+          "title": "Grip Robotics 获得 300 万美元预种子轮，做有机垃圾除塑",
+          "summary": "Robotics & Automation News 12 月 18 日报道，瑞士 Grip Robotics 完成 300 万美元预种子融资，由 VitaminºC 与 Movens Capital 联合领投，Y Combinator、vastpoint 和 REALR 等跟投，用于开发从有机垃圾中去除塑料污染的机器人系统。",
+          "url": "https://roboticsandautomationnews.com/2026/12/18/grip-robotics-raises-3-million-to-develop-robotic-waste-sorting-systems/108965/",
+          "amount": "$3M",
+          "region": "瑞士"
+        },
+        {
+          "title": "World Mechanics 获得 3000 万美元预种子轮，研究物理 AI 如何推理",
+          "summary": "Robotics & Automation News 12 月 18 日报道，新实验室 World Mechanics 完成 3000 万美元预种子融资，由 Andreessen Horowitz 领投，Radical Ventures、Laude Ventures、Toyota Ventures 和 Samsung Next 参投。实验室 12 月 9 日由 Sonia Joseph、Constantin Venhoff 和 Ananya Kachru 创立，方向是检查模型是否把物理关系用对，应用指向机器人、自动驾驶和手术自动化。",
+          "url": "https://roboticsandautomationnews.com/2026/12/18/world-mechanics-raises-30-million-to-investigate-how-physical-ai-models-work/108952/",
+          "amount": "$30M"
+        }
+      ]
+    }
+  },
+  "meta": {}
+}
