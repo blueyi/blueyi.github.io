@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:05:55.918931+00:00",
+ "generated_at": "2026-12-26T12:07:10.394885+00:00",
  "entries": [
   {
    "type": "daily",
@@ -65461,6 +65461,259 @@
    "summary": "Robotics & Automation News 12 月 18 日报道，新实验室 World Mechanics 完成 3000 万美元预种子融资，由 Andreessen Horowitz 领投，Radical Ventures、Laude Ventures、Toyota Ventures 和 Samsung Next 参投。实验室 12 月 9 日由 Sonia Joseph、Constantin Venhoff 和 Ananya Kachru 创立，方向是检查模型是否把物理关系用对，应用指向机器人、自动驾驶和手术自动化。",
    "url": "https://roboticsandautomationnews.com/2026/12/18/world-mechanics-raises-30-million-to-investigate-how-physical-ai-models-work/108952/",
    "page": "/feeds/embodied-ai/weeks/2026-W51.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "1️⃣ VLA（视觉-语言-动作模型）",
+   "title": "对照实验：世界动作模型在多数任务上超过 VLA",
+   "summary": "论文指出，以往比较视觉-语言-动作模型和世界动作模型时，常把预训练骨干、动作专家和训练数据的差异混在一起。这项对照实验选用规模相近的 Qwen3-VL-8B，以及带冻结 5.7B UMT5-XXL 文本编码器的 Wan2.2-TI2V-5B，并为每个骨干配上独立训练的 638M 模块。[端到端VLA]",
+   "url": "http://arxiv.org/abs/2612.41454v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "1️⃣ VLA（视觉-语言-动作模型）",
+   "title": "MF-OPD：面向多任务流匹配 VLA 的在策略蒸馏",
+   "summary": "文章认为，视觉-语言-动作模型经过大规模预训练、监督微调和强化学习后进展很快，流匹配策略尤其明显；但现有后训练多半优化单个操作任务，难以扩到多任务。作者把在策略蒸馏作为多任务流匹配 VLA 的后训练方向。[端到端VLA]",
+   "url": "http://arxiv.org/abs/2612.41128v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "ProDigi：用智能体策略做双臂灵巧操作",
+   "summary": "已有工作表明，基于大语言模型的智能体可以当机器人策略，按视觉反馈规划并修正动作，但这些结果多用平行夹爪。ProDigi 把这一思路扩到需要同时协调手臂、手和躯干多关节的灵巧操作。[规划层]",
+   "url": "http://arxiv.org/abs/2612.41434v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "Touch-AoE：从第一视角视频联合建模触觉与几何",
+   "summary": "FeelFormer 从第一视角 RGB 视频同时预测手部姿态、表面交互、接触和触觉响应，并称精度提高、也能泛化到新物体。代码已公开。[感知层]",
+   "url": "https://arxiv.org/abs/2612.37032",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "YanLing：用接触关系把语言和人体示范变成全身技能",
+   "summary": "YanLing 把语言请求和人体示范转成全身人形技能，用机器人与运动表面之间的接触来表示交互。这些接触指导灵巧重定向，让一条示范覆盖多种接近方式和布局，并给物体条件控制提供目标。摘要写明，在 GRAB 的 47 类物体上完成比例为 84.5%。[控制层·BC]",
+   "url": "http://arxiv.org/abs/2612.41243v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "2️⃣ 灵巧手 / 灵巧操作",
+   "title": "COLD：用大模型和人工反馈修正开环灵巧轨迹",
+   "summary": "仿真里用强化学习学到的灵巧轨迹，到真机上常因细小的接触和对齐误差失败；这些误差容易看见，却很难改写成高维关节轨迹。COLD 在不重训策略的前提下，用大语言模型和人工反馈迭代修正这类轨迹。[控制层·RL]",
+   "url": "http://arxiv.org/abs/2612.41132v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "CoSiT：真实到仿真再回到真实的操作迁移",
+   "summary": "CoSiT 用视觉语言智能体和自回归视频扩散渲染器生成逼真的仿真经历，并称能减少动作段数和有效执行时间，从而改进真机策略执行。代码已公开。[控制层·扩散]",
+   "url": "https://arxiv.org/abs/2612.34071",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "RUA-R1：在异构仿真器上扩展机器人使用智能体的强化学习",
+   "summary": "视觉语言模型可以通过在线强化学习学会操作，而不必依赖昂贵的教师示范。文章指出，只在单一仿真器里扩任务仍共享同一套物理模型；跨仿真器训练会引入外观、动力学和本体差异，使探索和训练更复杂。[控制层·RL]",
+   "url": "http://arxiv.org/abs/2612.41437v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "AWKN-Mark：用人形全身移动操作的阶段级基准做真实到仿真核对",
+   "summary": "人形机器人在长时程任务里必须同时协调行走、平衡和物体操作。AWKN-Mark 被介绍为面向全身移动操作的诊断仿真基准，目标是露出整任务成功率掩盖的表现差异，并反映策略在真机上的相对表现。[控制层·RL]",
+   "url": "http://arxiv.org/abs/2612.41209v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "3️⃣ sim2real / 仿真到真实",
+   "title": "LLScenes：从真实扫描生成可编辑三维场景数据集",
+   "summary": "LLScenes 从真实环境图像重建可编辑三维场景，模型能复现拍摄视角，并可作为物理仿真的起点。首发包含 DL3DV 的 1000 个室外场景和 ScanNet++ 的 1000 个室内场景；每个场景由编程智能体根据多视角估计布局并写出构建代码。代码已公开。[感知层]",
+   "url": "https://arxiv.org/abs/2612.34577",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "SIMON：用人形机器人做可自我改进的动作合成",
+   "summary": "SIMON 借助编程智能体的推理、工具使用和持续学习，研究人形机器人的智能体式学习。文章给出三点：高自由度全身动作可以由可编辑代码产生；对照运动学参考和物理执行能发现运动学与动力学不一致；还可以做只靠语言的递归自我改进。[规划层]",
+   "url": "https://arxiv.org/abs/2612.35514",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "WorldRUA：带内置世界模型的零样本机器人使用智能体",
+   "summary": "WorldRUA 让语言模型智能体操作机器人，过程中生长一个持续的、注视式世界模型，用来预演动作并确认安全步骤，并称仿真和真实任务上的成功率和效率都有提高。代码已公开。[控制层·世界模型]",
+   "url": "https://arxiv.org/abs/2612.38306",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "AstraBrain-Agent：面向持续人机交互和值守角色的实时智能体机器人",
+   "summary": "现有智能体机器人系统多针对单回合、以物体为中心、目标固定的操作，并允许在思考时暂停执行。AstraBrain-Agent 面向在与人共享的开放空间里主动值守的机器人，要求系统持续运行。[规划层]",
+   "url": "https://arxiv.org/abs/2612.30173",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "空间智能手册：从具身感知到可交互世界模型",
+   "summary": "这份手册把空间智能定义为让智能体在复杂环境中感知、表示、推理并行动，覆盖具身感知、多模态理解和可交互世界建模。配套代码仓已公开。[感知层]",
+   "url": "https://arxiv.org/abs/2612.31362",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "Motion World Models：同时预测画面、像素运动和相对深度",
+   "summary": "Motion World Models 做语言条件的机器人控制，在只用 RGB 视觉条件的情况下，联合预测未来 RGB 帧、稠密像素运动和相对深度。方法把预训练的图文到视频扩散模型改成 Motion Dreamer，再根据当前观察和语言指令生成视频。[控制层·世界模型]",
+   "url": "http://arxiv.org/abs/2612.41448v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "Seasoned Place：评测长期驻留机器人的空间理解",
+   "summary": "长期在同一场所工作的机器人，应当逐渐熟悉用户活动如何改变物体摆放。Seasoned Place 提供真实世界基准，覆盖两个房间、180 个按时间排序的会话和 362 个物体实例，并提供 RGB-D、激光雷达等观测。[感知层]",
+   "url": "http://arxiv.org/abs/2612.41439v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "4️⃣ 具身模型（感知/规划/控制）",
+   "title": "Native-RUA：让机器人使用智能体超出短时程动作策略",
+   "summary": "文章指出，视觉-语言-动作模型和世界动作模型学习的是短时程动作；机器人使用智能体则把预训练视觉语言模型扩到多轮控制，但常常把感知和抓取交给外部模块，或只给出步级动作。[规划层]",
+   "url": "https://arxiv.org/abs/2612.28879",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "6️⃣ 制造 / 产线",
+   "title": "日本智库走访深圳：人形机器人配套可在一小时车程内配齐",
+   "summary": "cnBeta 12 月 26 日报道，日本智库 SOMPO Institute Plus 于 25 日发布全球人形机器人产业研究报告。高级研究员秦野贯今年 5 月实地走访深圳约 10 家机器人相关企业后认为，整机制造、零部件供应、AI 训练数据采集到销售和部署服务，各环节企业相距不超过一小时车程，有时当天就能拿到样品。[规划层]",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592712.htm",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "6️⃣ 制造 / 产线",
+   "title": "短批次产线上的一次示范接触丰富操作重定向",
+   "summary": "文章把示范技能迁到新场景的毫米级精度问题，对应短批次产线上夹具几天一换、又没有数据预算重训策略的情况。方法只消耗一条示范，并且不训练新策略。[控制层·BC]",
+   "url": "http://arxiv.org/abs/2612.41192v1",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "7️⃣ 市场 / 产业",
+   "title": "IEEE Spectrum：人形机器人开始从双腿退回轮式方案",
+   "summary": "IEEE Spectrum 讨论完全人形的承诺：复现人体形态，以便进入人类现有岗位。文章写明，尽管有高调演示，人形机器人尚未在任何大规模场景部署。[控制层·RL]",
+   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "7️⃣ 市场 / 产业",
+   "title": "消息称三星人形机器人将在 CES 2027 表演舞蹈",
+   "summary": "IT之家 12 月 26 日转述韩媒报道，三星电子计划在 2027 年 1 月的 CES 展示自主研发的人形机器人，并准备多台机器人随韩国偶像团体音乐同步跳舞；编舞相关训练仍待官方确认。这是展前消息，不是已完成的产品发布。[控制层·BC]",
+   "url": "https://www.ithome.com/1/047/960.htm",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "7️⃣ 市场 / 产业",
+   "title": "NODAL：把无标记动作捕捉带进工作场所，用于机器人训练",
+   "summary": "Robotics & Automation News 12 月 23 日访谈指出，训练人形机器人做实际工作，除了识别物体和理解口语，还需要人们在真实工作环境中身体和手部如何运动的数据。NODAL 创始人讨论把无标记动作捕捉用于这类机器人训练数据采集。[感知层]",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/interview-nodal-founder-on-bringing-markerless-motion-capture-into-the-workplace-for-robot-training/109346/",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
+  },
+  {
+   "type": "weekly",
+   "channel": "embodied-ai",
+   "date": "",
+   "week": "2026-W52",
+   "category": "📈 产业动态 · 融资",
+   "title": "Quantum Systems 完成 D 轮延期融资首次交割，估值达到 110 亿美元",
+   "summary": "Robotics & Automation News 报道，德国无人系统公司 Quantum Systems 在 D 轮延期融资首次交割后估值达到 110 亿美元。公司 12 月 22 日宣布该协议，并称延期融资同时吸引了新投资方和现有股东。报道未给出本轮确切融资金额。",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/quantum-systems-reaches-11-billion-valuation-in-series-d-extension/109338/",
+   "page": "/feeds/embodied-ai/weeks/2026-W52.html"
   }
  ]
 }

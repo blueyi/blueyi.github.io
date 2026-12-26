@@ -51,6 +51,14 @@
       <p class="chan-desc">Embodied AI progress — VLA / dexterous manipulation / sim2real / embodied models / chips / manufacturing / market</p>
       <div class="chan-schedule">Updated every Sat 20:00 HKT</div>
       <div class="chan-highlights">
+      <div class="wk-block" data-href="embodied-ai/weeks/2026-W52.html" role="link" tabindex="0" aria-label="2026-W52 周报详情">
+        <a class="wk-badge" href="embodied-ai/weeks/2026-W52.html">2026-W52 · 12-21 ~ 12-27 →</a>
+        <ol>
+          <li>对照实验把视觉-语言-动作模型和世界动作模型放在规模相近的骨干上比较，避免把预训练骨干、动作专家和训练数据的差异混在一起。[端到端VLA]</li>
+          <li>SIMON 用可编辑代码生成人形全身动作，再对照运动学参考和物理执行之间的偏差，做语言驱动的递归自我改进。[规划层]</li>
+          <li>CoSiT 用视觉语言智能体和自回归视频扩散渲染器生成逼真仿真经历，用来改进真机策略执行。[控制层·扩散]</li>
+        </ol>
+      </div>
       <div class="wk-block" data-href="embodied-ai/weeks/2026-W51.html" role="link" tabindex="0" aria-label="2026-W51 周报详情">
         <a class="wk-badge" href="embodied-ai/weeks/2026-W51.html">2026-W51 · 12-14 ~ 12-20 →</a>
         <ol>
@@ -65,14 +73,6 @@
           <li>Seoul Drive Model 把城市级交通仿真和视频生成接在一起，把真实街道做成可编程的驾驶世界，用来对真实城市做 what-if；代码已公开。[控制层·世界模型]</li>
           <li>Kairos 3.2 在 20 万小时第一人称数据上预训练世界-动作基础模型，用层次指令、潜动作和嵌套混合 Transformer 提高跨本体物理任务的可操控性；代码已公开。[控制层·世界模型]</li>
           <li>MiDiVLA 从无标注互联网视频里学习多尺度解耦的潜动作，把它们当作伪标签预训练视觉-语言-动作模型，再用有限的机器人数据做操作适配；代码已公开。[端到端VLA]</li>
-        </ol>
-      </div>
-      <div class="wk-block" data-href="embodied-ai/weeks/2026-W49.html" role="link" tabindex="0" aria-label="2026-W49 周报详情">
-        <a class="wk-badge" href="embodied-ai/weeks/2026-W49.html">2026-W49 · 11-30 ~ 12-06 →</a>
-        <ol>
-          <li>EmbodiVerse 把物理智能评测从少数机器人平台扩到开放世界本体：论文给出 1000 个任务、143 种本体，场景来自真实世界，并公开了代码。[规划层]</li>
-          <li>EponaX 讨论如何把世界-动作模型部署到真实车辆上。车端要在算力预算内处理多相机和长时程动态，规划器还要随着轨迹假设的变化取回对应证据；代码已公开。[控制层·世界模型]</li>
-          <li>Neso 发布开源的 4B 与 27B 机器人使用模型，直接根据任务指令、视觉观测和机器人状态给出末端执行器指令；27B 只靠仿真交互训练，不用专家示范，也不接外部动作策略。[端到端VLA]</li>
         </ol>
       </div>
       </div>
