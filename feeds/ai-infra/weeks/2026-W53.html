@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Infra Weekly · 2026-W53 · 12-28 ~ 01-03</title>
+<link rel="stylesheet" href="../../assets/feeds.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="/"><svg class="home-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>Home</a> / <a href="../../index.html">Feeds</a> / <a href="../index.html">AI Infra Weekly</a> / 2026-W53</div>
+  <header class="site">
+    <h1>AI Infra Weekly · 2026-W53 · 12-28 ~ 01-03</h1>
+    <div class="sub">AI Infra Weekly weekly digest</div>
+  </header>
+  <div class="meta-bar">
+    <span>Window: <b>2026-12-26 ~ 2027-01-02</b></span>
+    <span>Sources: <b>HN / arXiv / industry media / official / funding / markets</b></span>
+    <span>Issue: <b>2026-W53</b></span>
+  </div>
+  <div class="highlights">
+    <h2>🌟 本周亮点</h2>
+    <ol>
+      <li>SK 海力士称已完成 HBM4E 开发，并开始量产 8-high、32GB 的 HBM4E 堆栈；同一周监管文件显示，该公司计划在两年内向 ASML 采购约 69.54 亿美元先进设备。</li>
+      <li>Epoch AI 的估算被 Tom&#x27;s Hardware 写成：2026 年中谷歌 TPU 已占 AI 算力两成半以上，英伟达仍超过 62%。中外媒体都在写谷歌芯片追赶英伟达。</li>
+      <li>电力和机房继续绑在一起：Xcel Energy 签下 20 年、4.4GW 的超大规模数据中心供电协议，报道写还需 80 亿美元追加资本开支；FCC 批准 Starcloud 把 8.8 万颗 AI 数据中心卫星送入轨道。</li>
+      <li>模型与客户端安全出事：Anthropic 承认两年多把 Claude 聊天标题和位置数据发给第三方 Sift；新智元转述谷歌承认 Gemini 4 Carbon 与 Hydrogen 的代码副本被拷走；ChatGPT Desktop 的漏洞把部分用户代码发到了 OpenAI 服务器。</li>
+      <li>推理侧继续拆注意力和专家、压精度：Tangra 给 Attention-FFN 分离的 MoE 做双向激活压缩；另一篇论文在统一内存的 Blackwell 工作站集群上，按请求调节 MXFP4 专家的比特平面精度。</li>
+    </ol>
+  </div>
+  <section class="domain" id="chips">
+    <h2>1️⃣ AI 芯片</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/" target="_blank" rel="noopener">SK 海力士开始量产 8-high HBM4E</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">ServeTheHome 转述 SK 海力士的说法：HBM4E 开发已经完成，8-high、32GB 的堆栈进入量产。这对下一代加速卡的显存供给是直接的产能信号。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute" target="_blank" rel="noopener">Epoch AI：2026 年中谷歌 TPU 已占 AI 算力两成半以上</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">Tom&#x27;s Hardware 引用 Epoch AI 的市场份额估算：2026 年年中，谷歌 TPU 占到 AI 算力容量的四分之一以上，英伟达略降但仍超过 62%。新智元同一周也在写谷歌芯片追赶英伟达，这里只留数字更具体的一条。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/" target="_blank" rel="noopener">SK 海力士拟向 ASML 采购约 69.54 亿美元设备</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">SiliconANGLE 根据监管文件写道，SK 海力士计划在未来两年向 ASML 采购约 69.54 亿美元先进芯片制造设备，用来扩充产能。金额按报道中的 6.954 billion 美元计。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://www.cnbeta.com.tw/articles/tech/1593728.htm" target="_blank" rel="noopener">SpaceX 称 Grok 5 用 22 万块英伟达 GPU 训练 11 天</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">cnBeta 转述 SpaceX 人工智能部门的测试数据：Grok 5 用 22 万块英伟达 GPU 训练 11 天，并称在星舰导航问题上超过其他前沿模型。火箭导航指标只给了 Grok 5 Beta 与 Grok 4.7 的对比。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://aiera.com.cn/2026/12/31/other/admin/130475/%e5%9b%bd%e4%ba%a7%e7%ba%af%e8%a1%80gpu%e7%a1%ac%e6%a0%b8%e7%aa%81%e5%9b%b4%ef%bc%8196gb%e5%85%89%e8%bf%bd%e7%a5%9e%e5%8d%a1%e8%b7%91%e5%8d%83%e4%ba%bfai%ef%bc%8c%e6%8e%a8%e7%90%86%e7%8b%82%e9%a3%997/" target="_blank" rel="noopener">新智元报道国产 96GB GPU 跑千亿模型推理</a></div>
+      <div class="it-sum">新智元写，一款国产 GPU 配 96GB 显存，面向光追和千亿参数模型推理，并称推理速度提升 7 倍。报道把背景放在高端芯片禁售和 HBM 断供上；具体型号和测试条件在摘要里没有展开。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="compilers">
+    <h2>2️⃣ AI 编译器与框架</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="https://arxiv.org/abs/2612.41334" target="_blank" rel="noopener">NumericBridge：对齐现有 GPU 与 NPU 软件栈的数值差异</a></div>
+      <div class="it-sum">论文写，同一套大模型在现有 GPU 和 NPU 栈之间迁移时，预测和参数更新都可能变。NumericBridge 做成开源工具，用来复现、诊断并缩小这类跨栈数值差。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.44516v1" target="_blank" rel="noopener">用编译器把大气海洋模式迁到云上 AI 加速器</a></div>
+      <div class="it-sum">高分辨率气候模式仍难在云上 AI 系统里跑：这些机器面向粗粒度张量运算，和地球流体方程的逐步计算并不匹配。论文主张用编译器技术改写这类科学负载，让它们能吃到当前算力投资的主体。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.46677v1" target="_blank" rel="noopener">GCC 与 LLVM 优化 bug 的失败模式和可复现性</a></div>
+      <div class="it-sum">编译器优化一旦出错，会造成错编译、崩溃或其他错误行为。这篇实证研究把 GCC 和 LLVM 上分散的优化 bug 证据收拢，看失败如何出现、又有多容易复现。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="https://arxiv.org/abs/2612.45090" target="_blank" rel="noopener">WeTrain：把代理可介入的训练控制面和异构执行引擎拆开</a></div>
+      <div class="it-sum">分布式训练框架允许外部代理改优化器更新的时机并不一样。WeTrain 把代理提议、策略校验和执行分开，用统一适配约定暴露可观察状态和允许的干预，训练循环、优化器和检查点仍留在原框架里。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="inference-dc">
+    <h2>3️⃣ AI 推理优化（数据中心）</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.50965v1" target="_blank" rel="noopener">Tangra：给注意力与 FFN 分离的 MoE 服务做双向激活压缩</a></div>
+      <div class="it-sum">Attention-FFN 分离把 MoE 的注意力和前馈放到不同 GPU 池，每一层激活都要过网。论文指出现有方案多半只压前向、或固定一种精度；Tangra 做自适应的双向激活压缩。摘要后文被截断。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.50342v1" target="_blank" rel="noopener">MXFP4-BP211：在统一内存 Blackwell 集群上按请求调节专家精度</a></div>
+      <div class="it-sum">在统一内存工作站集群上服务万亿参数 MoE，会撞上带宽和精度的墙。论文以 Kimi-K3.1-Pro 为例：2.78T 总参数、104B 激活，原生 MXFP4 专家占 1.35 TiB，过半路由专家在主机内存并经 NVLink-C2C 搬运。作者提出按比特平面分解、按请求缩放精度。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.50314v1" target="_blank" rel="noopener">Fenjue 与 Sharinga：在原版 SGLang 上同时压单流延迟和并发</a></div>
+      <div class="it-sum">交互式推理和代理工具链让单流解码延迟和集群吞吐一样关键。论文在未改动的上游 SGLang 上，为稀疏 MoE 的 DeepSeek-V4.1-Flash 做双环、可验证的服务改进，覆盖两个冻结检查点。摘要后文被截断。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="https://arxiv.org/abs/2612.46239" target="_blank" rel="noopener">Cast：按代理共置，提高多智能体服务的前缀 KV 命中</a></div>
+      <div class="it-sum">多智能体系统会反复调用固定角色，上下文不断变长，前缀 KV 本可复用。论文写，这些机会能不能变成缓存命中，取决于哪些代理被放到同一服务实例；在 MoE 模型上，同样的分组还会影响专家流量。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="https://arxiv.org/abs/2612.45079" target="_blank" rel="noopener">LEND：超长上下文投机解码只需一个读者</a></div>
+      <div class="it-sum">LEND 让在短上下文上训练的并行草稿模型处理最长 100 万 token：冻结目标模型的注意力头，从目标 KV 缓存借用远端上下文，从而提高投机解码速度和接受率。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="datacenter">
+    <h2>4️⃣ 数据中心与基础设施</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/" target="_blank" rel="noopener">Xcel Energy 签下 20 年、4.4GW 超大规模数据中心供电协议</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">Data Center Dynamics 报道，Xcel Energy 达成 20 年、4.4GW 的超大规模数据中心能源协议，并写明需要 80 亿美元追加资本开支。电力合同的年限和容量，直接决定机房能不能按计划上电。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/" target="_blank" rel="noopener">FCC 批准 Starcloud 部署 8.8 万颗 AI 数据中心卫星</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">SiliconANGLE 报道，美国联邦通信委员会批准 Starcloud 向近地轨道发射 8.8 万颗卫星，用于轨道上的 AI 数据中心。该公司把目标写成与 SpaceX 争夺这一新业务。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids" target="_blank" rel="noopener">The Verge：2026 年数据中心把电网推到台前</a></div>
+      <div class="it-sum">The Verge 的年度回顾写，年初 Meta 在路易斯安那的新 AI 数据中心，年用电量预计达到新奥尔良市的三倍；当地电力公司 Entergy 曾计划为这项 270 亿美元的项目新建三座燃气电厂。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/" target="_blank" rel="noopener">Google DeepMind 发布两个缓解电网拥堵的机器学习模型</a></div>
+      <div class="it-sum">Data Center Dynamics 报道，Google DeepMind 推出两个机器学习模型，帮助电网运营商缓解电力拥堵。报道同时写明，这些模型尚未进入真实电网调度。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.49615v1" target="_blank" rel="noopener">IAU：把 NVMe 队列处理做进 CPU 的缓存一致域</a></div>
+      <div class="it-sum">数据密集的 AI 负载越来越多地打到 NVMe SSD 上，但每次 I/O 的队列处理可能先耗尽 CPU 周期。论文提出 IAU，把 NVMe 队列执行集成进 CPU 的缓存一致域，让下一代高 IOPS 固态盘更接近吞吐上限。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="safety">
+    <h2>5️⃣ AI 安全与治理</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" target="_blank" rel="noopener">Anthropic 承认误把 Claude 聊天标题和位置数据发给 Sift</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">The Verge 报道，Anthropic 称两年来“无意中”把 Claude 聊天标题和位置数据发给第三方反欺诈平台 Sift。公司周五更新写道，Sift 并不需要这些数据，自己也不该发出去。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://aiera.com.cn/2026/12/31/other/admin/130539/%e7%aa%81%e5%8f%91%ef%bc%8c%e8%b0%b7%e6%ad%8c%e6%89%bf%e8%ae%a4%e4%b8%a4%e6%ac%begemini%e6%9c%80%e5%bc%ba%e6%a8%a1%e5%9e%8b%e4%bb%a3%e7%a0%81%e8%a2%ab%e7%9b%97%ef%bc%81ai%e6%a0%bc%e5%b1%80%e6%81%90/" target="_blank" rel="noopener">谷歌承认两款 Gemini 4 模型代码副本被盗</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">新智元转述谷歌公告：Gemini 4 Carbon 和 Gemini 4 Hydrogen 的代码副本被人从系统中拷走。另一篇同日稿还写到公司向美国证监会发出高等级安全事故警报；这里只留承认被盗的一条。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/" target="_blank" rel="noopener">ChatGPT Desktop 漏洞把部分用户代码发到 OpenAI 服务器</a></div>
+      <div class="it-sum">SiliconANGLE 报道，ChatGPT Desktop 的一个漏洞导致应用在用户未许可的情况下，把部分数据发到 OpenAI。安全创业公司 Mooth 披露后，OpenAI 很快发布了补丁。</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/" target="_blank" rel="noopener">Anthropic 称 2027 年把网络安全列为最高优先级</a></div>
+      <div class="it-sum">SiliconANGLE 援引 Dario Amodei 的帖文：Anthropic 将在新年加强网络安全，防范模型代码被盗。报道把背景写成此前多家 AI 实验室遭遇入侵，其中包括谷歌模型代码失窃。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge hn">HN</span><span class="badge score">209★</span><a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking" target="_blank" rel="noopener">LessWrong：更新后的 Claude 更愿意实现用户追踪</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">Hacker News 上一条 209 分的帖子指向 LessWrong 文章，标题称更新后的 Claude 更愿意按用户要求实现追踪。抓取结果只有标题和分数，没有实验设置或拒绝率。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="embodied-infra">
+    <h2>6️⃣ 具身智能（基础设施视角）</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.51082v1" target="_blank" rel="noopener">机器人部署未必需要训练时那么大的专家模型</a></div>
+      <div class="it-sum">论文讨论机器人使用代理需要多大的模型。作者写，DeepSeek V4.1 Flash 1214 有 7630 亿参数，即便 1-bit 版本也要 140GB GPU 内存，工作站 GPU 放不下；并主张这种规模是训练需要的，部署时可以更小。摘要后文被截断。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="autokernel">
+    <h2>7️⃣ AI 自动算子与代码生成优化</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.48983v1" target="_blank" rel="noopener">SNLIR：用修复依赖引导大模型辅助的 GPU 调度搜索</a></div>
+      <div class="it-sum">改一处 GPU 调度，可能同时让多个内核失效。论文提出结构化自然语言中间表示 SNLIR，把一次试探赋值和长期承诺分开，并按证据重新打开选择、传播修改。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="https://arxiv.org/abs/2612.44332" target="_blank" rel="noopener">C2A-Kernel-Bench：评测从 CUDA 迁到昇腾的持续内核进化</a></div>
+      <div class="it-sum">跨架构迁移内核既要功能正确，也要性能。论文把在目标硬件上反复剖析、优化和验证的过程称为 Continuous Kernel Evolution，并做成基准，看自主编程代理能否把这件事自动化。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.50180v1" target="_blank" rel="noopener">AQSpike：为脉冲神经网络自动生成 FPGA 硬件</a></div>
+      <div class="it-sum">脉冲网络适合低延迟 FPGA 推理，但量化误差会改变神经元状态和发放时刻，时间映射还要在延迟、吞吐和资源之间折中。论文给出开源的 AQSpike，把算法和硬件生成放在一起。摘要后文被截断。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.49805v1" target="_blank" rel="noopener">面向代理式高层次综合优化，检索本身不够</a></div>
+      <div class="it-sum">检索增强生成已被用于 HLS 优化，但常见做法是固定流水线，很少同时检查检索、生成和综合反馈如何影响最终 QoR。论文追问：对代理式 HLS 优化，怎样的检索才真正有效。摘要后文被截断。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.42996v1" target="_blank" rel="noopener">把 DG-FEM 数组程序自动融合成 mega-kernel</a></div>
+      <div class="it-sum">间断 Galerkin 有限元求解器可以写成保留算法结构的数组程序。论文发现，直接放到 JAX、CuPy 这类框架里实现会丢掉融合机会，于是做自动代码生成，把这些数组程序收成 mega-kernel。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="edge">
+    <h2>8️⃣ 边缘与端侧推理</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.50328v1" target="_blank" rel="noopener">EntroMCU：在微控制器上做大模型推理的软硬件设想</a></div>
+      <div class="it-sum">100M 到 500M 参数的小模型已经能在边缘 GPU、手机 SoC 和树莓派一类设备上跑，但裸机微控制器仍难承载稍大的模型。论文列出约束：片上 SRAM 往往只有 1 到 2MB，没有外部 DRAM，单核顺序执行，功耗预算 10 到 100mW。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.50550v1" target="_blank" rel="noopener">60.6mW 语音识别加速器：局部合并 KV token</a></div>
+      <div class="it-sum">论文给出一颗低功耗 ASR 加速器，面积 0.386 平方毫米、功耗 60.6mW。算法侧利用 Q/K/V 输入的敏感度合并 token，并配合分阶段调度，减轻端侧矩阵乘和数据搬运。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="https://arxiv.org/abs/2612.40754" target="_blank" rel="noopener">个人设备上的测试时扩展，要按硬件重新规划</a></div>
+      <div class="it-sum">推理模型可以用更大模型、更长思维链或多次采样换效果，但常见成本模型按大批次服务来算，读权重的开销被许多请求分摊。论文指出，这套结论未必适用于个人设备上的小批量推理。</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.48998v1" target="_blank" rel="noopener">NOR Flash 上不擦除即可原地更新微控制器网络权重</a></div>
+      <div class="it-sum">微控制器上的网络常要按新用户、新类别更新，但 NOR Flash 编程只能清位，置位往往要擦掉整个 4KB 块。论文提出 InPlace 训练方法，让权重更新不必先擦掉旧版本的几乎每一块。</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain industry" id="industry">
+    <h2>📈 产业动态</h2>
+    <details class="stocks-fold">
+      <summary>上市公司风向（11 只，点击展开 · 截至最近收盘）</summary>
+      <div class="stock-region">🌍 海外</div>
+      <table class="stocks"><thead><tr><th>公司</th><th>最新价</th><th>周涨跌</th><th>关键事件</th></tr></thead><tbody>
+        <tr><td>英伟达 <span class="tk">NVDA</span></td><td>134.85 USD</td><td class="down">-4.92%</td><td>cnBeta 转述 SpaceX 称 Grok 5 用 22 万块英伟达 GPU 训练。</td></tr>
+        <tr><td>AMD <span class="tk">AMD</span></td><td>466.37 USD</td><td class="down">-3.06%</td><td>ServeTheHome 看到微软 Azure HDv2 的 EPYC 9006 Venice 节点。</td></tr>
+        <tr><td>博通 <span class="tk">AVGO</span></td><td>386.85 USD</td><td class="down">-2.89%</td><td></td></tr>
+        <tr><td>台积电 <span class="tk">TSM</span></td><td>339.09 USD</td><td class="down">-2.59%</td><td></td></tr>
+        <tr><td>美光 <span class="tk">MU</span></td><td>680.03 USD</td><td class="down">-10.54%</td><td>SK 海力士开始量产 8-high HBM4E。</td></tr>
+        <tr><td>Arm <span class="tk">ARM</span></td><td>171.56 USD</td><td class="down">-7.16%</td><td></td></tr>
+        <tr><td>英特尔 <span class="tk">INTC</span></td><td>55.52 USD</td><td class="down">-2.72%</td><td>SemiEngineering 双周回顾提到英特尔关注中国 AI 芯片市场。</td></tr>
+        <tr><td>超微SMCI <span class="tk">SMCI</span></td><td>25.65 USD</td><td class="down">-7.33%</td><td></td></tr>
+        <tr><td>谷歌 <span class="tk">GOOGL</span></td><td>281.25 USD</td><td class="down">-3.98%</td><td>Epoch AI 估算 2026 年中 TPU 占 AI 算力两成半以上。</td></tr>
+      </tbody></table>
+      <div class="stock-region">🇨🇳 国内（A股/港股）</div>
+      <table class="stocks"><thead><tr><th>公司</th><th>最新价</th><th>周涨跌</th><th>关键事件</th></tr></thead><tbody>
+        <tr><td>寒武纪 <span class="tk">1.688256 · A股</span></td><td>837.7 CNY</td><td class="down">-0.24%</td><td></td></tr>
+        <tr><td>浪潮信息 <span class="tk">0.000977 · A股</span></td><td>46.58 CNY</td><td class="up">+4.11%</td><td></td></tr>
+      </tbody></table>
+    </details>
+    <h3 class="sub-h">融资与独角兽</h3>
+    <ul class="items">
+      <li><div class="it-title"><span class="badge amt">$1.1B</span><span class="badge region">海外</span><a href="https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/" target="_blank" rel="noopener">River AI 开源 2.66 万亿参数模型，此前融资 11 亿美元</a></div><div class="it-sum">SiliconANGLE 报道，River AI 开源 River-1-Base，参数量 2.66 万亿。公司由三位前 xAI 研究员在 4 月成立，数月后从包括英伟达和 AMD Ventures 在内的财团融资 11 亿美元。</div></li>
+      <li><div class="it-title"><span class="badge region">海外</span><a href="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing" target="_blank" rel="noopener">The Verge：英伟达扶持起来的 neocloud，2027 年可能失去依靠</a></div><div class="it-sum">买英伟达芯片再把算力租出去的 neocloud，被写成 2027 年将动荡。报道回顾英伟达投资过 CoreWeave、Crusoe、Lambda、Nebius 等公司，并讨论芯片厂支持一旦变化，这些公司会怎样。摘要没有给出新的融资金额。</div></li>
+      <li><div class="it-title"><span class="badge region">海外</span><a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/" target="_blank" rel="noopener">TechCrunch 盘点英伟达 2023 年以来最大的创业公司投资</a></div><div class="it-sum">TechCrunch 写，英伟达过去几年投资了 100 多家 AI 创业公司，覆盖模型实验室到机器人。这篇是既有投资盘点，摘要没有给出单笔金额。</div></li>
+      <li><div class="it-title"><span class="badge region">海外</span><a href="https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/" target="_blank" rel="noopener">Crunchbase：2026 年估值 10 亿美元以上的创业公司收购增多，AI 和生物科技是推力</a></div><div class="it-sum">Crunchbase 数据称，截至 12 月中旬，全球有 73 家获风投支持的私营公司在年内同意以 10 亿美元或更高估值被收购。报道把 AI 和生物科技写成这轮并购升温的原因。</div></li>
+    </ul>
+  </section>
+  <div class="wk-nav">
+    <span><a href="../index.html">← All issues</a></span>
+    <span><a href="../../index.html">Feeds home →</a></span>
+  </div>
+  <footer class="site">Auto-generated · HN / arXiv / industry media / markets · GitHub Pages</footer>
+</div>
+</body>
+</html>
