@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embodied AI Weekly · 2026-W53 · 12-28 ~ 01-03</title>
+<link rel="stylesheet" href="../../assets/feeds.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="/"><svg class="home-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 3l9 6.5"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>Home</a> / <a href="../../index.html">Feeds</a> / <a href="../index.html">Embodied AI Weekly</a> / 2026-W53</div>
+  <header class="site">
+    <h1>Embodied AI Weekly · 2026-W53 · 12-28 ~ 01-03</h1>
+    <div class="sub">Embodied AI Weekly weekly digest</div>
+  </header>
+  <div class="meta-bar">
+    <span>Window: <b>2026-12-26 ~ 2027-01-02</b></span>
+    <span>Sources: <b>HN / arXiv / industry media / official / funding / markets</b></span>
+    <span>Issue: <b>2026-W53</b></span>
+  </div>
+  <div class="highlights">
+    <h2>🌟 本周亮点</h2>
+    <ol>
+      <li>WoRV-0 用紧凑的 9B 视觉语言模型，在仿真示范上学会记忆、推理和自适应关键姿态控制，并以更少训练算力取得较高机器人控制成功率。[端到端VLA]</li>
+      <li>DreamOne 让世界动作模型在测试时想象并筛选成功的未来视频，再据此微调，从而在没有额外动作示范的情况下提升未见任务上的动作泛化。[控制层·世界模型]</li>
+      <li>Hacker News 上 Optimus Gen 3 踢球视频获得 270 分，成为本周关注度最高的人形机器人产业动态。[控制层·BC]</li>
+      <li>Uspace 把流式空间推理和三维重建收进同一个多模态大模型，边回答空间问题边从隐状态解码深度和相机位姿。[感知层]</li>
+      <li>ManyWorlds 对生成的机器人视频做质量筛查，去掉与动作不一致的样本，用来扩展跨外观和跨本体的操作数据。[感知层]</li>
+    </ol>
+  </div>
+  <section class="domain" id="vla">
+    <h2>1️⃣ VLA（视觉-语言-动作模型）</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.47164" target="_blank" rel="noopener">WoRV-0：用仿真示范训练带记忆和推理的原生机器人控制</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">文章介绍一个紧凑的 9B 视觉语言模型，在仿真中训练后，通过记忆、推理和 Adaptive Keypose 完成机器人控制，并称成功率较高、训练算力明显少于 PEAR。代码已公开。[端到端VLA]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.51192" target="_blank" rel="noopener">DreamOne：只用视频想象来自我改进统一世界动作模型</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">DreamOne 利用世界动作模型的视频生成和理解能力，在测试时想象并挑选成功的未来视频，再用于微调。文章称这样能在不增加动作示范的情况下，提升机器人对未见任务的动作泛化。代码已公开。[控制层·世界模型]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.48085" target="_blank" rel="noopener">WeaveWAM：把公开人类与机器人数据织进因果世界动作模型</a></div>
+      <div class="it-sum">文章指出，通用世界动作模型已经超出单靠机器人遥操作数据的规模，公开的人类、手持和机器人视频成为可用基础。WeaveWAM 被介绍为约 31B 参数的因果世界动作模型，需要同时处理头部运动相机与固定机器人相机、非结构化叙述与关节手和夹爪等差异。[端到端VLA]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.44265" target="_blank" rel="noopener">Gamma-Zero：面向人形全身移动操作的由粗到细世界动作模型</a></div>
+      <div class="it-sum">Gamma-Zero 协调人形机器人的全身行走和物体操作：先预测第一视角视频和交互轨迹，再生成全身运动，并转成底层电机指令。代码已公开。[端到端VLA]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.27445" target="_blank" rel="noopener">ContrastFlow：测试时用对比流改进通用机器人策略</a></div>
+      <div class="it-sum">ContrastFlow 是无需再训练的测试时方法，通过遮罩被关注的视觉 token，并在流积分中放大速度预测的对比，改进动作生成。文章称它能提升多种视觉-语言-动作模型和世界动作模型在分布外及真实操作任务上的表现。代码已公开。[端到端VLA]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="dexterous">
+    <h2>2️⃣ 灵巧手 / 灵巧操作</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.51071v1" target="_blank" rel="noopener">TANDEM：用多模态大模型引导触觉操作策略</a></div>
+      <div class="it-sum">通用多模态大模型能为超出任务示范的操作提供空间推理，从而扩展已学习触觉策略的精细控制。文章指出，直接用大模型修正动作可能引入执行策略不熟悉的构型，因此需要把两者衔接起来。[感知层]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.47800" target="_blank" rel="noopener">TOWER：接触丰富、长时程双臂操作的物理基准</a></div>
+      <div class="it-sum">现有操作基准多关注短时程技能，动作之间耦合较弱。TOWER 面向接触丰富的长时程双臂操作，动作会改变物体接触和后续结构，用来检验视觉理解和跨步骤物理推理。代码已公开。[控制层·BC]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.45387" target="_blank" rel="noopener">Look Ahead Together：用共享预测大脑协调多机器人操作</a></div>
+      <div class="it-sum">该框架把多机器人操作中的协调与控制分开：共享预测大脑对齐未来多视角三维特征，再引导各自适配的单机器人动作专家。文章称这样能保持模块化，并取得较高成功率。代码已公开。[规划层]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.40603" target="_blank" rel="noopener">GRAM：用几何关系动作模型做机器人操作</a></div>
+      <div class="it-sum">文章发现，不少视觉-语言-动作模型靠预测未来视觉目标再经逆动力学生成动作，但会从视觉目标条件里学到限制空间泛化的捷径，即使补上几何信息也仍然占主导。GRAM 针对这一问题提出几何关系动作模型。代码已公开。[端到端VLA]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.40783" target="_blank" rel="noopener">Obs2Act：从执行反馈共同演化工具和任务经验</a></div>
+      <div class="it-sum">Obs2Act 通过共享黑板，让基于文本的策略记忆与可自检的感知工具一起演化，并称能在不更新参数的情况下提高长时程具身操作的成功率和效率，覆盖视触觉任务。[规划层]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="sim2real">
+    <h2>3️⃣ sim2real / 仿真到真实</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.43752" target="_blank" rel="noopener">ManyWorlds：用质量感知的生成重渲染扩展机器人视频-动作数据</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">文章提出对生成的机器人视频做筛查，过滤与动作不一致的样本，并称能提高跨视觉变化和跨本体的操作成功率。代码已公开。[感知层]</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.51199v1" target="_blank" rel="noopener">FIRST：从单段 RGB 视频重建可仿真的室内数字孪生</a></div>
+      <div class="it-sum">交互式数字孪生需要在物理变化和物体重排后仍忠实于采集到的世界。FIRST 从单段 RGB 视频重建忠实、逼真且可直接用于仿真的室内场景，针对现有方法会改动几何外观、物体不完整或物理不稳定的问题。[感知层]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.42338" target="_blank" rel="noopener">Code2World2Action：先用代码搭物理孪生，再驱动世界动作模型</a></div>
+      <div class="it-sum">编程智能体根据场景搭建基于物理的仿真孪生，验证程序化计划并渲染孪生视频，再让世界动作模型闭环跟随。文章称这样能在没有新人类视频的情况下，完成未见任务和布局上的机器人操作。代码已公开。[控制层·世界模型]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="embodied-model">
+    <h2>4️⃣ 具身模型（感知/规划/控制）</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.41456" target="_blank" rel="noopener">Uspace：一个原生多模态大模型统一流式空间推理和三维重建</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">Uspace 在回答空间问题并决定何时作答的同时，从隐状态解码逐帧深度和相机位姿，并用名为 StreamLink 的时间视觉编码器做早期时序建模。代码已公开。[感知层]</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.51122v1" target="_blank" rel="noopener">LaFree：几乎不用动作标签预训练可条件于动作的 JEPA 世界模型</a></div>
+      <div class="it-sum">从图像做规划的世界模型通常需要每一步动作标签。LaFreeWM 先在无标签视频上端到端训练紧凑编码器和潜空间动力学，再用少量标签学习真实动作；逆模型用离散码命名两帧之间的变化，代替动作标签。[控制层·世界模型]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.32781" target="_blank" rel="noopener">ChangeJEPA：在变化空间里学习和规划</a></div>
+      <div class="it-sum">文章认为，用于规划的世界模型应把预测能力放在决定智能体能否到达目标的变化上。联合嵌入预测架构会抽象掉像素细节，但预测未来嵌入仍可能奖励模型去复现与动作结果无关的静态场景特征。代码已公开。[控制层·世界模型]</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.51062v1" target="_blank" rel="noopener">CarryMPC：两台人形机器人协同搬运的约束非线性模型预测控制</a></div>
+      <div class="it-sum">CarryMPC 用基于控制屏障函数的非线性模型预测控制，处理两台人形机器人双手搬运同一载荷的协同移动操作。机器人和载荷被建成带刚性抓取约束的网络化运动学系统，离散时间模型保持这些约束。[规划层]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://arxiv.org/abs/2612.44628" target="_blank" rel="noopener">GoodRUA：机器人使用智能体后训练的实用配方</a></div>
+      <div class="it-sum">GoodRUA 把 rollout 预算分给更有信息量的样本组，用纠正性的在策略蒸馏帮助探索，并做组内一致的视觉增强。文章称这样能加快在线训练，并提高操作成功率。[控制层·RL]</div>
+    </li>
+    <li>
+      <div class="it-title"><span class="badge arxiv">arXiv</span><a href="http://arxiv.org/abs/2612.51037v1" target="_blank" rel="noopener">世界动作模型从哪里读取语言：指令经视频 token 到达动作</a></div>
+      <div class="it-sum">世界动作模型同时生成机器人动作和未来视频，两者都条件于语言指令。文章以在 DROID 上后训练的 Cosmos 3 Nano 策略为对象，结合 26747 次推理的注意力测量和 RoboLab 120 个任务上的干预实验，追问已发布模型如何使用指令。[端到端VLA]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="embodied-chip">
+    <h2>5️⃣ 具身智能芯片</h2>
+    <div class="empty">本周该方向公开源未见重大动态。</div>
+  </section>
+  <section class="domain" id="manufacturing">
+    <h2>6️⃣ 制造 / 产线</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><a href="https://roboticsandautomationnews.com/2026/12/29/anyware-robotics-and-saddle-creek-introduce-multi-purpose-warehouse-robot-fleet/109495/" target="_blank" rel="noopener">Anyware 与 Saddle Creek 在仓库部署可切换任务的移动操作机器人</a></div>
+      <div class="it-sum">Robotics &amp; Automation News 报道，Anyware Robotics 与 Saddle Creek Logistics Services 在加州 Modesto 的仓库里，用两台相同的 Pixmo 移动操作机器人承担不同任务，作为给每项作业单独上专用设备的替代方案。[控制层·BC]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots" target="_blank" rel="noopener">IEEE Spectrum：TARSBOT 讨论把具身智能从演示推向工厂地面</a></div>
+      <div class="it-sum">IEEE Spectrum 刊文回顾，过去几年具身智能常通过舞台人形、灵巧手和家居任务演示被讨论。该文由 TARSBOT 提供，主题是把这类能力推进到工厂部署。[规划层]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://roboticsandautomationnews.com/2026/12/29/interview-where-factory-automation-offers-the-strongest-returns-in-2027/109498/" target="_blank" rel="noopener">访谈：2027 年工厂自动化回报更可能来自哪一类系统</a></div>
+      <div class="it-sum">Robotics &amp; Automation News 访谈指出，制造商评估 2027 年自动化投入时，需要在人形机器人等新兴技术和能立刻提高产能与人效的成熟系统之间做选择，背景是熟练劳动力不足。[规划层]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain" id="market">
+    <h2>7️⃣ 市场 / 产业</h2>
+    <ul class="items">
+    <li>
+      <div class="it-title"><span class="badge hn">HN</span><span class="badge score">270★</span><a href="https://www.youtube.com/watch?v=QdqXwaX1sqg" target="_blank" rel="noopener">Optimus Gen 3 踢球视频登上 Hacker News</a> <span class="hot">🔥</span></div>
+      <div class="it-sum">Hacker News 热帖展示 Optimus Gen 3 踢球视频，得分为 270。帖文本身是演示视频，产品细节仍需以官方渠道核验。[控制层·BC]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://spectrum.ieee.org/ping-pong-humanoid-robot" target="_blank" rel="noopener">IEEE Spectrum：只靠机载摄像头打乒乓球的人形机器人</a></div>
+      <div class="it-sum">IEEE Spectrum 报道，一台人形机器人在演示中仅依靠机载摄像头打乒乓球，并称这可能降低人形部署成本，同时扩大可进入的环境和任务范围。[感知层]</div>
+    </li>
+    <li>
+      <div class="it-title"><a href="https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/" target="_blank" rel="noopener">Agibot NORA 人形机器人试水娱乐场景</a></div>
+      <div class="it-sum">Robotics &amp; Automation News 报道，Agibot 在 12 月 29 日于上海发布 NORA 人形机器人，探索让人们愿意付费观看的机器人娱乐用途，而不只是替代体力或重复劳动。[控制层·BC]</div>
+    </li>
+    </ul>
+  </section>
+  <section class="domain industry" id="industry">
+    <h2>📈 产业动态</h2>
+    <details class="stocks-fold">
+      <summary>上市公司风向（6 只，点击展开 · 截至最近收盘）</summary>
+      <div class="stock-region">🌍 海外</div>
+      <table class="stocks"><thead><tr><th>公司</th><th>最新价</th><th>周涨跌</th><th>关键事件</th></tr></thead><tbody>
+        <tr><td>特斯拉(Optimus) <span class="tk">TSLA</span></td><td>389.99 USD</td><td class="down">-0.9%</td><td></td></tr>
+        <tr><td>直觉外科(手术机器人) <span class="tk">ISRG</span></td><td>430.44 USD</td><td class="down">-1.79%</td><td></td></tr>
+        <tr><td>Symbotic(仓储机器人) <span class="tk">SYM</span></td><td>30.72 USD</td><td class="down">-9.83%</td><td></td></tr>
+        <tr><td>Serve Robotics(配送) <span class="tk">SERV</span></td><td>2.1 USD</td><td class="down">-6.67%</td><td></td></tr>
+        <tr><td>英伟达(机器人算力) <span class="tk">NVDA</span></td><td>134.85 USD</td><td class="down">-4.92%</td><td></td></tr>
+        <tr><td>京东(物流机器人) <span class="tk">9618.HK</span></td><td>105.2 HKD</td><td class="down">-1.77%</td><td></td></tr>
+      </tbody></table>
+    </details>
+  </section>
+  <div class="wk-nav">
+    <span><a href="../index.html">← All issues</a></span>
+    <span><a href="../../index.html">Feeds home →</a></span>
+  </div>
+  <footer class="site">Auto-generated · HN / arXiv / industry media / markets · GitHub Pages</footer>
+</div>
+</body>
+</html>
